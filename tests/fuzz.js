@@ -339,6 +339,35 @@ if(on("res")){
   for(const q of ["esbl","cre","ampc","mrsa","vre","crab","maltophilia","天生抗藥"]){ n++; if(!A.searchHits(q).some(x=>x.t==="抗藥")) fails.push(["res-search",{q},"搜尋找不到抗藥卡"]); }
 }
 
+// v1.7：新藥在其他功能（天生抗藥、用藥調整、經驗性 CRE／CRAB 史、肝功能、懷孕、交互作用、藥物頁標靶出處）
+if(on("v17")){
+  const I=(d,o,ph)=>(A.intrinsic(d,o,ph)||{}).lvl||"ok";
+  for(const d of ["cza","fdc","ire","mev","aza"]){ n++; if(I(d,"kpn","CRE")==="bad") fails.push(["v17-intr",{d},"CRE 新藥被判無效"]); }
+  for(const o of ["ecoli","psa","smalt","hflu","saur"]){ n++; if(I("sud",o,"")!=="bad") fails.push(["v17-intr",{o},"SUD 非 A. baumannii 未判無效"]); }
+  for(const o of ["saur","efae","spn","bact","gas"]) for(const d of ["fdc","aza"]){ n++; if(I(d,o,"")!=="bad") fails.push(["v17-intr",{o,d},"G(+)／厭氧菌未判無效"]); }
+  n++; if(I("aztreonam","hflu","BN")==="bad") fails.push(["v17-intr",{},"aztreonam 對 H. influenzae 誤判無效"]);
+  n++; if(I("aza","abau","CR")!=="bad") fails.push(["v17-intr",{},"AZA 對 A. baumannii 未判無效"]);
+  n++; if(I("amoxclav","ecoli","ESBL")==="ok") fails.push(["v17-intr",{},"AMC ESBL 未警示"]);
+  n++; if(I("aztreonam","ecoli","ESBL")!=="bad") fails.push(["v17-intr",{},"aztreonam ESBL 未判無效"]);
+  // 用藥調整：CRE 需更換時不首推台灣查無許可證的藥，且推新型 β-lactam
+  run("v17-cur",{tab:"cur",sys:"gu",sub:"pyelo",cur:{org:"kpn",ph:"CRE",drugs:["meropenem"],day:3,resp:"worse"}},()=>A.render("cur"),t=>{ const m=t.match(/需更換 (\S+)/); if(!m) return "CRE 未給更換建議"; if(/vaborbactam|Aztreonam-avibactam|durlobactam/.test(m[1])) return "首推台灣查無許可證的藥"; if(!/avibactam|relebactam|Cefiderocol/.test(m[1])) return "CRE 更換非新型 β-lactam："+m[1]; return ""; });
+  run("v17-cur",{tab:"cur",sys:"gu",sub:"pyelo",cur:{org:"saur",ph:"MSSA",drugs:["fdc"],day:3,resp:"improve"}},()=>A.render("cur"),t=>/Cefiderocol[\s\S]{0,80}對 G\(\+\)/.test(t)?"":"S. aureus 用 cefiderocol 未標無效");
+  // 經驗性：CRE／CRAB 史依型別列方案，不列口服
+  const sysOf=sub=>Object.keys(A.SYS).find(k=>A.SYS[k].subs.some(u=>u.id===sub));
+  for(const [sub,mdr,need] of [["pyelo",["prevCRE"],["CRE 史・首選（KPC）","CRE 史・型別未知時","DTR-PA 史・"]],["gnb_bsi",["prevCRE","prevCRAB"],["CRE 史・首選（NDM","CRAB 史・首選"]],["hap",["prevCRAB"],["CRAB 史・首選","CRAB 史・過渡"]],["hap",["prevCRE"],["CRE 史・首選（OXA-48","DTR-PA 史・首選"]]])
+    run("v17-emp",{tab:"emp",sys:sysOf(sub),sub,mdr},()=>A.render("emp"),t=>{ const miss=need.filter(x=>!t.includes(x)); if(miss.length) return "缺 "+miss.join("、"); if(/(CRE|CRAB) 史・口服/.test(t)) return "史方案出現口服"; return ""; });
+  // 肝功能、懷孕、交互作用、升階方向、藥物頁標靶出處
+  const NEW=["amoxicillin","amoxclav","cephalexin","aztreonam","nitrofurantoin","mino","fdc","ire","mev","aza","sud","isavu"];
+  for(const k of NEW){ n++; const h=A.HEP[k]; if(!h||!h.A||!h.B||!h.C||!h.src||!h.src.every(r=>A.REF[r])) fails.push(["v17-hep",{k},"肝功能缺或出處錯"]); }
+  for(const k of ["fdc","ire","mev","aza","sud"]){ n++; if(!A.D[k].preg) fails.push(["v17-preg",{k},"新藥缺懷孕說明"]); }
+  n++; const vpa=A.INTER.find(x=>/^VPA/.test(x.fx)); if(!vpa||!["meropenem","imipenem","ertapenem","ire","mev"].every(d=>vpa.d.includes(d))) fails.push(["v17-ix",{},"VPA 未涵蓋所有 carbapenem"]);
+  n++; if(!A.INTER.some(x=>x.d.includes("mino")&&/Ca／Mg/.test(x.w))) fails.push(["v17-ix",{},"minocycline 缺多價陽離子"]);
+  for(const k of ["aztreonam","mino","fdc","ire","mev","aza","sud","isavu","cza","ctz"]){ n++; if(!A.ESC[k]) fails.push(["v17-esc",{k},"缺升階方向"]); }
+  n++; if(/CRE → ceftazidime-avibactam/.test(A.ESC.meropenem+A.ESC.imipenem)) fails.push(["v17-esc",{},"carbapenem 升階仍是舊寫法"]);
+  for(const k of ["fdc","ire","mev","aza","sud","mino"]){ n++; const u=A.tgtUse(k); if(!u.length) fails.push(["v17-tgtuse",{k},"藥物頁無標靶出處"]); if(u.some(x=>/undefined|・any|null/.test(x.lab))) fails.push(["v17-tgtuse",{k},"標籤異常 "+u.map(x=>x.lab).join("|")]); }
+  run("v17-drug",{tab:"drug",drug:"fdc"},()=>A.render("drug"),(t,h)=>/data-act="res-go" data-v="(cre|dtr|crab|steno)"/.test(h)?"":"藥物頁標靶出處無抗藥卡連結");
+}
+
 const by={}; for(const f of fails){const k=f[0].split("#")[0]+" | "+f[2].slice(0,90);(by[k]=by[k]||[]).push(f[1]);}
 console.log("FUZZ TOTAL",n,"FAILS",fails.length);
 for(const [k,v] of Object.entries(by)) console.log(v.length+"× "+k+"\n  e.g. "+JSON.stringify(v[0]).slice(0,240));

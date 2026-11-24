@@ -422,7 +422,7 @@ details.pf>summary{font-size:.86rem}
 <script>
 "use strict";
 const VERIFIED = "2026-11-24";
-const VERSION = "v1.6";
+const VERSION = "v1.7";
 const SCOPE = "12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉";
 
 /* ---------------- 出處 ---------------- */
@@ -524,7 +524,7 @@ const REG = {
   czTx:{d:"cefazolin",r:"IV",b:[[35,"2 g IV q8h"],[10.01,"1 g IV q12h"],[0,"1 g IV q18–24h"]],...DIAL("2 g IV 每次透析後（72 小時間隔前可給 3 g）","1 g IV q24h","2 g IV q12h"),note:"透析與 CRRT 劑量仿單未列，為常用做法",src:["CZ_LABEL"]},
   cxmPO:{d:"cefuroxime",r:"PO",b:[[30,"500 mg PO q12h"],[10,"500 mg PO q24h"],[0,"500 mg PO q48h"]],...DIAL("500 mg PO q48h，每次透析結束時加一劑","500 mg PO q48h","500 mg PO q24h"),src:["CXM_LABEL"]},
   lexPO:{d:"cephalexin",r:"PO",b:[[30,"500 mg PO q12h"],[15,"250 mg PO q8–12h"],[5,"250 mg PO q24h"],[0,"250 mg PO q48–60h"]],...DIAL("仿單無透析資料；常用 250 mg PO q24h（透析日於透析後）","仿單無資料；常用 250 mg PO q24h","250–500 mg PO q12h（仿單無資料）"),src:["LEX_LABEL"]},
-  amxPO:{d:"amoxicillin",r:"PO",b:[[30,"1 g PO q8h"],[10,"500 mg PO q12h"],[0,"500 mg PO q24h"]],...DIAL("500 mg PO q24h，透析中與透析後各補一劑","500 mg PO q24h","500 mg PO q12h"),note:"CAP 高劑量；CrCl <30 不用 875 mg 錠",src:["ATS19","LABEL"]},
+  amxPO:{d:"amoxicillin",r:"PO",b:[[30,"1 g PO q8h"],[10,"500 mg PO q12h"],[0,"500 mg PO q24h"]],...DIAL("500 mg PO q24h，透析中與透析後各補一劑","500 mg PO q24h","500 mg PO q12h"),note:"CAP 高劑量；CrCl <30 不用 875 mg 錠",src:["ATS19","AMX_LABEL"]},
   amxEnt:{d:"amoxicillin",r:"PO",b:[[30,"500 mg PO q8h"],[10,"500 mg PO q12h"],[0,"500 mg PO q24h"]],...DIAL("500 mg PO q24h，透析中與透析後各補一劑","500 mg PO q24h","500 mg PO q12h"),src:["LABEL"]},
   amcPO:{d:"amoxclav",r:"PO",b:[[30,"875/125 mg PO q12h"],[10,"500/125 mg PO q12h"],[0,"500/125 mg PO q24h"]],...DIAL("500/125 mg PO q24h，透析中與透析後各補一劑","500/125 mg PO q24h","500/125 mg PO q12h"),src:["AMC_LABEL"]},
   ampIV:{d:"ampicillin",r:"IV",b:[[50,"2 g IV q6h"],[10,"2 g IV q8h"],[0,"2 g IV q12h"]],...DIAL("2 g IV q12h（透析日於透析後）","2 g IV q12h","2 g IV q6–8h"),note:"仿單只寫 CrCl <10 減量或延長間隔、透析後補一劑；各段為常用做法，請以院內藥劑部核對",src:["LABEL"]},
@@ -539,7 +539,7 @@ const REG = {
   cmz:{d:"cefmetazole",r:"IV",b:[[60,"1 g IV q6h"],[30.01,"1 g IV q8h"],[0,"1 g IV q12h"]],...DIAL("1 g IV q24h（資料有限）","1 g IV q24h（資料有限）","資料有限，請會診藥師"),note:"ESBL UTI 之 PK/PD 建議劑量",src:["HAMADA22"]},
   cza:{d:"cza",r:"IV",b:[[50.01,"2.5 g IV q8h"],[30.01,"1.25 g IV q8h"],[15.01,"0.94 g IV q12h"],[5.01,"0.94 g IV q24h"],[0,"0.94 g IV q48h"]],...DIAL("0.94 g IV q48h（透析日於透析後）","0.94 g IV q48h","1.25 g IV q8h（資料有限，會診藥師）"),note:"KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam",src:["CZA_LABEL","IDSA_AMR24"]},
   ctz:{d:"ctz",r:"IV",b:[[50.01,"1.5 g IV q8h"],[30,"750 mg IV q8h"],[15,"375 mg IV q8h"],[0,"未透析：仿單未建立劑量（會診藥師）"]],...DIAL("750 mg 首劑，之後 150 mg IV q8h（透析日於透析後盡早給）","仿單無資料，請會診藥師","資料有限，請會診藥師"),note:"cIAI／cUTI 劑量；HABP／VABP 劑量加倍（3 g q8h；HD 2.25 g 首劑後 450 mg q8h）",src:["CTZ_LABEL","IDSA_AMR24"]},
-  azt:{d:"aztreonam",r:"IV",b:[[30.01,"2 g IV q8h"],[10,"2 g 首劑，之後 1 g IV q8h"],[0,"2 g 首劑，之後 500 mg IV q8h"]],...DIAL("2 g 首劑，之後 500 mg IV q8h，每次透析後加 250 mg","2 g 首劑，之後 500 mg IV q8h","2 g 首劑，之後 1 g IV q8h"),note:"與 ceftazidime 側鏈相同，其餘 β-lactam 過敏者可用",src:["AZT_LABEL","ALLERGY22"]},
+  azt:{d:"aztreonam",r:"IV",b:[[30.01,"2 g IV q8h"],[10,"2 g 首劑，之後 1 g IV q8h"],[0,"2 g 首劑，之後 500 mg IV q8h"]],...DIAL("2 g 首劑，之後 500 mg IV q8h，每次透析後加 250 mg","2 g 首劑，之後 500 mg IV q8h","2 g 首劑，之後 1 g IV q8h"),note:"與 ceftazidime（及 cefiderocol）側鏈相似，其餘 β-lactam 過敏者可用",src:["AZT_LABEL","ALLERGY22","MSD_MONO"]},
   tmpsmx:{d:"tmpsmx",r:"PO",b:[[30.01,"1 DS 錠（160/800 mg）PO q12h"],[15,"1 DS 錠 PO q24h（減半）"],[0,"不建議（CrCl <15）"]],...DIAL("不建議；必要時會診藥師","不建議；必要時會診藥師","不建議；必要時會診藥師"),note:"高血鉀；Cr 可假性上升（抑制腎小管分泌）",src:["SXT_LABEL"]},
   nitro:{d:"nitrofurantoin",r:"PO",b:[[60,"100 mg PO q12h（macrocrystal）"],[30,"100 mg PO q12h（來源不一致：仿單 CrCl &lt;60 禁用；AGS Beers 2023 只在 CrCl &lt;30 避免）"],[0,"避免使用（CrCl &lt;30）"]],...DIAL("避免使用","避免使用","避免使用"),note:"只用於膀胱炎；不用於腎盂腎炎、前列腺炎、菌血症",src:["NITRO_LABEL","BEERS23","IDSA_cys10"]},
   fos:{d:"fosfomycin",r:"PO",b:[[0,"3 g PO 單次"]],...DIAL("3 g PO 單次","3 g PO 單次","3 g PO 單次"),note:"單次劑量無需腎調整",src:["LABEL"]},
@@ -572,6 +572,7 @@ const MDR = [
   {id:"prevPSA",t:"過去 1 年培養出 P. aeruginosa",fx:["psa"]},
   {id:"prevMRSA",t:"過去培養或鼻腔篩檢 MRSA 陽性",fx:["mrsa"]},
   {id:"prevCRE",t:"過去培養出 CRE／DTR-PA",fx:["cre"]},
+  {id:"prevCRAB",t:"過去培養出 CRAB（carbapenem 抗藥 A. baumannii）",fx:["crab"]},
   {id:"abx90",t:"90 天內用過 IV 抗生素（尤其 3rd-gen ceph、FQ）",fx:["esbl","hcx"]},
   {id:"hosp90",t:"90 天內住院 ≥2 天",fx:["esbl","hcx"]},
   {id:"ltcf",t:"住在長照機構／護理之家",fx:["esbl"]},
@@ -931,12 +932,14 @@ function allergyCheck(drug){
   if(a==="bl_scar"){ if(bl==="mono") return {lvl:"warn",m:"SCAR 史：使用前會診過敏／感染科"}; return {lvl:"danger",m:"β-lactam SCAR 史：避免"}; }
   if(a==="pen_low"){ if(bl==="pen") return {lvl:"danger",m:"Penicillin 過敏：避免或先評估"}; if(d.side==="amino") return {lvl:"warn",m:"側鏈與 amoxicillin 相同，謹慎"}; if(bl==="mono") return null; return {lvl:"ok",m:"交叉反應低，可使用"}; }
   if(a==="pen_ana"){ if(bl==="pen") return {lvl:"danger",m:"Penicillin 過敏性休克：避免"}; if(d.side==="amino") return {lvl:"danger",m:"側鏈與 amoxicillin 相同：避免"}; if(bl==="carb") return {lvl:"warn",m:"交叉 <1%，首劑監測下可用"}; if(bl==="mono") return null; return {lvl:"warn",m:"側鏈不同，首劑監測下可用"}; }
+  if(a==="ceph"&&bl==="mono") return {lvl:"warn",m:"過敏藥若是 ceftazidime 或 cefiderocol：R1 側鏈相似，避免；其他 cephalosporin 過敏可用"};   // v1.7
   if(a==="ceph"){ if(bl==="ceph"||bl==="ceph1") return {lvl:"danger",m:"Cephalosporin 過敏：避免（需評估側鏈）"}; if(bl==="pen") return {lvl:"warn",m:"交叉反應低，評估後使用"}; if(bl==="carb") return {lvl:"warn",m:"交叉 <1%，首劑監測下可用"}; return null; }
   return null;
 }
 
 /* 天生抗藥 / 臨床無效 */
 const isBL = d=>!!(D[d]&&D[d].bl);
+const CRE_BL = ["cza","fdc","ire","mev","aza"];   // v1.7：對 CRE 有活性的新型 β-lactam（依型別，見標靶治療）
 function intrinsic(drug,org,ph){
   const p=PATH[org]; if(!p) return null; const g=p.g; const has=a=>a.includes(drug);
   const FUN = g.startsWith("c_")||g==="asp";
@@ -947,7 +950,12 @@ function intrinsic(drug,org,ph){
   if(g==="asp"&&["mica","caspo","anid"].includes(drug)) return {lvl:"warn",m:"僅作替代或合併"};
   if(g==="list"&&(D[drug].bl==="ceph"||D[drug].bl==="ceph1")) return {lvl:"bad",m:"Listeria：cephalosporin 天生無效"};
   if(g==="smalt"&&(D[drug].bl==="carb"||has(["gent","amikacin"]))) return {lvl:"bad",m:"天生抗藥"};
-  if(g==="ab"&&has(["ertapenem","ceftriaxone","cefazolin","cephalexin","cefuroxime","amoxicillin","ampicillin","amoxclav","flomoxef","cefmetazole","aztreonam","fosfomycin","nitrofurantoin"])) return {lvl:"bad",m:"天生抗藥／無效"};
+  // v1.7 新型 β-lactam：sulbactam-durlobactam 只對 A. baumannii；cefiderocol、aztreonam-avibactam 不涵蓋 G(+)、厭氧菌
+  if(drug==="sud"&&g!=="ab") return {lvl:"bad",m:"只對 A. baumannii 有效"};
+  if(g==="psa"&&ph==="DTR"&&drug==="mev") return {lvl:"bad",m:"DTR-PA：vaborbactam 不增加對 P. aeruginosa 的活性"};
+  if(g==="psa"&&ph==="DTR"&&drug==="aza") return {lvl:"warn",m:"不是 IDSA 的 DTR-PA 選項；MBL 型不可靠"};
+  if(["fdc","aza"].includes(drug)&&["sa","cons","entc","spn","gas","strep","list","ssap","anaer"].includes(g)) return {lvl:"bad",m:"對 G(+) 與厭氧菌無臨床意義的活性"};
+  if(g==="ab"&&has(["ertapenem","ceftriaxone","cefazolin","cephalexin","cefuroxime","amoxicillin","ampicillin","amoxclav","flomoxef","cefmetazole","aztreonam","aza","fosfomycin","nitrofurantoin"])) return {lvl:"bad",m:"天生抗藥／無效"};
   if(g==="ab"&&ph==="CR"&&D[drug].bl==="carb") return {lvl:"bad",m:"CRAB"};
   if(g==="cdi"&&!["vancoPO","fidax","metro"].includes(drug)) return {lvl:"bad",m:"C. difficile 需口服 vancomycin 或 fidaxomicin"};
   if(g==="cons"&&ph==="MR"&&isBL(drug)) return {lvl:"bad",m:"Oxacillin 抗藥：β-lactam 無效"};
@@ -960,20 +968,22 @@ function intrinsic(drug,org,ph){
   if(["sa","spn","gas"].includes(g)&&drug==="caz") return {lvl:"warn",m:"G(+) 活性差"};
   if(g==="ampc"&&has(["ampicillin","amoxicillin","amoxclav","ampsulb","cefazolin","cephalexin","cefuroxime","cefmetazole","flomoxef"])) return {lvl:"bad",m:"AmpC：天生抗藥"};
   if(g==="ampc"&&drug==="ceftriaxone") return {lvl:"warn",m:"侵襲性感染避免（治療中可能去抑制）"};
-  if(g==="psa"&&has(["ampicillin","amoxicillin","amoxclav","ampsulb","cefazolin","cephalexin","cefuroxime","ceftriaxone","flomoxef","cefmetazole","ertapenem","tmpsmx","nitrofurantoin","fosfomycin","doxy","moxi"])) return {lvl:"bad",m:"天生抗藥／無效"};
+  if(g==="psa"&&has(["ampicillin","amoxicillin","amoxclav","ampsulb","cefazolin","cephalexin","cefuroxime","ceftriaxone","flomoxef","cefmetazole","ertapenem","tmpsmx","nitrofurantoin","fosfomycin","doxy","mino","moxi"])) return {lvl:"bad",m:"天生抗藥／無效"};
   if(g==="ent"&&ph==="ESBL"){
-    if(has(["amoxicillin","ampicillin","cefazolin","cephalexin","cefuroxime","ceftriaxone"])) return {lvl:"bad",m:"ESBL 水解"};
+    if(has(["amoxicillin","ampicillin","cefazolin","cephalexin","cefuroxime","ceftriaxone","aztreonam"])) return {lvl:"bad",m:"ESBL 水解"};
     if(drug==="cefepime") return {lvl:"bad",m:"ESBL：即使感受也不建議"};
     if(drug==="piptazo") return {lvl:"warn",m:"ESBL：泌尿道外不建議；pyelo／cUTI 非首選"};
+    if(drug==="amoxclav") return {lvl:"warn",m:"ESBL：IDSA 2024 即使感受也不建議（臨床資料不足）"};
   }
-  if(g==="ent"&&ph==="CRE"&&isBL(drug)&&drug!=="cza") return {lvl:"bad",m:"CRE：多數 β-lactam 無效"};
+  if(g==="ent"&&ph==="CRE"&&isBL(drug)&&!CRE_BL.includes(drug)) return {lvl:"bad",m:"CRE：多數 β-lactam 無效"};
   if(g==="entc"&&has(["oxa","caz","cps","cefazolin","cephalexin","cefuroxime","ceftriaxone","cefepime","flomoxef","cefmetazole","ertapenem","aztreonam","cza","ctz","tmpsmx","clinda","metro","colistin"])) return {lvl:"bad",m:"Enterococcus：天生抗藥／臨床無效"};
   if(g==="entc"&&ph==="VRE"&&has(["vanco","teico","ampicillin","amoxicillin","amoxclav","ampsulb","piptazo","meropenem","penG"])) return {lvl:"bad",m:"Ampicillin 抗藥／VRE"};
   if(g==="sa"&&has(["aztreonam","metro","cza","ctz"])) return {lvl:"bad",m:"對 S. aureus 無效"};
   if(g==="sa"&&ph==="MRSA"&&isBL(drug)) return {lvl:"bad",m:"MRSA：β-lactam 無效"};
   if((g==="atyp"||g==="legio"||g==="ct")&&isBL(drug)) return {lvl:"bad",m:"無細胞壁或細胞內菌：β-lactam 無效"};
   if(g==="anaer"&&has(["cefazolin","ceftriaxone","cefepime","aztreonam","cipro","levo","gent","amikacin","tmpsmx"])) return {lvl:"bad",m:"對厭氧菌無效"};
-  if(["spn","hflu","gas"].includes(g)&&has(["gent","amikacin","metro","aztreonam"])) return {lvl:"bad",m:"無效"};
+  if(["spn","hflu","gas"].includes(g)&&has(["gent","amikacin","metro"])) return {lvl:"bad",m:"無效"};
+  if(["spn","gas"].includes(g)&&has(["aztreonam","aza"])) return {lvl:"bad",m:"Aztreonam 不涵蓋 G(+)"};   // v1.7：H. influenzae 在 aztreonam 仿單適應菌內，不再判無效
   return null;
 }
 
@@ -1000,9 +1010,19 @@ function genCys(c){
   n.push(N("Nitrofurantoin、fosfomycin 腎組織濃度不足，懷疑上泌尿道感染時不可使用。",["IDSA_cys10"]));
   return {o,n,dur:{t:c.male?"7 天":"Nitrofurantoin 5 天｜TMP-SMX 3 天｜Fosfomycin 單次｜口服 β-lactam 5–7 天",days:c.male?7:5,src:c.male?["DREKONJA21"]:["IDSA_cys10"]}};
 }
+// v1.7 經驗性：有 CRE／DTR-PA／CRAB 史時，依過去菌株型別列出方案（直接取標靶治療 TGT，單一資料來源）
+function histOpts(c,site,extra){
+  const o=[], mk=(pre,x)=>O(pre+x.tier,x.regs,Object.assign({},x,{tier:pre+x.tier,add:(x.add||[]).concat(extra||[])}));
+  if(c.fx.has("cre")){
+    (TGT.ent.CRE[site]||TGT.ent.CRE.sys).filter(x=>!/口服/.test(x.tier)).forEach(x=>o.push(mk("CRE 史・",x)));
+    const d=(TGT.psa.DTR[site]||TGT.psa.DTR.sys)[0]; if(d) o.push(mk("DTR-PA 史・",d));
+  }
+  if(c.fx.has("crab")) TGT.ab.CR.sys.forEach(x=>o.push(mk("CRAB 史・",x)));
+  return o;
+}
 function genUp(c){
   const o=[], n=[], sev=c.sev;
-  if(c.fx.has("cre")) o.push(O("首選（CRE 史）",["cza"],{note:"會診感染科，確認 carbapenemase 型別（KPC／OXA-48 或 NDM）；過去菌株若對 aminoglycoside、FQ、TMP-SMX 感受，UTI 也可依藥敏使用",src:["IDSA_AMR24"]}));
+  if(c.fx.has("cre")||c.fx.has("crab")){ o.push(...histOpts(c,"sys")); if(c.fx.has("cre")) n.push(N("CRE／DTR-PA 史：會診感染科，請檢驗科確認 carbapenemase 型別；過去菌株若對 aminoglycoside、FQ、TMP-SMX 感受，UTI 也可依藥敏使用。",["IDSA_AMR24","IDSA26_REV"])); }
   if(c.fx.has("cre")){ /* 有 CRE 史時不再列一般經驗用藥，避免混淆 */ }
   else if(sev==="shock"){
     o.push(O("首選",["mem"],{note:"Septic shock：台灣腸道菌對 3rd-gen ceph 不感受比例多高於 10%，經驗性以 carbapenem 為宜。若院內 antibiogram 顯示 ceftriaxone 抗藥 <10% 且無 ESBL 風險，可用 ceftriaxone 或 cefepime。",src:["IDSA_cUTI25","TSAR"]}));
@@ -1342,7 +1362,7 @@ const ESC = {
   tmpsmx:"改 IV ceftriaxone；ESBL 風險 → ertapenem",nitrofurantoin:"出現發燒或腰痛 → 視為上泌尿道感染，改 IV ceftriaxone",fosfomycin:"出現發燒或腰痛 → 改 IV ceftriaxone",
   piptazo:"ESBL 風險 → meropenem；確認來源控制",cefepime:"ESBL 風險 → meropenem；確認來源控制",
   ertapenem:"懷疑 PsA 或 Enterococcus → meropenem 或 piperacillin-tazobactam",
-  meropenem:"會診感染科：CRE → ceftazidime-avibactam；DTR-PA → ceftolozane-tazobactam；考慮黴菌與來源控制",
+  meropenem:"會診感染科：CRE 依 carbapenemase 型別（KPC：meropenem-vaborbactam、ceftazidime-avibactam、imipenem-relebactam；OXA-48：ceftazidime-avibactam；NDM：aztreonam-avibactam 或 ceftazidime-avibactam ＋ aztreonam）；DTR-PA：ceftolozane-tazobactam、ceftazidime-avibactam、imipenem-relebactam；CRAB：sulbactam-durlobactam ＋ carbapenem；考慮黴菌與來源控制",
   flomoxef:"改 ertapenem／meropenem",cefmetazole:"改 ertapenem／meropenem",
   azithro:"確認已合併 β-lactam；考慮 Legionella、非典型菌以外病因",doxy:"確認已合併 β-lactam",
   vanco:"確認 MRSA 證據與濃度是否達標",teico:"確認 MRSA 證據；負荷劑量是否足夠、trough 是否達標",linezolid:"確認 MRSA 證據",gent:"確認濃度；aminoglycoside 單用僅限 UTI",amikacin:"確認濃度"
@@ -1452,6 +1472,7 @@ function curEval(tlist){
   if(org&&tlist.length){
     const ivC=[], poC=[];
     tlist.forEach(o=>o.regs.forEach(r=>{ if(regOK(r,org,ph)){ const rt=REG[r].r; if(rt.includes("PO")) poC.push(r); if(rt.includes("IV")||rt==="IM") ivC.push(r);} }));
+    const twOK=r=>D[REG[r].d].tw==="none"?0:1; ivC.sort((a,b)=>twOK(b)-twOK(a)); poC.sort((a,b)=>twOK(b)-twOK(a));   // v1.7：台灣查無許可證的藥不當首推
     const best=(poReady&&poC.length)?poC[0]:(ivC[0]||poC[0]);
     const curMax=Math.max(0,...C.drugs.map(d=>D[d].rank));
     if(bad.length&&best){
@@ -1726,9 +1747,27 @@ INTER.push(
   {d:["metro"],w:"酒精、disulfiram",lv:"h",fx:"Disulfiram 樣反應；與 disulfiram 併用可致精神病反應",m:"治療期間與停藥後 3 天內禁酒；2 週內用過 disulfiram 者不用"},
   {d:["cps"],w:"酒精、warfarin",lv:"m",fx:"Disulfiram 樣反應；vitamin K 缺乏致出血",m:"避免飲酒；監測 PT／INR"}
 );
-INTER.find(x=>x.fx.startsWith("VPA")).d.push("imipenem");
+INTER.find(x=>x.fx.startsWith("VPA")).d.push("imipenem","ire","mev");
+// v1.7 依仿單補交互作用
+INTER.find(x=>x.d.includes("doxy")&&x.w.startsWith("含 Ca")).d.push("mino");
+INTER.push(
+  {d:["imipenem","ire"],w:"Ganciclovir",lv:"h",fx:"曾有全身性癲癇發作報告",m:"避免併用，除非效益大於風險"},
+  {d:["amoxicillin","amoxclav","mino"],w:"Warfarin",lv:"m",fx:"INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶原活性）",m:"監測 INR，必要時調整 warfarin"},
+  {d:["amoxicillin","amoxclav"],w:"Methotrexate",lv:"h",fx:"Penicillin 減少 methotrexate 排除，毒性增加",m:"監測 methotrexate 毒性（口腔潰瘍、血球、腎功能）"},
+  {d:["amoxicillin","amoxclav"],w:"Allopurinol",lv:"m",fx:"皮疹發生率增加",m:"告知病人，出現皮疹時評估"},
+  {d:["amoxicillin","amoxclav","cephalexin","nitrofurantoin","mev","aza","sud"],w:"Probenecid",lv:"m",fx:"抑制腎小管分泌，抗生素血中濃度上升（nitrofurantoin 尿中濃度下降、療效可能減少）",m:"避免併用（amoxicillin-clavulanate、cephalexin、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam 仿單不建議）"},
+  {d:["cephalexin"],w:"Metformin",lv:"m",fx:"Metformin 濃度上升、腎清除下降",m:"監測，必要時調整 metformin"},
+  {d:["nitrofurantoin"],w:"含 magnesium trisilicate 制酸劑",lv:"m",fx:"吸收下降",m:"避免併用"},
+  {d:["mino","doxy"],w:"Isotretinoin 等 retinoid",lv:"h",fx:"兩者皆可致假性腦瘤（pseudotumor cerebri）",m:"避免在使用前後短期內或同時使用"},
+  {d:["aztreonam"],w:"Cefoxitin、imipenem（β-lactamase 誘導劑）",lv:"m",fx:"體外拮抗 aztreonam",m:"仿單：避免併用"},
+  {d:["fdc"],w:"尿液試紙（蛋白、酮體、潛血）",lv:"m",fx:"偽陽性",m:"改用其他檢驗方法確認"}
+);
 INTER.find(x=>x.fx.startsWith("腎毒性")).d.push("colistin");
 INTER.find(x=>x.fx.startsWith("QT")).d.push("vori","posa","fluco");
+Object.assign(ESC,{aztreonam:"ESBL、AmpC 會水解：依藥敏改 carbapenem（β-lactam 嚴重過敏者會診感染科）；不涵蓋 G(+)、厭氧菌",mino:"確認合併用藥與感染部位；CRAB、S. maltophilia 會診感染科",
+  cza:"會診感染科：確認 carbapenemase 型別與新藥藥敏；治療中可能出現抗藥，惡化或復發要重測；找來源控制（KPC 治療中出現抗藥約 10%）",ctz:"會診感染科：確認 carbapenemase 型別與新藥藥敏；治療中可能出現抗藥，惡化或復發要重測；找來源控制",ire:"會診感染科：確認 carbapenemase 型別與新藥藥敏；治療中可能出現抗藥，惡化或復發要重測；找來源控制",mev:"會診感染科：確認 carbapenemase 型別與新藥藥敏；治療中可能出現抗藥，惡化或復發要重測；找來源控制",aza:"會診感染科：確認 carbapenemase 型別與新藥藥敏；治療中可能出現抗藥，惡化或復發要重測；找來源控制",
+  fdc:"會診感染科：確認 carbapenemase 型別與新藥藥敏；治療中可能出現抗藥，惡化或復發要重測；找來源控制；CRAB 單用效果差，改 sulbactam-durlobactam 為主的合併治療",sud:"確認已 ＋ imipenem 或 meropenem 同時使用；會診感染科，菌株對 sulbactam-durlobactam 抗藥時可 ＋ cefiderocol",
+  isavu:"確認菌種（Mucormycosis 首選 liposomal AmB）、影像與來源控制；會診感染科"});
 Object.assign(ESC,{caz:"ESBL 風險 → meropenem；需 G(+) 涵蓋時改 cefepime",cps:"改 meropenem；CRAB 會診感染科",imipenem:ESC.meropenem,colistin:"會診感染科",tige:"菌血症或 UTI 不適用，改其他藥",dapto:"肺炎無效；確認 CK 與劑量"});
 
 const SPC = ["Strep","MSSA","MRSA","E. faecalis","E. faecium","GNB","AmpC 菌","P. aeruginosa","A. baumannii","厭氧菌","非典型"];
@@ -1921,7 +1960,7 @@ const FNOTE = {
 };
 const FSRC = {isavu:["IDSA_ASP16","ESCMID_ASP17","MUCOR19","ACTIVE19","ISAVU_SPC"]};
 const PKPD = [
-  ["β-lactam（penicillin、cephalosporin、carbapenem）","時間依賴：%fT>MIC","殺菌","延長或連續輸注、縮短給藥間隔；重症與 ARC 尤其重要"],
+  ["β-lactam（penicillin、cephalosporin、carbapenem、monobactam；含新型 β-lactam／β-lactamase 抑制劑合併、cefiderocol）","時間依賴：%fT>MIC","殺菌","延長或連續輸注、縮短給藥間隔；重症與 ARC 尤其重要"],
   ["Glycopeptide（vancomycin、teicoplanin）","AUC/MIC","緩慢殺菌","Vancomycin 目標 AUC 400–600；teicoplanin 看 trough"],
   ["Aminoglycoside","濃度依賴：Cmax/MIC ≥8–10","殺菌，有 PAE","每日一次給藥，降低腎毒性"],
   ["Fluoroquinolone","AUC/MIC（Cmax/MIC）","殺菌","一次給足量（levofloxacin 750 mg）"],
@@ -1930,7 +1969,7 @@ const PKPD = [
   ["Colistin","AUC/MIC","殺菌","需負荷劑量"],
   ["Linezolid、tigecycline、macrolide、tetracycline、clindamycin","AUC/MIC","抑菌","重症菌血症避免單用抑菌藥"],
   ["TMP-SMX","時間依賴","抑菌（兩藥合併有殺菌效果）",""],
-  ["Fluconazole、voriconazole","AUC/MIC","抑菌（對 Candida）","需負荷劑量；voriconazole 做 TDM"],
+  ["Fluconazole、voriconazole、posaconazole、isavuconazole","AUC/MIC","抑菌（對 Candida）","需負荷劑量；voriconazole、posaconazole 做 TDM"],
   ["Echinocandin、amphotericin B","Cmax/MIC","對 Candida 殺菌","每日一次"]
 ];
 const PCOL = {ecoli:5,kpn:5,pmir:5,ampc:6,psa:7,efae:3,saur:1,spn:0,gas:0,bact:9,mpn:10,cpn:10,legio:10,ssap:1};
@@ -2494,7 +2533,7 @@ Object.assign(REG,{
   rifIE:{d:"rifampin",r:"PO/IV",...SAME("900–1200 mg/day 分 2–3 次（如 300–400 mg q8h）"),note:"僅用於人工瓣膜或異物；血培養轉陰後再加以免抗藥",src:["ESC_IE23"]},
   samHD:{d:"ampsulb",r:"IV",b:[[50.01,"9 g（sulbactam 3 g）IV q8h，輸注 4 h"],[0,"腎功能不全：依 sulbactam 劑量調整，請會診藥師"]],...DIAL("請會診藥師","請會診藥師","請會診藥師"),note:"CRAB 高劑量 sulbactam 方案，需合併第二個藥",src:["IDSA_AMR24"]},
   tmpHD:{d:"tmpsmx",r:"IV/PO",b:[[30.01,"TMP 4 mg/kg q8h（8–12 mg/kg/day，以 TMP 計）{KG:4}"],[15,"TMP 4 mg/kg q12h（減半）{KG:4}"],[0,"不建議；必要時會診藥師"]],...DIAL("不建議；必要時會診藥師","不建議；必要時會診藥師","會診藥師"),note:"S. maltophilia、Listeria、Nocardia 高劑量；監測 K、Cr、血球",src:["IDSA_AMR24"]},
-  mino:{d:"mino",r:"PO/IV",...SAME("200 mg PO/IV q12h"),note:"無需腎調整；CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限",src:["IDSA_AMR24"]},
+  mino:{d:"mino",r:"PO/IV",...SAME("200 mg PO/IV q12h"),note:"無需腎調整；CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限",src:["IDSA_AMR24","MINO_LABEL"]},
   lexSSTI:{d:"cephalexin",r:"PO",b:[[60,"500 mg PO q6h"],[30,"500 mg PO q12h（每日上限 1 g）"],[15,"250 mg PO q8–12h"],[5,"250 mg PO q24h"],[0,"250 mg PO q48–60h"]],...DIAL("仿單無透析資料；常用 250 mg PO q24h（透析日於透析後）","仿單無資料；常用 250 mg PO q24h","500 mg PO q12h（仿單無資料）"),src:["LEX_LABEL","IDSA_SSTI14"]},
   clindaPO:{d:"clinda",r:"PO",...SAME("300–450 mg PO q6–8h"),note:"無需腎調整；C. difficile 風險高",src:["IDSA_SSTI14"]},
   vpo125:{d:"vancoPO",r:"PO",...SAME("125 mg PO q6h ×10 天"),note:"口服不吸收，無需腎調整",src:["IDSA_CDI21"]},
@@ -2628,8 +2667,8 @@ function genBSI(c){
     return {o,n,dur:{t:"評估後無深部或轉移性病灶：14 天（IDSA/ESCMID 2026）；複雜型（持續菌血症、心內膜炎、轉移性感染）：4–6 週（IDSA 2011）",days:14,src:["SAB26","IDSA_MRSA11"],upd:true}};
   }
   const needV = c.fx.has("mrsa")||c.fx.has("hcx")||c.sev==="shock";
-  if(c.fx.has("cre")){
-    o.push(O("首選（CRE 史）",["cza"],{add:(needV||s==="crbsi")?[PLUSV]:[],note:"會診感染科；依過去菌株型別與藥敏",src:["IDSA_AMR24"]}));
+  if(c.fx.has("cre")||c.fx.has("crab")){
+    o.push(...histOpts(c,"sys",(needV||s==="crbsi")?[PLUSV]:[]));
     n.push(N("Septic shock：1 小時內給抗生素；給藥前抽 2 套血培養。",["SSC26"],{lvl:"warn"}));
     return {o,n,dur:{t:"依菌種與來源",days:7,src:["BALANCE"]}};
   }
@@ -2856,7 +2895,7 @@ function genHAP(c){
   const o=[],n=[]; const s=S.sub;
   const hr = s==="hap_hr" || S.mdr.includes("abx90") || S.mdr.includes("prevPSA");
   const mrsa = c.fx.has("mrsa")||S.mdr.includes("abx90")||s==="hap_hr";
-  if(c.fx.has("cre")) o.push(O("CRE／CRAB 史（依過去菌種取代或合併）",["cza","samHD"],{note:"依過去菌種選擇並會診感染科",src:["IDSA_AMR24"]}));
+  if(c.fx.has("cre")||c.fx.has("crab")) o.push(...histOpts(c,"resp"));
   if(hr){
     o.push(O("首選（兩種不同類 anti-pseudomonal）",["tzp","fep2q8","mem","caz"],{add:[{regs:["levo750","ciproIV","amkQ24"],alt:true}],note:"避免兩個 β-lactam 合併",src:["IDSA_HAP16"]}));
   } else {
@@ -3150,6 +3189,7 @@ function renderRef(){
     <div class="note">劑量以仿單與文中所列文獻為主；Sanford Guide 為訂閱制，未逐筆比對，請以院內藥劑部或 Sanford 核對。CRRT 劑量依常見 effluent 25–35 mL/kg/h 假設，實際請會診藥師。</div>
     <div class="note">台灣抗藥資料為全國或文獻層級，與單一醫院可能不同；有院內 antibiogram 時以院內為準。</div>
     <div class="note">點藥名可顯示台灣常見商品名，僅供辨識；同成分可能有多家廠牌，院內品項以處方系統為準。</div>
+    <div class="note">2026-11-24 v1.7：新加入抗菌譜的藥補齊其他功能。修正：用藥調整把 CRE 的新型 β-lactam 判為無效（現在 ceftazidime-avibactam、cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam 不判無效，且「需更換」不首推台灣查無許可證的藥）；cefiderocol、aztreonam-avibactam 對 G(+)／厭氧菌、sulbactam-durlobactam 對 A. baumannii 以外的菌判無效；aztreonam 對 H. influenzae 原誤判無效（仿單適應菌）；aztreonam 遇 ESBL 判無效、amoxicillin-clavulanate 遇 ESBL 警示；meropenem／imipenem 升階方向改依 carbapenemase 型別。新增：交互作用（valproic acid 補 imipenem-relebactam、meropenem-vaborbactam；ganciclovir、warfarin、methotrexate、allopurinol、probenecid、metformin、制酸劑、isotretinoin、β-lactamase 誘導劑、尿液試紙）、11 個藥的肝功能（依仿單）、5 個新型 β-lactam 的懷孕說明、升階方向、cephalosporin 過敏時 aztreonam 的側鏈警示、PK/PD 表、藥物頁「標靶治療」出處（可跳抗藥卡）、MDR 危險因子「過去培養出 CRAB」、經驗性治療的 CRE／DTR-PA／CRAB 史依型別列方案（取自標靶治療）。測試：靜態、全模組組合模擬（新增 v17 不變式並做突變測試）、快照比對、瀏覽器。</div>
     <div class="note">2026-11-24 v1.6：抗菌譜補齊：抗細菌矩陣新增 amoxicillin、amoxicillin-clavulanate、cephalexin、aztreonam、nitrofurantoin、minocycline 與 5 個新型 β-lactam（cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam），逐欄附依據，並加入比較表（含 ESBL、CRE 列）；抗黴菌矩陣新增 isavuconazole。Nitrofurantoin 只限膀胱炎，不列入多欄組合。DTR-PA、CRAB 欄位說明改依 IDSA 2026。Cefiderocol 健保 10.3.8（115/8/1）納入出處。口服 vancomycin、fidaxomicin 只作用於腸道（C. difficile），不放入矩陣。測試：靜態檢查、抗菌譜與比較組合模擬、文字快照比對、瀏覽器快速模式＋抗菌譜分頁完整點擊。</div>
     <div class="note">2026-11-15 v1.5：查藥組新增「抗藥」分頁（ESBL、AmpC、CRE、DTR P. aeruginosa、CRAB、S. maltophilia、MRSA、VRE、PRSP、厭氧菌、念珠菌、天生抗藥）：好發菌、台灣與院內盛行率、藥敏報告判讀、無效或不可靠的藥、改用方案（與標靶治療共用資料）。新增 cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam 劑量（依仿單）與台灣供應狀態；CRE、DTR P. aeruginosa、CRAB、S. maltophilia 標靶治療依 IDSA AMR 2026 改寫並並列 ESCMID 2022。「目前用藥調整」與「口服降階」合併為一頁（輸入只填一次）；抗菌譜的「MDR 速查」併入「抗藥」（打開即速查清單，點標題展開完整內容），「校正紀錄」移到出處頁。</div>
     <div class="note">2026-11-12 v1.4：介面整理，臨床內容與建議排序未變。分頁由 9 個收成 4 組（治療／查藥／TDM／手術預防），出處改由頁尾進入；跨頁跳轉後頁頂顯示「返回」，支援手機返回手勢與瀏覽器上一頁（最多 20 步）；方案卡底列收合說明與出處（2 筆以上顯示「出處 N」），院內 %S 縮成一行。</div>
@@ -3350,6 +3390,21 @@ function goHit(x){
 
 /* 藥物頁 */
 let USE = null;   // 藥物 → 在哪些經驗性情境出現（以預設情境＋各嚴重度產生）
+// v1.7 藥物頁：這個藥出現在哪些標靶治療（菌種・表現型：方案層級）
+const TG_N = {ent:"腸道菌",ampc:"AmpC 腸道菌",psa:"P. aeruginosa",entc:"Enterococcus",sa:"S. aureus",cons:"CoNS",spn:"S. pneumoniae",ab:"A. baumannii",smalt:"S. maltophilia",strep:"鏈球菌",atyp:"非典型菌",anaer:"厭氧菌",cand:"Candida",ssap:"S. saprophyticus",hflu:"H. influenzae"};
+const PH_N = {CR:"CRAB",S:"感受",MS:"MSSE",MR:"MRSE",any:""};
+function tgtUse(dk){
+  const out=[];
+  for(const g in TGT) for(const ph in TGT[g]){
+    const tiers=new Set();
+    for(const site in TGT[g][ph]) (TGT[g][ph][site]||[]).forEach(o=>{ const regs=o.regs.concat(...(o.add||[]).map(a=>a.regs)); if(regs.some(r=>REG[r]&&REG[r].d===dk)) tiers.add(o.tier); });
+    if(!tiers.size) continue;
+    const gn=TG_N[g]||(Object.values(PATH).find(p=>p.g===g)||{}).n||g, pn=((PHL[g]&&PHL[g][ph])||(ph in PH_N?PH_N[ph]:ph)).replace(/（.*?）/,"");
+    const res=(RES_OF[g]||{})[ph]||(RES_OF[g]||{}).any||"";
+    out.push({lab:`${gn}${pn?"・"+pn:""}：${[...tiers].join("、")}`,res:(RES_OF[g]||{})[ph]?res:((RES_OF[g]||{}).any&&ph==="any"?res:"")});
+  }
+  return out;
+}
 function drugUse(){
   if(USE) return USE;
   USE={}; const keep={sys:S.sys,sub:S.sub,sev:S.sev,mdr:S.mdr};
@@ -3415,6 +3470,8 @@ function renderDrug(){
   if(ix.length) h+=`<div class="note"><b>交互作用（${ix.length}）</b><ul class="ixl">${ix.map(x=>`<li><span class="sev ${x.lv}">${{x:"禁忌",h:"高",m:"中"}[x.lv]}</span> ${x.w}：${x.fx}。${x.m}</li>`).join("")}</ul></div>`;
   const sp=spectrumOf(k), ck=cmpKeyOf(k);
   if(sp.length||ck) h+=`<div class="note"><b>${sp.length?"主要涵蓋（抗菌譜 ++／+）":"抗菌譜"}</b>${sp.length?`<div class="chips mt">${sp.map(([n,v])=>`<span class="chip static">${n}<span class="n" style="margin:0 0 0 6px">${SYM[v]}</span></span>`).join("")}</div>`:""}${ck?`<div class="srcs"><button class="btn" type="button" data-act="cmp-go" data-v="${k}">加入比較</button></div>`:""}</div>`;
+  const tu=tgtUse(k);
+  if(tu.length) h+=`<div class="note"><b>app 內出現的標靶治療（${tu.length}）</b><div class="chips mt">${tu.map(t=>t.res?`<button class="chip" type="button" data-act="res-go" data-v="${t.res}">${t.lab}</button>`:`<span class="chip static">${t.lab}</span>`).join("")}</div><div class="hint">可點的會開啟「抗藥」分頁的對應卡片。</div></div>`;
   const use=[...((drugUse()[k])||[])];
   if(use.length) h+=`<div class="note"><b>app 內出現的經驗性情境（${use.length}）</b><div class="chips mt">${use.map(id=>`<button class="chip" type="button" data-act="go-sub" data-v="${id}">${SUBDEF[id].n.includes(SYS[subSys(id)].n)?"":SYS[subSys(id)].n+"・"}${SUBDEF[id].n}</button>`).join("")}</div></div>`;
   h+=`</div></div>`;
@@ -3596,7 +3653,19 @@ const HEP = {
   ceftriaxone:{A:"不需調整",B:"不需調整",C:"不需調整",x:"合併明顯腎功能不全時，每日 ≤2 g 並密切監測",src:["CRO_LABEL"]},
   isavu:{A:"不需調整",B:"不需調整",C:"未研究；效益大於風險才用，監測毒性",src:["ISAVU_SPC"]},
   posa:{A:"不需調整（錠劑）",B:"不需調整（錠劑）",C:"不需調整（錠劑；未專門研究）",x:"口服懸液劑仿單無肝功能劑量建議",src:["POSA_LABEL"]},
-  mica:{A:"仿單未特別說明",B:"不需調整",C:"不需調整",src:["MICA_LABEL"]}
+  mica:{A:"仿單未特別說明",B:"不需調整",C:"不需調整",src:["MICA_LABEL"]},
+  // v1.7 依仿單補
+  amoxicillin:{A:"不需調整",B:"不需調整",C:"不需調整",x:"仿單無肝功能劑量調整",src:["AMX_LABEL"]},
+  amoxclav:{A:"不需調整，定期監測肝功能",B:"不需調整，定期監測肝功能",C:"不需調整，定期監測肝功能",x:"禁用：曾因 amoxicillin-clavulanate 發生膽汁滯留性黃疸或肝功能異常。肝毒性（含肝炎、膽汁滯留）多可逆，曾有死亡報告",src:["AMC_LABEL"]},
+  cephalexin:{A:"不需調整",B:"不需調整",C:"不需調整",x:"仿單無肝功能劑量；肝功能不全是 PT 延長的危險因子，需監測 PT",src:["LEX_LABEL"]},
+  aztreonam:{A:"不需調整",B:"不需調整",C:"不需調整",x:"肝臟為次要排除途徑，半衰期只略延長；仿單建議適當監測",src:["AZT_LABEL"]},
+  nitrofurantoin:{A:"不需調整劑量，定期監測肝功能",B:"不需調整劑量，定期監測肝功能",C:"不需調整劑量，定期監測肝功能",x:"禁用：曾因 nitrofurantoin 發生膽汁滯留性黃疸或肝功能異常。少見肝炎、慢性活動性肝炎、肝壞死（含死亡），出現肝炎立即停藥",src:["NITRO_LABEL"]},
+  mino:{A:"謹慎使用",B:"謹慎使用",C:"謹慎使用",x:"仿單：曾有肝毒性報告，肝功能不全或併用肝毒性藥物時謹慎；肝功能不全時半衰期 11–16 小時",src:["MINO_LABEL"]},
+  fdc:{A:"不需調整",B:"不需調整",C:"不需調整",x:"未研究；肝代謝為次要途徑，仿單不需調整",src:["FDC_LABEL"]},
+  ire:{A:"不需調整",B:"不需調整",C:"不需調整",x:"EU 仿單：治療期間密切監測肝功能（肝毒性風險）",src:["IRE_LABEL"]},
+  mev:{A:"不需調整",B:"不需調整",C:"不需調整",x:"Meropenem 不受肝功能影響、vaborbactam 不經肝代謝；EU 仿單建議監測肝功能（藥物性肝損傷）",src:["MEV_LABEL"]},
+  aza:{A:"不需調整",B:"不需調整",C:"不需調整",x:"曾有肝指數上升；肝功能不全者密切監測（avibactam 未在肝功能不全研究）",src:["AZA_SPC"]},
+  sud:{A:"不需調整",B:"不需調整",C:"不需調整",x:"未研究；兩成分都不經肝代謝，仿單不需調整",src:["SUD_LABEL"]}
 };
 function hepHTML(k){
   const h=HEP[k], cp=cpScore(S.cp);
@@ -3621,6 +3690,9 @@ Object.assign(REF,{
   MERINO18:{s:"MERINO 2018",f:"Harris PNA, et al. Effect of Piperacillin-Tazobactam vs Meropenem on 30-Day Mortality for Patients With E coli or Klebsiella pneumoniae Bloodstream Infection and Ceftriaxone Resistance: A Randomized Clinical Trial. JAMA 2018;320:984-94。30 天死亡率 12.3% vs 3.7%。"},
   ATTACK23:{s:"ATTACK 2023",f:"Kaye KS, et al. Efficacy and safety of sulbactam–durlobactam versus colistin for the treatment of patients with serious infections caused by Acinetobacter baumannii–calcoaceticus complex (ATTACK): a multicentre, randomised, active-controlled, phase 3, non-inferiority clinical trial. Lancet Infect Dis 2023;23:1072-84。CRAB 28 天死亡率 19%（12/63）vs colistin 32%（20/62）；腎毒性 13% vs 38%（兩組皆合併 imipenem）。"},
   FDC_LABEL:{s:"Cefiderocol 仿單",f:"FETROJA（cefiderocol）US Prescribing Information；EU Fetcroja SmPC。CrCl 60–119：2 g q8h（輸注 3 h）；≥120：2 g q6h；30–59：1.5 g q8h；15–29：1 g q8h；<15（含 HD）：0.75 g q12h，透析日於透析後；CRRT 依 effluent 流速。台灣：TFDA 2024-02 核准（cUTI、HABP／VABP），2024-05-27 上市（伏驖佳注射劑 1 公克，台灣塩野義）；健保 115/8/1 收載（BC28637209），給付規定 10.3.8。US PI 2026-07 修訂版已核對：劑量表不變；G(+)、厭氧菌無臨床意義活性；HABP／VABP 適應菌含 A. baumannii complex（Day 28 死亡率 34.6% vs meropenem 24.0%）；S. maltophilia 只有體外資料。"},
+  AMX_LABEL:{s:"Amoxicillin 仿單",f:"Amoxicillin capsules US Prescribing Information 第 7 節：probenecid、口服抗凝血劑（INR 上升）、allopurinol（皮疹增加）、口服避孕藥；無肝功能劑量調整。EMA PRAC（amoxicillin PSUSA 2022）：penicillin 可減少 methotrexate 排除、增加毒性。"},
+  MINO_LABEL:{s:"Minocycline 仿單",f:"MINOCIN（minocycline）US Prescribing Information：肝毒性（肝功能不全者謹慎）；交互作用：抗凝血劑、penicillin、含 Al／Ca／Mg 制酸劑與鐵劑、isotretinoin（假性腦瘤）、口服避孕藥、ergot；懷孕可能傷害胎兒。"},
+  MSD_MONO:{s:"MSD Manual：Monobactam",f:"MSD Manual Professional, Monobactams（2024）。Aztreonam 與其他 β-lactam 交叉過敏少見，但與 ceftazidime、cefiderocol 的 R1 側鏈相似。"},
   NHI_1038:{s:"健保 10.3.8",f:"全民健康保險藥品給付規定 10.3.8 Cefiderocol（如 Fetroja），115/8/1 生效：限 18 歲以上、對 cefiderocol 具感受性之多重抗藥性革蘭氏陰性菌所致 (1) 複雜性泌尿道感染（含腎盂腎炎）、(2) HABP／VABP、(3) 其他高度懷疑或證實為多重抗藥性革蘭氏陰性菌感染。需經感染科專科醫師會診確認後使用，申報檢附會診紀錄；每使用滿 7 天需再會診，療程原則不超過 14 天，延長需感染科再次會診認可。",u:"https://www.nhi.gov.tw/ch/dl-100548-1ed346fd7357425281179faa0711e2e4-1.pdf"},
   IRE_LABEL:{s:"Imipenem-relebactam 仿單",f:"RECARBRIO US Prescribing Information。CrCl ≥90：1.25 g q6h（輸注 30 min）；60–89：1 g；30–59：0.75 g；15–29 或 HD：0.5 g q6h（透析後）；<15 未透析不建議（除非 48 小時內開始透析）。台灣：瑞必優乾粉注射劑（美商默沙東），健保 114/1/1 收載（BC283922A5），給付規定依通則及 10.5.4。"},
   MEV_LABEL:{s:"Meropenem-vaborbactam 仿單",f:"VABOMERE US Prescribing Information（2024-12 修訂）。eGFR ≥50：4 g（2 g/2 g）q8h（輸注 3 h）；30–49：2 g q8h；15–29：2 g q12h；<15：1 g q12h；HD 於透析後。仿單依 eGFR（MDRD）分段，app 以 CrCl 帶入。台灣：查無許可證資料，請確認。"},
@@ -3641,11 +3713,11 @@ Object.assign(UPDN,{
   DTR26N:"IDSA AMR 2026：DTR P. aeruginosa 泌尿道外首選 ceftolozane-tazobactam、ceftazidime-avibactam、imipenem-relebactam，cefiderocol 為替代；MBL 型首選 cefiderocol；肺炎優先 ceftolozane-tazobactam。"
 });
 Object.assign(D,{
-  fdc:{n:"Cefiderocol",bl:"ceph",rank:7,restrict:true,brand:"Fetroja（伏驖佳）"},
-  ire:{n:"Imipenem-relebactam",bl:"carb",rank:7,restrict:true,brand:"Recarbrio（瑞必優）"},
-  mev:{n:"Meropenem-vaborbactam",bl:"carb",rank:7,restrict:true,brand:"Vabomere",tw:"none"},
-  aza:{n:"Aztreonam-avibactam",bl:"mono",rank:7,restrict:true,brand:"Emblaveo",tw:"none"},
-  sud:{n:"Sulbactam-durlobactam",bl:"pen",rank:7,restrict:true,brand:"Xacduro",tw:"none"}
+  fdc:{n:"Cefiderocol",bl:"ceph",rank:7,restrict:true,brand:"Fetroja（伏驖佳）",preg:"無人類懷孕資料；cephalosporin 類懷孕使用未見重大畸形，動物試驗無胚胎毒性"},
+  ire:{n:"Imipenem-relebactam",bl:"carb",rank:7,restrict:true,brand:"Recarbrio（瑞必優）",preg:"人類資料不足；動物：imipenem-cilastatin 猴胚胎流失、relebactam 小鼠胎兒異常，需告知風險"},
+  mev:{n:"Meropenem-vaborbactam",bl:"carb",rank:7,restrict:true,brand:"Vabomere",tw:"none",preg:"人類資料不足；動物：vaborbactam 兔子畸形（臨床意義不明）"},
+  aza:{n:"Aztreonam-avibactam",bl:"mono",rank:7,restrict:true,brand:"Emblaveo",tw:"none",preg:"資料有限；只在明確需要、母體效益大於胎兒風險時使用"},
+  sud:{n:"Sulbactam-durlobactam",bl:"pen",rank:7,restrict:true,brand:"Xacduro",tw:"none",preg:"無 sulbactam-durlobactam 懷孕資料（sulbactam 合併 ampicillin 的病例報告未見風險）"}
 });
 [["Penicillin","sud"],["Cephalosporin","fdc"],["Carbapenem／Monobactam","ire"],["Carbapenem／Monobactam","mev"],["Carbapenem／Monobactam","aza"]].forEach(([g,k])=>{ const x=DGRP.find(r=>r[0]===g); if(x&&!x[1].includes(k)) x[1].push(k); });
 Object.assign(REG,{
