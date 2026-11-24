@@ -140,8 +140,9 @@ if(on("cmp")){
   for(const r of ["ESBL","CRE"]) for(const k of BK){ n++; const v=A.cmpV(k,r); if(![0,1,2,3].includes(v)) fails.push(["cmp-x",{r,k},"值錯 "+v]);
     const x=A.XROWS[r].v[k]; if(x){ if(!x[1]||!x[2]) fails.push(["cmp-x",{r,k},"缺說明或出處"]); if(A.SPV[k][5]===0&&x[0]>0) fails.push(["cmp-x",{r,k},"G(−) 無效卻有 ESBL／CRE 值"]); } }
   // 臨床一致性：CRE 不應有 ≥ +；carbapenem ESBL ++；ESBL ≤ 一般 G(−)
-  // v1.1：只有 ceftazidime-avibactam 可在 CRE 列 ≥ +（KPC、OXA-48）
-  for(const k of BK){ n++; if(k!=="cza"&&A.cmpV(k,"CRE")>=2) fails.push(["cmp-c",{k},"CRE ≥ +"]); if(A.cmpV(k,"ESBL")>A.SPV[k][5]) fails.push(["cmp-c",{k},"ESBL 高於一般 G(−)"]); }
+  // v1.1：只有 ceftazidime-avibactam 可在 CRE 列 ≥ +（KPC、OXA-48）；v1.6 加 cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam
+  const CRE_OK=["cza","fdc","ire","mev","aza"];
+  for(const k of BK){ n++; if(!CRE_OK.includes(k)&&A.cmpV(k,"CRE")>=2) fails.push(["cmp-c",{k},"CRE ≥ +"]); if(A.cmpV(k,"ESBL")>A.SPV[k][5]) fails.push(["cmp-c",{k},"ESBL 高於一般 G(−)"]); }
   for(const k of ["etp","ipm","mem"]){ n++; if(A.cmpV(k,"ESBL")!==3) fails.push(["cmp-c",{k},"carbapenem ESBL 非 ++"]); if(A.cmpV(k,"CRE")!==0) fails.push(["cmp-c",{k},"carbapenem CRE 非 −"]); }
   // v1.1 CZA／CTZ：臨床一致性與逐格依據
   { n++; const V=A.SPV, e=[];
@@ -150,11 +151,29 @@ if(on("cmp")){
     if(V.cza[7]!==3||V.ctz[7]!==3) e.push("PsA 非 ++"); if(V.cza[9]>0) e.push("CZA 厭氧菌非 −");
     for(const k of ["cza","ctz"]){ if(A.cmpV(k,"ESBL")>1) e.push(k+" ESBL 高於 ±（IDSA 建議保留）"); for(let c=0;c<11;c++){ const x=A.CELLN[k][c]; if(!x||!x[0]||!x[1].length) e.push(k+" 第 "+c+" 欄缺依據"); else x[1].forEach(r=>{ if(!A.REF[r]) e.push("缺 REF "+r); }); } }
     if(e.length) fails.push(["cmp-new",{},e.join("；")]); }
+  // v1.6 新加入抗菌譜的藥：逐欄依據齊全；臨床一致性
+  { n++; const V=A.SPV, e=[], NEW=["amx","amc","lex","azt","nit","mino","fdc","ire","mev","aza","sud"];
+    for(const k of NEW){ if(!BK.includes(k)) { e.push(k+" 不在矩陣"); continue; } for(let c=0;c<11;c++){ const x=A.CELLN[k]&&A.CELLN[k][c]; if(!x||!x[0]||!x[1].length) e.push(k+" 第 "+c+" 欄缺依據"); else x[1].forEach(r=>{ if(!A.REF[r]) e.push("缺 REF "+r); }); } }
+    for(const k of ["fdc","aza","azt"]) for(let c=0;c<5;c++) if(V[k][c]) e.push(k+" G(+) 非 −");
+    if(V.sud.some((x,i)=>i!==8&&x)||V.sud[8]!==3) e.push("SUD 只應涵蓋 A. baumannii");
+    if(V.fdc[8]!==1) e.push("FDC A. baumannii 應為 ±（只作合併或過渡）");
+    if(V.mev[7]>V.mem[7]||V.mev[8]>V.mem[8]) e.push("MEV 對 PsA／Ab 不應高於 meropenem");
+    if(V.ire[8]>V.ipm[8]) e.push("IRE 對 Ab 不應高於 imipenem");
+    for(const k of ["fdc","ire","mev","aza"]) if(A.cmpV(k,"ESBL")>1) e.push(k+" ESBL 高於 ±（IDSA 建議保留）");
+    if(A.cmpV("amc","ESBL")) e.push("AMC ESBL 非 −");
+    for(const k of ["amx","amc","lex","cfz"]) if(A.cmpV(k,"CRE")) e.push(k+" CRE 非 −");
+    for(const k of ["fdc","aza","azt","mev","ire","fep"]) if(V[k][9]>0&&["fdc","aza","azt"].includes(k)) e.push(k+" 厭氧菌非 −");
+    if(A.FCOLS.some((c,i)=>A.FV.some(r=>r.length!==A.FCOLS.length))) e.push("黴菌矩陣欄數不符");
+    if(e.length) fails.push(["cmp-v16",{},e.join("；")]); }
   // 管制抗生素在單一欄或多欄建議中排在最後、不進合併方案
   for(const cols of [[5],[7],[5,7],[6,7],[5,6,7],[3,7],[2,7],[7,9],[5,9]]) run("spec-adv",{tab:"spec",spec:{view:"bac",cols}},()=>A.render("spec"),(t,h)=>{
-    if(/合併：[^<]*(Ceftazidime-avibactam|Ceftolozane-tazobactam|Colistin)/.test(t)) return "管制抗生素進入合併方案";
-    const seg=h.split("單一藥物即可涵蓋")[1]; if(seg){ const s1=seg.split("</div></div>")[0]; const iR=s1.search(/Ceftazidime-avibactam|Ceftolozane-tazobactam|Colistin/), iN=s1.search(/Meropenem|Piperacillin|Cefepime|Imipenem/); if(iR>=0&&iN>iR) return "管制抗生素排在非管制藥前面"; }
+    const RX=/Ceftazidime-avibactam|Ceftolozane-tazobactam|Colistin|Cefiderocol|Imipenem-relebactam|Meropenem-vaborbactam|Aztreonam-avibactam|Sulbactam-durlobactam/;
+    if(new RegExp("合併：[^<]*("+RX.source+")").test(t)) return "管制抗生素進入合併方案";
+    if(/合併：[^<]*Nitrofurantoin/.test(t)) return "只限膀胱炎的藥進入合併方案";
+    const seg=h.split("單一藥物即可涵蓋")[1]; if(seg){ const s1=seg.split("</div></div>")[0]; if(/Nitrofurantoin/.test(s1)) return "只限膀胱炎的藥列為單一涵蓋"; const iR=s1.search(RX), iN=s1.search(/Meropenem(?!-vabor)|Piperacillin|Cefepime|Imipenem-cilastatin/); if(iR>=0&&iN>iR) return "管制抗生素排在非管制藥前面"; }
     return ""; });
+  // v1.6：nitrofurantoin 出現在單欄清單時要加註只限膀胱炎
+  for(const c of [3,5]) run("spec-site",{tab:"spec",spec:{view:"bac",cols:[c]}},()=>A.render("spec"),t=>/Nitrofurantoin/.test(t)&&!/Nitrofurantoin：只限膀胱炎|Nitrofurantoin（只限膀胱炎）/.test(t)?"nitrofurantoin 未加註":"");
   const chk=(t,h,keys,fun)=>{
     const nm=fun?keys.map(k=>A.FCOLS.find(c=>c[0]===k)[1]):keys.map(k=>{const r=A.SPEC_ROWS.find(x=>x[0]===k);return r[4]||A.D[r[1]].n;});
     if(!nm.every(x=>t.includes(x))) return "缺藥名";

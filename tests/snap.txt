@@ -110,6 +110,8 @@ Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
 替代
 條件：院內 E. coli TMP-SMX 抗藥率
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 用法：
 用法：
@@ -298,7 +300,9 @@ Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
 替代
 條件：院內 E. coli TMP-SMX 抗藥率
 正常腎功能劑量・填腎功能 ›
-比較其中 2 個藥 ›
+比較這 2 個藥 ›
+比較這 3 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 用法：
 用法：
@@ -472,6 +476,8 @@ Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無需腎調整
 用法：
@@ -668,7 +674,9 @@ Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
-比較其中 2 個藥 ›
+比較這 2 個藥 ›
+比較這 3 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無需腎調整
 無需腎調整
@@ -835,6 +843,8 @@ Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
 更新
 替代
 條件：院內 E. coli TMP-SMX 抗藥率
+比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 用法：
 用法：
@@ -1024,7 +1034,9 @@ Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
 更新
 替代
 條件：院內 E. coli TMP-SMX 抗藥率
-比較其中 2 個藥 ›
+比較這 2 個藥 ›
+比較這 3 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 用法：
 用法：
@@ -1265,7 +1277,10 @@ Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
-比較其中 2 個藥 ›
+比較這 2 個藥 ›
+比較這 3 個藥 ›
+比較這 3 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無需腎調整
 無需腎調整
@@ -1509,7 +1524,10 @@ Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
-比較其中 2 個藥 ›
+比較這 2 個藥 ›
+比較這 3 個藥 ›
+比較這 3 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無需腎調整
 無需腎調整
@@ -1753,7 +1771,10 @@ Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
-比較其中 2 個藥 ›
+比較這 2 個藥 ›
+比較這 3 個藥 ›
+比較這 3 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無需腎調整
 無需腎調整
@@ -1969,6 +1990,9 @@ Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
+比較這 3 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無需腎調整
 用法：
@@ -2171,6 +2195,9 @@ Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
+比較這 3 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無需腎調整
 無需腎調整
@@ -2546,8 +2573,8 @@ Yahav 2019
 更新
 條件：僅限先前培養感受或院內 FQ 抗藥率
 正常腎功能劑量・填腎功能 ›
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -2929,8 +2956,8 @@ Yahav 2019
 更新
 條件：僅限先前培養感受或院內 FQ 抗藥率
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -3308,8 +3335,8 @@ Yahav 2019
 更新
 更新
 條件：僅限先前培養感受或院內 FQ 抗藥率
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -3590,7 +3617,7 @@ Yahav 2019
 更新
 更新
 正常腎功能劑量・填腎功能 ›
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -3859,7 +3886,7 @@ Yahav 2019
 更新
 更新
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -4124,7 +4151,7 @@ Yahav 2019
 更新
 更新
 更新
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -4376,6 +4403,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
@@ -4654,6 +4682,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
@@ -4930,6 +4959,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
@@ -6107,8 +6137,8 @@ Yahav 2019
 更新
 條件：僅限先前培養感受或院內 FQ 抗藥率
 正常腎功能劑量・填腎功能 ›
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -6494,8 +6524,8 @@ Yahav 2019
 更新
 條件：僅限先前培養感受或院內 FQ 抗藥率
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -6877,8 +6907,8 @@ Yahav 2019
 更新
 更新
 條件：僅限先前培養感受或院內 FQ 抗藥率
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -7162,7 +7192,7 @@ Yahav 2019
 更新
 更新
 正常腎功能劑量・填腎功能 ›
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -7438,7 +7468,7 @@ Yahav 2019
 更新
 更新
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -7710,7 +7740,7 @@ Yahav 2019
 更新
 更新
 更新
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -7966,6 +7996,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
@@ -8246,6 +8277,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
@@ -8524,6 +8556,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
@@ -9825,8 +9858,8 @@ Warfarin：INR 上升。監測 INR
 更新
 更新
 正常腎功能劑量・填腎功能 ›
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -10126,8 +10159,8 @@ Warfarin：INR 上升。監測 INR
 更新
 更新
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -10422,8 +10455,8 @@ Warfarin：INR 上升。監測 INR
 更新
 更新
 更新
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -10715,7 +10748,7 @@ Warfarin：INR 上升。監測 INR
 更新
 更新
 正常腎功能劑量・填腎功能 ›
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -11015,7 +11048,7 @@ Warfarin：INR 上升。監測 INR
 更新
 更新
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -11310,7 +11343,7 @@ Warfarin：INR 上升。監測 INR
 更新
 更新
 更新
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -11538,6 +11571,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
@@ -11775,6 +11809,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
@@ -12422,6 +12457,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
@@ -15998,6 +16034,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
@@ -16303,6 +16340,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
@@ -16606,6 +16644,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
@@ -19081,6 +19120,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無需腎調整
@@ -19574,6 +19614,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無需腎調整
@@ -19847,6 +19888,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
@@ -23227,6 +23269,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
@@ -23496,6 +23539,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
@@ -24230,7 +24274,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更新
 正常腎功能劑量・填腎功能 ›
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -24725,7 +24769,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -25217,7 +25261,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 更新
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -25676,7 +25720,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 更新
 正常腎功能劑量・填腎功能 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
@@ -26132,7 +26176,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更新
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
@@ -26586,7 +26630,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 更改
 更新
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
@@ -26898,6 +26942,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
@@ -28118,6 +28163,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
@@ -28819,8 +28865,8 @@ Yahav 2019
 更新
 條件：僅限先前培養感受或院內 FQ 抗藥率
 正常腎功能劑量・填腎功能 ›
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -29197,8 +29243,8 @@ Yahav 2019
 更新
 條件：僅限先前培養感受或院內 FQ 抗藥率
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -29571,8 +29617,8 @@ Yahav 2019
 更新
 更新
 條件：僅限先前培養感受或院內 FQ 抗藥率
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -29853,7 +29899,7 @@ Yahav 2019
 更新
 更新
 正常腎功能劑量・填腎功能 ›
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -30126,7 +30172,7 @@ Yahav 2019
 更新
 更新
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -30395,7 +30441,7 @@ Yahav 2019
 更新
 更新
 更新
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 用法：
@@ -30648,6 +30694,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
@@ -30925,6 +30972,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
@@ -31200,6 +31248,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
@@ -33543,6 +33592,7 @@ Warfarin：INR 上升。監測 INR
 標靶治療
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 用法：
@@ -36313,6 +36363,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 2 個藥 ›
 無需腎調整
@@ -39444,6 +39495,7 @@ Warfarin：INR 上升。監測 INR
 標靶治療
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 2 個藥 ›
 無需腎調整
@@ -42814,6 +42866,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 無需腎調整
@@ -45908,6 +45961,7 @@ Warfarin：INR 上升。監測 INR
 比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 無需腎調整
@@ -46432,6 +46486,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 2 個藥 ›
@@ -49045,6 +49100,7 @@ Warfarin：INR 上升。監測 INR
 標靶治療
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 2 個藥 ›
 無需腎調整
@@ -52054,6 +52110,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
 無需腎調整
@@ -52263,6 +52320,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
 無需腎調整
@@ -56320,6 +56378,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
 無需腎調整
@@ -58308,7 +58367,7 @@ Yahav 2019
 更新
 更新
 正常腎功能劑量・填腎功能 ›
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 無 sepsis
 無需腎調整
 用法：
@@ -58530,7 +58589,7 @@ Yahav 2019
 更新
 更新
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 無 sepsis
 無需腎調整
 用法：
@@ -58750,7 +58809,7 @@ Yahav 2019
 更改
 更新
 更新
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 無 sepsis
 無需腎調整
 用法：
@@ -58977,7 +59036,7 @@ Yahav 2019
 更新
 更新
 正常腎功能劑量・填腎功能 ›
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 無 sepsis
 用法：
 療程
@@ -59207,7 +59266,7 @@ Yahav 2019
 更新
 更新
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 無 sepsis
 用法：
 療程
@@ -59433,7 +59492,7 @@ Yahav 2019
 更改
 更新
 更新
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 無 sepsis
 用法：
 療程
@@ -59616,6 +59675,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
 無需腎調整
@@ -59812,6 +59872,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
 無需腎調整
@@ -60654,6 +60715,7 @@ cIAI・社區輕中度
 更改
 替代（單用）
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 無需腎調整
@@ -60948,6 +61010,7 @@ cIAI・社區輕中度
 正常劑量（CrCl >30）
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 無需腎調整
@@ -61241,6 +61304,7 @@ cIAI・社區輕中度
 更改
 更改
 替代（單用）
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 無需腎調整
@@ -61465,6 +61529,7 @@ cIAI・社區輕中度
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 無需腎調整
@@ -61694,6 +61759,7 @@ cIAI・社區輕中度
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 無需腎調整
@@ -62549,6 +62615,7 @@ cIAI・重症或醫療照護相關
 替代（合併）
 正常腎功能劑量・填腎功能 ›
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -62904,6 +62971,7 @@ cIAI・重症或醫療照護相關
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -63254,6 +63322,7 @@ cIAI・重症或醫療照護相關
 更改
 更改
 替代（合併）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 無 sepsis
 無需腎調整
@@ -63608,6 +63677,7 @@ cIAI・重症或醫療照護相關
 更改
 替代（合併）
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 無 sepsis
 無需腎調整
@@ -63964,6 +64034,7 @@ cIAI・重症或醫療照護相關
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -64315,6 +64386,7 @@ cIAI・重症或醫療照護相關
 更改
 替代（合併）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -64569,6 +64641,7 @@ cIAI・重症或醫療照護相關
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
@@ -64828,6 +64901,7 @@ cIAI・重症或醫療照護相關
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
@@ -66244,6 +66318,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 正常腎功能劑量・填腎功能 ›
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 用法：
@@ -66496,6 +66571,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 用法：
@@ -66745,6 +66821,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 或
 更改
 更改
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 無需腎調整
 無需腎調整
@@ -67041,6 +67118,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 更改
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 用法：
@@ -67344,6 +67422,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 用法：
@@ -67642,6 +67721,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 用法：
@@ -67850,6 +67930,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 無需腎調整
@@ -68057,6 +68138,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
@@ -68843,6 +68925,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 條件：臨床改善、感受時
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -69114,6 +69197,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 條件：臨床改善、感受時
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -69383,6 +69467,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 更改
 條件：臨床改善、感受時
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -69655,6 +69740,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 條件：臨床改善、感受時
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -69926,6 +70012,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 條件：臨床改善、感受時
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -70195,6 +70282,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 更改
 條件：臨床改善、感受時
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -70408,6 +70496,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
 無需腎調整
@@ -70629,6 +70718,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
 無需腎調整
@@ -71165,6 +71255,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 更改
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 治療後需次發性預防（ciprofloxacin 或 TMP-SMX）。
 無 sepsis
 無需腎調整
@@ -71371,6 +71462,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 治療後需次發性預防（ciprofloxacin 或 TMP-SMX）。
 無 sepsis
 無需腎調整
@@ -71576,6 +71668,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 或
 更改
 更改
+比較這 2 個藥 ›
 治療後需次發性預防（ciprofloxacin 或 TMP-SMX）。
 無 sepsis
 無需腎調整
@@ -71784,6 +71877,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 更改
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 治療後需次發性預防（ciprofloxacin 或 TMP-SMX）。
 無 sepsis
 無需腎調整
@@ -71990,6 +72084,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 治療後需次發性預防（ciprofloxacin 或 TMP-SMX）。
 無 sepsis
 無需腎調整
@@ -72195,6 +72290,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 或
 更改
 更改
+比較這 2 個藥 ›
 治療後需次發性預防（ciprofloxacin 或 TMP-SMX）。
 無 sepsis
 無需腎調整
@@ -72373,6 +72469,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 治療後需次發性預防（ciprofloxacin 或 TMP-SMX）。
 無 sepsis
@@ -72560,6 +72657,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 治療後需次發性預防（ciprofloxacin 或 TMP-SMX）。
 無 sepsis
@@ -73094,6 +73192,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 替代（單用）
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -73388,6 +73487,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 正常劑量（CrCl >30）
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -73681,6 +73781,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 更改
 替代（單用）
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -74020,6 +74121,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 替代（合併）
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 無 sepsis
 無需腎調整
@@ -74368,6 +74470,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -74711,6 +74814,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 替代（合併）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 無 sepsis
 無需腎調整
 無需腎調整
@@ -74941,6 +75045,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
 無需腎調整
@@ -75170,6 +75275,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
 無需腎調整
@@ -81619,6 +81725,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 海水接觸／肝硬化（Vibrio）
 無需腎調整
@@ -82607,6 +82714,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 海水接觸／肝硬化（Vibrio）
 無需腎調整
@@ -82755,6 +82863,7 @@ Streptococcus pyogenes（GAS）
 更新
 更新
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 用法：
 療程
 皮膚軟組織
@@ -82886,6 +82995,7 @@ Streptococcus pyogenes（GAS）
 更新
 更新
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 無需腎調整；>14 天注意血小板低下
@@ -82992,6 +83102,7 @@ Streptococcus pyogenes（GAS）
 更新
 更新
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 用法：
 療程
 皮膚軟組織
@@ -83127,6 +83238,7 @@ Streptococcus pyogenes（GAS）
 更新
 更新
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 無需腎調整
@@ -83231,6 +83343,7 @@ Streptococcus pyogenes（GAS）
 更改
 更新
 更新
+比較這 2 個藥 ›
 用法：
 療程
 皮膚軟組織
@@ -83364,6 +83477,7 @@ Streptococcus pyogenes（GAS）
 更改
 更新
 更新
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 無需腎調整；>14 天注意血小板低下
@@ -84313,6 +84427,7 @@ Streptococcus pyogenes（GAS）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 無導管者尿液培養出 S. aureus：抽血培養，懷疑血行性感染（SAB）。
 無需腎調整
 用法：
@@ -84435,6 +84550,7 @@ Streptococcus pyogenes（GAS）
 更新
 標靶治療
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 無需腎調整
 用法：
 用法：
@@ -84558,6 +84674,7 @@ Streptococcus pyogenes（GAS）
 標靶治療
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 無需腎調整
 用法：
@@ -84741,6 +84858,8 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 用法：
@@ -84943,6 +85062,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 用法：
 用法：
 用法：
@@ -85100,6 +85220,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 標靶治療
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 用法：
@@ -85247,6 +85368,7 @@ Streptococcus pyogenes（GAS）
 標靶治療
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 無指引直接建議
 無指引直接建議
 無指引直接建議
@@ -90084,6 +90206,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 無需腎調整
@@ -90464,6 +90587,7 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 無需腎調整；不用於 UTI（尿中濃度低）
 用法：
 用法：
@@ -90699,6 +90823,7 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 正常劑量（CrCl >30）
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 用法：
@@ -90930,6 +91055,7 @@ Warfarin：INR 上升。監測 INR
 或
 更改
 更改
+比較這 2 個藥 ›
 無需腎調整；不用於 UTI（尿中濃度低）
 用法：
 用法：
@@ -91822,6 +91948,7 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 無需腎調整；不用於 UTI（尿中濃度低）
 用法：
 用法：
@@ -92128,6 +92255,7 @@ Warfarin：INR 上升。監測 INR
 更改
 正常劑量（CrCl >30）
 正常劑量（CrCl >30）
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 用法：
@@ -92427,6 +92555,7 @@ Warfarin：INR 上升。監測 INR
 或
 更改
 更改
+比較這 2 個藥 ›
 無需腎調整；不用於 UTI（尿中濃度低）
 用法：
 用法：
@@ -93636,6 +93765,7 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 用法：
 用法：
@@ -93971,6 +94101,7 @@ Warfarin：INR 上升。監測 INR
 更改
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 用法：
 用法：
@@ -94297,6 +94428,7 @@ Warfarin：INR 上升。監測 INR
 或
 更改
 更改
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 用法：
 用法：
@@ -95715,6 +95847,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更新
 正常腎功能劑量・填腎功能 ›
 每 2 週追蹤影像至臨床治癒。
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 無需腎調整；不用於 UTI（尿中濃度低）
@@ -96097,6 +96230,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 正常劑量（CrCl >30）
 正常劑量（CrCl >30）
 每 2 週追蹤影像至臨床治癒。
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 無需腎調整
@@ -96471,6 +96605,7 @@ Warfarin：INR 上升。監測 INR，考慮減量
 更改
 更新
 每 2 週追蹤影像至臨床治癒。
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 無需腎調整；不用於 UTI（尿中濃度低）
@@ -97544,6 +97679,7 @@ Warfarin：INR 上升。監測 INR
 更改
 未區分：依社區型腦膜炎處理；>50 歲、免疫低下、酗酒者加 ampicillin。
 正常腎功能劑量・填腎功能 ›
+比較這 2 個藥 ›
 無需腎調整；不用於 UTI（尿中濃度低）
 用法：
 用法：
@@ -97799,6 +97935,7 @@ Warfarin：INR 上升。監測 INR
 未區分：依社區型腦膜炎處理；>50 歲、免疫低下、酗酒者加 ampicillin。
 正常劑量（CrCl >30）
 正常劑量（CrCl >30）
+比較這 2 個藥 ›
 無需腎調整
 無需腎調整
 用法：
@@ -98048,6 +98185,7 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 未區分：依社區型腦膜炎處理；>50 歲、免疫低下、酗酒者加 ampicillin。
+比較這 2 個藥 ›
 無需腎調整；不用於 UTI（尿中濃度低）
 用法：
 用法：
@@ -108508,6 +108646,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
 無需腎調整
@@ -111218,6 +111357,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
@@ -114414,6 +114554,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 清創取骨培養；穩定後可改高生體可用率口服藥（約 1 週 IV 後），效果與 IV 相當。
@@ -117689,6 +117830,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
 無需腎調整
@@ -119757,6 +119899,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 無 sepsis
@@ -122722,6 +122865,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 清創取骨培養；穩定後可改高生體可用率口服藥（約 1 週 IV 後），效果與 IV 相當。
 無 sepsis
@@ -124274,6 +124418,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 無需腎調整
@@ -124539,6 +124684,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎調整
 無需腎調整
@@ -128321,6 +128467,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 比較這 3 個藥 ›
 比較這 4 個藥 ›
@@ -128647,6 +128794,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥35）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 比較這 3 個藥 ›
@@ -130550,6 +130698,7 @@ Voriconazole
 更新
 替代
 標靶治療
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 比較這 4 個藥 ›
@@ -134632,6 +134781,7 @@ Warfarin：INR 上升。監測 INR
 條件：感受時
 標靶治療
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無需腎調整
 用法：
@@ -135230,6 +135380,7 @@ Warfarin：INR 上升。監測 INR
 條件：感受時
 標靶治療
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無需腎調整
 用法：
@@ -135570,7 +135721,7 @@ K. pneumoniae
 Klebsiella pneumoniae
 Levofloxacin
 Levofloxacin
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MDR 風險：90 天內 IV 抗生素、septic shock、ARDS、住院 ≥5 天、急性透析。台灣 ICU 以 CRAB、K. pneumoniae（含 CRKP）、P. aeruginosa 為主，有帶菌史者會診感染科。
 MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem
@@ -135671,6 +135822,7 @@ Warfarin：INR 上升。監測 INR
 替代（多為兩藥合併）
 標靶治療
 正常劑量（CrCl >30）
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無需腎調整
 用法：
@@ -138082,6 +138234,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無需腎調整
 無需腎調整
@@ -138992,6 +139145,7 @@ Warfarin：INR 上升。監測 INR
 正常劑量（CrCl ≥30）
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無需腎調整
 無需腎調整
@@ -139497,7 +139651,7 @@ Klebsiella pneumoniae
 Levofloxacin
 Levofloxacin
 Linezolid
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MDR 風險：90 天內 IV 抗生素、septic shock、ARDS、住院 ≥5 天、急性透析。台灣 ICU 以 CRAB、K. pneumoniae（含 CRKP）、P. aeruginosa 為主，有帶菌史者會診感染科。
 MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem
@@ -139640,6 +139794,7 @@ Warfarin：INR 上升。監測 INR
 標靶治療
 正常劑量（CrCl >30）
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 4 個藥 ›
 無需腎調整
@@ -141495,6 +141650,7 @@ Warfarin：INR 上升。監測 INR
 條件：感受時
 標靶治療
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無需腎調整
 用法：
@@ -141869,6 +142025,7 @@ Warfarin：INR 上升。監測 INR
 條件：感受時
 標靶治療
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無需腎調整
 用法：
@@ -141995,7 +142152,7 @@ K. pneumoniae
 Klebsiella pneumoniae
 Levofloxacin
 Levofloxacin
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MDR 風險：90 天內 IV 抗生素、septic shock、ARDS、住院 ≥5 天、急性透析。台灣 ICU 以 CRAB、K. pneumoniae（含 CRKP）、P. aeruginosa 為主，有帶菌史者會診感染科。
 MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem
@@ -142097,6 +142254,7 @@ Warfarin：INR 上升。監測 INR
 替代（多為兩藥合併）
 標靶治療
 正常劑量（CrCl >30）
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無需腎調整
 用法：
@@ -143686,6 +143844,7 @@ Warfarin：INR 上升。監測 INR
 條件：感受時
 標靶治療
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無需腎調整
 用法：
@@ -144272,6 +144431,7 @@ Warfarin：INR 上升。監測 INR
 條件：感受時
 標靶治療
 正常劑量（CrCl ≥30）
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無需腎調整
 用法：
@@ -147659,6 +147819,7 @@ Warfarin、sulfonylurea、phenytoin：CYP2C9 抑制，濃度上升。監測 INR�
 替代
 條件：臨床穩定、菌種感受、血培養轉陰後，盡早改口服
 標靶治療
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 無需腎、肝調整
 無需腎、肝調整；尿中濃度低
@@ -150387,6 +150548,41 @@ Yahav 2019
 +
 +
 +
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
 ++
 ++
 ++
@@ -150439,12 +150635,17 @@ Yahav 2019
 ++
 A. baumannii
 Amikacin
+Amoxicillin
+Amoxicillin-clavulanate
 AmpC 菌
 Ampicillin
 Ampicillin-sulbactam
 Azithromycin
+Aztreonam
+Aztreonam-avibactam
 Cefazolin（1st）
 Cefepime
+Cefiderocol
 Cefmetazole
 Cefoperazone-sulbactam
 Ceftazidime
@@ -150453,6 +150654,7 @@ Ceftobiprole
 Ceftolozane-tazobactam
 Ceftriaxone
 Cefuroxime（2nd）
+Cephalexin（1st）
 Ciprofloxacin
 Clindamycin
 Colistin（colistimethate）
@@ -150467,13 +150669,17 @@ Fusidic acid
 GNB
 Gentamicin
 Imipenem-cilastatin
+Imipenem-relebactam
 Levofloxacin
 Linezolid
 MRSA
 MSSA
 Meropenem
+Meropenem-vaborbactam
 Metronidazole
+Minocycline
 Moxifloxacin
+Nitrofurantoin
 Oxacillin
 P. aeruginosa
 PK/PD
@@ -150481,6 +150687,7 @@ Penicillin G
 Piperacillin-tazobactam
 Rifampin
 Strep
+Sulbactam-durlobactam
 TMP-SMX
 Teicoplanin
 Tigecycline
@@ -150538,6 +150745,92 @@ Vancomycin
 ±
 ±
 ±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
 −
 −
 −
@@ -150873,6 +151166,41 @@ Vancomycin
 +
 +
 +
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
 ++
 ++
 ++
@@ -150925,12 +151253,17 @@ Vancomycin
 ++
 A. baumannii
 Amikacin
+Amoxicillin
+Amoxicillin-clavulanate
 AmpC 菌
 Ampicillin
 Ampicillin-sulbactam
 Azithromycin
+Aztreonam
+Aztreonam-avibactam
 Cefazolin（1st）
 Cefepime
+Cefiderocol
 Cefmetazole
 Cefoperazone-sulbactam
 Ceftazidime
@@ -150939,6 +151272,7 @@ Ceftobiprole
 Ceftolozane-tazobactam
 Ceftriaxone
 Cefuroxime（2nd）
+Cephalexin（1st）
 Ciprofloxacin
 Clindamycin
 Colistin（colistimethate）
@@ -150953,13 +151287,17 @@ Fusidic acid
 GNB
 Gentamicin
 Imipenem-cilastatin
+Imipenem-relebactam
 Levofloxacin
 Linezolid
 MRSA
 MSSA
 Meropenem
+Meropenem-vaborbactam
 Metronidazole
+Minocycline
 Moxifloxacin
+Nitrofurantoin
 Oxacillin
 P. aeruginosa
 PK/PD
@@ -150967,6 +151305,7 @@ Penicillin G
 Piperacillin-tazobactam
 Rifampin
 Strep
+Sulbactam-durlobactam
 TMP-SMX
 Teicoplanin
 Tigecycline
@@ -151024,6 +151363,92 @@ Vancomycin
 ±
 ±
 ±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
 −
 −
 −
@@ -151359,6 +151784,41 @@ Vancomycin
 +
 +
 +
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
+++
 ++
 ++
 ++
@@ -151411,12 +151871,17 @@ Vancomycin
 ++
 A. baumannii
 Amikacin
+Amoxicillin
+Amoxicillin-clavulanate
 AmpC 菌
 Ampicillin
 Ampicillin-sulbactam
 Azithromycin
+Aztreonam
+Aztreonam-avibactam
 Cefazolin（1st）
 Cefepime
+Cefiderocol
 Cefmetazole
 Cefoperazone-sulbactam
 Ceftazidime
@@ -151425,6 +151890,7 @@ Ceftobiprole
 Ceftolozane-tazobactam
 Ceftriaxone
 Cefuroxime（2nd）
+Cephalexin（1st）
 Ciprofloxacin
 Clindamycin
 Colistin（colistimethate）
@@ -151439,13 +151905,17 @@ Fusidic acid
 GNB
 Gentamicin
 Imipenem-cilastatin
+Imipenem-relebactam
 Levofloxacin
 Linezolid
 MRSA
 MSSA
 Meropenem
+Meropenem-vaborbactam
 Metronidazole
+Minocycline
 Moxifloxacin
+Nitrofurantoin
 Oxacillin
 P. aeruginosa
 PK/PD
@@ -151453,6 +151923,7 @@ Penicillin G
 Piperacillin-tazobactam
 Rifampin
 Strep
+Sulbactam-durlobactam
 TMP-SMX
 Teicoplanin
 Tigecycline
@@ -151510,6 +151981,92 @@ Vancomycin
 ±
 ±
 ±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+±
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
 −
 −
 −
@@ -151918,6 +152475,7 @@ Yahav 2019
 正常腎功能劑量・填腎功能 ›
 此部位
 比較這 3 個藥 ›
+比較這 3 個藥 ›
 沒有培養依據。台灣常見菌對 FQ、TMP-SMX、amoxicillin-clavulanate 都有相當抗藥率，請參考過去培養或院內 antibiogram。
 泌尿／生殖 ・ 腎盂腎炎
 無改善
@@ -152138,6 +152696,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 此部位
 比較這 3 個藥 ›
+比較這 3 個藥 ›
 沒有培養依據。台灣常見菌對 FQ、TMP-SMX、amoxicillin-clavulanate 都有相當抗藥率，請參考過去培養或院內 antibiogram。
 泌尿／生殖 ・ 腎盂腎炎
 無改善
@@ -152351,6 +152910,7 @@ Yahav 2019
 更改
 未勾選：退燒 ≥24–48 小時、血行動力學穩定、可進食，腸胃吸收正常、感染來源已控制。條件未達前建議續用 IV。
 此部位
+比較這 3 個藥 ›
 比較這 3 個藥 ›
 沒有培養依據。台灣常見菌對 FQ、TMP-SMX、amoxicillin-clavulanate 都有相當抗藥率，請參考過去培養或院內 antibiogram。
 泌尿／生殖 ・ 腎盂腎炎
@@ -153265,6 +153825,7 @@ Warfarin、sulfonylurea、phenytoin
 2026-11-05 v1.3：加入院內 antibiogram（雙和 115 年第一季，全院）：抗菌譜「院內」檢視；經驗性與標靶方案卡顯示常見菌種的院內 %S；比較表下方可展開院內感受率；院內數字低於指引門檻時（膀胱炎 TMP-SMX、腎盂腎炎 FQ、cUTI 敗血症／休克、cIAI 的 FQ）在方案卡加黃色提示；HAP／VAP 列出院內 MRSA 與 P. aeruginosa 抗藥率。建議排序未因院內資料改變。資料超過 12 個月顯示可能過期。
 2026-11-12 v1.4：介面整理，臨床內容與建議排序未變。分頁由 9 個收成 4 組（治療／查藥／TDM／手術預防），出處改由頁尾進入；跨頁跳轉後頁頂顯示「返回」，支援手機返回手勢與瀏覽器上一頁（最多 20 步）；方案卡底列收合說明與出處（2 筆以上顯示「出處 N」），院內 %S 縮成一行。
 2026-11-15 v1.5：查藥組新增「抗藥」分頁（ESBL、AmpC、CRE、DTR P. aeruginosa、CRAB、S. maltophilia、MRSA、VRE、PRSP、厭氧菌、念珠菌、天生抗藥）：好發菌、台灣與院內盛行率、藥敏報告判讀、無效或不可靠的藥、改用方案（與標靶治療共用資料）。新增 cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam 劑量（依仿單）與台灣供應狀態；CRE、DTR P. aeruginosa、CRAB、S. maltophilia 標靶治療依 IDSA AMR 2026 改寫並並列 ESCMID 2022。「目前用藥調整」與「口服降階」合併為一頁（輸入只填一次）；抗菌譜的「MDR 速查」併入「抗藥」（打開即速查清單，點標題展開完整內容），「校正紀錄」移到出處頁。
+2026-11-24 v1.6：抗菌譜補齊：抗細菌矩陣新增 amoxicillin、amoxicillin-clavulanate、cephalexin、aztreonam、nitrofurantoin、minocycline 與 5 個新型 β-lactam（cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam），逐欄附依據，並加入比較表（含 ESBL、CRE 列）；抗黴菌矩陣新增 isavuconazole。Nitrofurantoin 只限膀胱炎，不列入多欄組合。DTR-PA、CRAB 欄位說明改依 IDSA 2026。Cefiderocol 健保 10.3.8（115/8/1）納入出處。口服 vancomycin、fidaxomicin 只作用於腸道（C. difficile），不放入矩陣。測試：靜態檢查、抗菌譜與比較組合模擬、文字快照比對、瀏覽器快速模式＋抗菌譜分頁完整點擊。
 80 kg 2 g、>120 kg 3 g IV。邊界值（80、120 kg）app 分別歸為 2 g。
 A. baumannii
 A. baumannii
@@ -153276,6 +153837,7 @@ AAAAI/ACAAI 2022
 AASLD 2021
 ACOG 717
 ACOG Committee Opinion No. 717: Sulfonamides, Nitrofurantoin, and Risk of Birth Defects. Obstet Gynecol 2017;130:e150-2.
+ACTIVE 2019
 AGA CDI 2026
 AGS Beers 2023
 ASCO/IDSA 2018
@@ -153439,6 +154001,7 @@ ESC IE 2023
 ESCMID MDR-GNB 2022
 ESCMID 腦膜炎 2016
 ESCMID 腦膿瘍 2024
+ESCMID-ECMM-ERS Aspergillus 2017
 EUCAST Expected Resistant Phenotypes v1.2（2023-01-13）。≥90% 菌株抗藥即列為預期抗藥（例如 K. pneumoniae 對 ampicillin），不需測藥敏、可直接報 R。
 EUCAST 預期抗藥表現型 v1.2
 Echinocandin 對 Cryptococcus 無效
@@ -153563,6 +154126,7 @@ Kaye KS, et al. Efficacy and safety of sulbactam–durlobactam versus colistin f
 Keflex（cephalexin）US prescribing information, Table 1：CrCl ≥60 不調整；30–59 每日上限 1 g；15–29 250 mg q8–12h；5–14 250 mg q24h；1–4 250 mg q48–60h；透析資料不足。
 Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol 2022;150:1333-93.
 Klebsiella meningitis in Taiwan: an overview. Epidemiol Infect（Cambridge）。
+Kullberg BJ, et al. Isavuconazole versus caspofungin in the treatment of candidemia and other invasive Candida infections: the ACTIVE trial. Clin Infect Dis 2019;68:1981–9。主要終點（IV 結束時整體反應）isavuconazole 60.3% vs caspofungin 71.1%，未達不劣性。
 Levaquin US prescribing information：CrCl ≥50 不調整；750 mg 方案 20–49 q48h、10–19 與 HD／CAPD 首劑 750 mg 後 500 mg q48h；500 mg 方案 20–49 首劑後 250 mg q24h、10–19 與 HD／CAPD 250 mg q48h。
 Levofloxacin
 Levofloxacin
@@ -153712,6 +154276,7 @@ Tunkel AR, et al. 2017 IDSA Clinical Practice Guidelines for Healthcare-Associat
 Tunkel AR, et al. Practice Guidelines for the Management of Bacterial Meningitis. Clin Infect Dis 2004;39:1267-84.
 UCSF IDMP
 UCSF Infectious Diseases Management Program: Adult Antimicrobial Dosing（aminoglycoside）。院內規範，請以原文確認：傳統分次 1.6 mg/kg q8h（CrCl >60）、peak 5–8、trough
+Ullmann AJ, et al. Diagnosis and management of Aspergillus diseases: executive summary of the 2017 ESCMID-ECMM-ERS guideline. Clin Microbiol Infect 2018;24 Suppl 1:e1–e38。肺部侵襲性麴菌症第一線：isavuconazole、voriconazole 為首選，liposomal AmB 為中度支持。
 Unasyn US prescribing information, Table 3：CrCl ≥30 1.5–3 g q6–8h；15–29 q12h；5–14 q24h。
 VABOMERE US Prescribing Information（2024-12 修訂）。eGFR ≥50：4 g（2 g/2 g）q8h（輸注 3 h）；30–49：2 g q8h；15–29：2 g q12h；
 VFEND（voriconazole）SmPC：Child-Pugh A、B 負荷劑量不變、維持劑量減半；Child-Pugh C 未研究，效益大於風險才用並監測毒性。
@@ -153761,6 +154326,8 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 主要 anti-pseudomonal 藥物
 仿單
 使用說明
+健保 10.3.8
+全民健康保險藥品給付規定 10.3.8 Cefiderocol（如 Fetroja），115/8/1 生效：限 18 歲以上、對 cefiderocol 具感受性之多重抗藥性革蘭氏陰性菌所致 (1) 複雜性泌尿道感染（含腎盂腎炎）、(2) HABP／VABP、(3) 其他高度懷疑或證實為多重抗藥性革蘭氏陰性菌感染。需經感染科專科醫師會診確認後使用，申報檢附會診紀錄；每使用滿 7 天需再會診，療程原則不超過 14 天，延長需感染科再次會診認可。
 劑量以仿單與文中所列文獻為主；Sanford Guide 為訂閱制，未逐筆比對，請以院內藥劑部或 Sanford 核對。CRRT 劑量依常見 effluent 25–35 mL/kg/h 假設，實際請會診藥師。
 原圖 → 校正
 厭氧菌
@@ -153816,7 +154383,7 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 衛生福利部疾病管制署科技研究計畫成果報告（國衛院 TSAR XII，2020 年 25 家醫院）：carbapenem 抗藥 K. pneumoniae 盛行率仍高，carbapenemase 基因仍以 blaKPC 與 blaOXA-48 為主；carbapenem 抗藥 E. coli 比例上升；mcr（colistin 抗藥基因）在 E. coli 持續上升；A. baumannii 以 class D carbapenemase 為主要抗藥機轉。
 衛生福利部雙和醫院（委託臺北醫學大學興建經營）全院常見菌種抗生素敏感試驗表，115 年第一季（2026-01～03），革蘭氏陰性菌與革蘭氏陽性菌兩表。依 CLSI M100-Ed35（2025）判讀；以病人數計；全院累積，未分檢體與病房。Colistin 只報 %I。E. coli、K. pneumoniae 的 cefotaxime 與 levofloxacin 原表為 0% 與 100%，與其他腸道菌不一致（自動藥敏套組無 cefotaxime），app 未採用，請向檢驗科確認。Staphylococcus 的 cefazolin、cephalexin 依 oxacillin，amoxicillin 依 ampicillin，doxycycline 未測時依 tetracycline，azithromycin 依 erythromycin（革蘭氏陽性菌），依 CLSI M100 的替代藥原則。
 資料來源
-資料查證日：2026-11-15（v1.5・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
+資料查證日：2026-11-24（v1.6・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
 院內 antibiogram 115Q1
 院內泌尿手術預防用藥規範（使用者提供，2026-10-25）：cefazolin 體重
 院內規範
@@ -153862,6 +154429,7 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 2026-11-05 v1.3：加入院內 antibiogram（雙和 115 年第一季，全院）：抗菌譜「院內」檢視；經驗性與標靶方案卡顯示常見菌種的院內 %S；比較表下方可展開院內感受率；院內數字低於指引門檻時（膀胱炎 TMP-SMX、腎盂腎炎 FQ、cUTI 敗血症／休克、cIAI 的 FQ）在方案卡加黃色提示；HAP／VAP 列出院內 MRSA 與 P. aeruginosa 抗藥率。建議排序未因院內資料改變。資料超過 12 個月顯示可能過期。
 2026-11-12 v1.4：介面整理，臨床內容與建議排序未變。分頁由 9 個收成 4 組（治療／查藥／TDM／手術預防），出處改由頁尾進入；跨頁跳轉後頁頂顯示「返回」，支援手機返回手勢與瀏覽器上一頁（最多 20 步）；方案卡底列收合說明與出處（2 筆以上顯示「出處 N」），院內 %S 縮成一行。
 2026-11-15 v1.5：查藥組新增「抗藥」分頁（ESBL、AmpC、CRE、DTR P. aeruginosa、CRAB、S. maltophilia、MRSA、VRE、PRSP、厭氧菌、念珠菌、天生抗藥）：好發菌、台灣與院內盛行率、藥敏報告判讀、無效或不可靠的藥、改用方案（與標靶治療共用資料）。新增 cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam 劑量（依仿單）與台灣供應狀態；CRE、DTR P. aeruginosa、CRAB、S. maltophilia 標靶治療依 IDSA AMR 2026 改寫並並列 ESCMID 2022。「目前用藥調整」與「口服降階」合併為一頁（輸入只填一次）；抗菌譜的「MDR 速查」併入「抗藥」（打開即速查清單，點標題展開完整內容），「校正紀錄」移到出處頁。
+2026-11-24 v1.6：抗菌譜補齊：抗細菌矩陣新增 amoxicillin、amoxicillin-clavulanate、cephalexin、aztreonam、nitrofurantoin、minocycline 與 5 個新型 β-lactam（cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam），逐欄附依據，並加入比較表（含 ESBL、CRE 列）；抗黴菌矩陣新增 isavuconazole。Nitrofurantoin 只限膀胱炎，不列入多欄組合。DTR-PA、CRAB 欄位說明改依 IDSA 2026。Cefiderocol 健保 10.3.8（115/8/1）納入出處。口服 vancomycin、fidaxomicin 只作用於腸道（C. difficile），不放入矩陣。測試：靜態檢查、抗菌譜與比較組合模擬、文字快照比對、瀏覽器快速模式＋抗菌譜分頁完整點擊。
 80 kg 2 g、>120 kg 3 g IV。邊界值（80、120 kg）app 分別歸為 2 g。
 A. baumannii
 A. baumannii
@@ -153873,6 +154441,7 @@ AAAAI/ACAAI 2022
 AASLD 2021
 ACOG 717
 ACOG Committee Opinion No. 717: Sulfonamides, Nitrofurantoin, and Risk of Birth Defects. Obstet Gynecol 2017;130:e150-2.
+ACTIVE 2019
 AGA CDI 2026
 AGS Beers 2023
 ASCO/IDSA 2018
@@ -154036,6 +154605,7 @@ ESC IE 2023
 ESCMID MDR-GNB 2022
 ESCMID 腦膜炎 2016
 ESCMID 腦膿瘍 2024
+ESCMID-ECMM-ERS Aspergillus 2017
 EUCAST Expected Resistant Phenotypes v1.2（2023-01-13）。≥90% 菌株抗藥即列為預期抗藥（例如 K. pneumoniae 對 ampicillin），不需測藥敏、可直接報 R。
 EUCAST 預期抗藥表現型 v1.2
 Echinocandin 對 Cryptococcus 無效
@@ -154160,6 +154730,7 @@ Kaye KS, et al. Efficacy and safety of sulbactam–durlobactam versus colistin f
 Keflex（cephalexin）US prescribing information, Table 1：CrCl ≥60 不調整；30–59 每日上限 1 g；15–29 250 mg q8–12h；5–14 250 mg q24h；1–4 250 mg q48–60h；透析資料不足。
 Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol 2022;150:1333-93.
 Klebsiella meningitis in Taiwan: an overview. Epidemiol Infect（Cambridge）。
+Kullberg BJ, et al. Isavuconazole versus caspofungin in the treatment of candidemia and other invasive Candida infections: the ACTIVE trial. Clin Infect Dis 2019;68:1981–9。主要終點（IV 結束時整體反應）isavuconazole 60.3% vs caspofungin 71.1%，未達不劣性。
 Levaquin US prescribing information：CrCl ≥50 不調整；750 mg 方案 20–49 q48h、10–19 與 HD／CAPD 首劑 750 mg 後 500 mg q48h；500 mg 方案 20–49 首劑後 250 mg q24h、10–19 與 HD／CAPD 250 mg q48h。
 Levofloxacin
 Levofloxacin
@@ -154309,6 +154880,7 @@ Tunkel AR, et al. 2017 IDSA Clinical Practice Guidelines for Healthcare-Associat
 Tunkel AR, et al. Practice Guidelines for the Management of Bacterial Meningitis. Clin Infect Dis 2004;39:1267-84.
 UCSF IDMP
 UCSF Infectious Diseases Management Program: Adult Antimicrobial Dosing（aminoglycoside）。院內規範，請以原文確認：傳統分次 1.6 mg/kg q8h（CrCl >60）、peak 5–8、trough
+Ullmann AJ, et al. Diagnosis and management of Aspergillus diseases: executive summary of the 2017 ESCMID-ECMM-ERS guideline. Clin Microbiol Infect 2018;24 Suppl 1:e1–e38。肺部侵襲性麴菌症第一線：isavuconazole、voriconazole 為首選，liposomal AmB 為中度支持。
 Unasyn US prescribing information, Table 3：CrCl ≥30 1.5–3 g q6–8h；15–29 q12h；5–14 q24h。
 VABOMERE US Prescribing Information（2024-12 修訂）。eGFR ≥50：4 g（2 g/2 g）q8h（輸注 3 h）；30–49：2 g q8h；15–29：2 g q12h；
 VFEND（voriconazole）SmPC：Child-Pugh A、B 負荷劑量不變、維持劑量減半；Child-Pugh C 未研究，效益大於風險才用並監測毒性。
@@ -154358,6 +154930,8 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 主要 anti-pseudomonal 藥物
 仿單
 使用說明
+健保 10.3.8
+全民健康保險藥品給付規定 10.3.8 Cefiderocol（如 Fetroja），115/8/1 生效：限 18 歲以上、對 cefiderocol 具感受性之多重抗藥性革蘭氏陰性菌所致 (1) 複雜性泌尿道感染（含腎盂腎炎）、(2) HABP／VABP、(3) 其他高度懷疑或證實為多重抗藥性革蘭氏陰性菌感染。需經感染科專科醫師會診確認後使用，申報檢附會診紀錄；每使用滿 7 天需再會診，療程原則不超過 14 天，延長需感染科再次會診認可。
 劑量以仿單與文中所列文獻為主；Sanford Guide 為訂閱制，未逐筆比對，請以院內藥劑部或 Sanford 核對。CRRT 劑量依常見 effluent 25–35 mL/kg/h 假設，實際請會診藥師。
 原圖 → 校正
 厭氧菌
@@ -154413,7 +154987,7 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 衛生福利部疾病管制署科技研究計畫成果報告（國衛院 TSAR XII，2020 年 25 家醫院）：carbapenem 抗藥 K. pneumoniae 盛行率仍高，carbapenemase 基因仍以 blaKPC 與 blaOXA-48 為主；carbapenem 抗藥 E. coli 比例上升；mcr（colistin 抗藥基因）在 E. coli 持續上升；A. baumannii 以 class D carbapenemase 為主要抗藥機轉。
 衛生福利部雙和醫院（委託臺北醫學大學興建經營）全院常見菌種抗生素敏感試驗表，115 年第一季（2026-01～03），革蘭氏陰性菌與革蘭氏陽性菌兩表。依 CLSI M100-Ed35（2025）判讀；以病人數計；全院累積，未分檢體與病房。Colistin 只報 %I。E. coli、K. pneumoniae 的 cefotaxime 與 levofloxacin 原表為 0% 與 100%，與其他腸道菌不一致（自動藥敏套組無 cefotaxime），app 未採用，請向檢驗科確認。Staphylococcus 的 cefazolin、cephalexin 依 oxacillin，amoxicillin 依 ampicillin，doxycycline 未測時依 tetracycline，azithromycin 依 erythromycin（革蘭氏陽性菌），依 CLSI M100 的替代藥原則。
 資料來源
-資料查證日：2026-11-15（v1.5・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
+資料查證日：2026-11-24（v1.6・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
 院內 antibiogram 115Q1
 院內泌尿手術預防用藥規範（使用者提供，2026-10-25）：cefazolin 體重
 院內規範
@@ -154459,6 +155033,7 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 2026-11-05 v1.3：加入院內 antibiogram（雙和 115 年第一季，全院）：抗菌譜「院內」檢視；經驗性與標靶方案卡顯示常見菌種的院內 %S；比較表下方可展開院內感受率；院內數字低於指引門檻時（膀胱炎 TMP-SMX、腎盂腎炎 FQ、cUTI 敗血症／休克、cIAI 的 FQ）在方案卡加黃色提示；HAP／VAP 列出院內 MRSA 與 P. aeruginosa 抗藥率。建議排序未因院內資料改變。資料超過 12 個月顯示可能過期。
 2026-11-12 v1.4：介面整理，臨床內容與建議排序未變。分頁由 9 個收成 4 組（治療／查藥／TDM／手術預防），出處改由頁尾進入；跨頁跳轉後頁頂顯示「返回」，支援手機返回手勢與瀏覽器上一頁（最多 20 步）；方案卡底列收合說明與出處（2 筆以上顯示「出處 N」），院內 %S 縮成一行。
 2026-11-15 v1.5：查藥組新增「抗藥」分頁（ESBL、AmpC、CRE、DTR P. aeruginosa、CRAB、S. maltophilia、MRSA、VRE、PRSP、厭氧菌、念珠菌、天生抗藥）：好發菌、台灣與院內盛行率、藥敏報告判讀、無效或不可靠的藥、改用方案（與標靶治療共用資料）。新增 cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam 劑量（依仿單）與台灣供應狀態；CRE、DTR P. aeruginosa、CRAB、S. maltophilia 標靶治療依 IDSA AMR 2026 改寫並並列 ESCMID 2022。「目前用藥調整」與「口服降階」合併為一頁（輸入只填一次）；抗菌譜的「MDR 速查」併入「抗藥」（打開即速查清單，點標題展開完整內容），「校正紀錄」移到出處頁。
+2026-11-24 v1.6：抗菌譜補齊：抗細菌矩陣新增 amoxicillin、amoxicillin-clavulanate、cephalexin、aztreonam、nitrofurantoin、minocycline 與 5 個新型 β-lactam（cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam），逐欄附依據，並加入比較表（含 ESBL、CRE 列）；抗黴菌矩陣新增 isavuconazole。Nitrofurantoin 只限膀胱炎，不列入多欄組合。DTR-PA、CRAB 欄位說明改依 IDSA 2026。Cefiderocol 健保 10.3.8（115/8/1）納入出處。口服 vancomycin、fidaxomicin 只作用於腸道（C. difficile），不放入矩陣。測試：靜態檢查、抗菌譜與比較組合模擬、文字快照比對、瀏覽器快速模式＋抗菌譜分頁完整點擊。
 80 kg 2 g、>120 kg 3 g IV。邊界值（80、120 kg）app 分別歸為 2 g。
 A. baumannii
 A. baumannii
@@ -154470,6 +155045,7 @@ AAAAI/ACAAI 2022
 AASLD 2021
 ACOG 717
 ACOG Committee Opinion No. 717: Sulfonamides, Nitrofurantoin, and Risk of Birth Defects. Obstet Gynecol 2017;130:e150-2.
+ACTIVE 2019
 AGA CDI 2026
 AGS Beers 2023
 ASCO/IDSA 2018
@@ -154633,6 +155209,7 @@ ESC IE 2023
 ESCMID MDR-GNB 2022
 ESCMID 腦膜炎 2016
 ESCMID 腦膿瘍 2024
+ESCMID-ECMM-ERS Aspergillus 2017
 EUCAST Expected Resistant Phenotypes v1.2（2023-01-13）。≥90% 菌株抗藥即列為預期抗藥（例如 K. pneumoniae 對 ampicillin），不需測藥敏、可直接報 R。
 EUCAST 預期抗藥表現型 v1.2
 Echinocandin 對 Cryptococcus 無效
@@ -154757,6 +155334,7 @@ Kaye KS, et al. Efficacy and safety of sulbactam–durlobactam versus colistin f
 Keflex（cephalexin）US prescribing information, Table 1：CrCl ≥60 不調整；30–59 每日上限 1 g；15–29 250 mg q8–12h；5–14 250 mg q24h；1–4 250 mg q48–60h；透析資料不足。
 Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol 2022;150:1333-93.
 Klebsiella meningitis in Taiwan: an overview. Epidemiol Infect（Cambridge）。
+Kullberg BJ, et al. Isavuconazole versus caspofungin in the treatment of candidemia and other invasive Candida infections: the ACTIVE trial. Clin Infect Dis 2019;68:1981–9。主要終點（IV 結束時整體反應）isavuconazole 60.3% vs caspofungin 71.1%，未達不劣性。
 Levaquin US prescribing information：CrCl ≥50 不調整；750 mg 方案 20–49 q48h、10–19 與 HD／CAPD 首劑 750 mg 後 500 mg q48h；500 mg 方案 20–49 首劑後 250 mg q24h、10–19 與 HD／CAPD 250 mg q48h。
 Levofloxacin
 Levofloxacin
@@ -154906,6 +155484,7 @@ Tunkel AR, et al. 2017 IDSA Clinical Practice Guidelines for Healthcare-Associat
 Tunkel AR, et al. Practice Guidelines for the Management of Bacterial Meningitis. Clin Infect Dis 2004;39:1267-84.
 UCSF IDMP
 UCSF Infectious Diseases Management Program: Adult Antimicrobial Dosing（aminoglycoside）。院內規範，請以原文確認：傳統分次 1.6 mg/kg q8h（CrCl >60）、peak 5–8、trough
+Ullmann AJ, et al. Diagnosis and management of Aspergillus diseases: executive summary of the 2017 ESCMID-ECMM-ERS guideline. Clin Microbiol Infect 2018;24 Suppl 1:e1–e38。肺部侵襲性麴菌症第一線：isavuconazole、voriconazole 為首選，liposomal AmB 為中度支持。
 Unasyn US prescribing information, Table 3：CrCl ≥30 1.5–3 g q6–8h；15–29 q12h；5–14 q24h。
 VABOMERE US Prescribing Information（2024-12 修訂）。eGFR ≥50：4 g（2 g/2 g）q8h（輸注 3 h）；30–49：2 g q8h；15–29：2 g q12h；
 VFEND（voriconazole）SmPC：Child-Pugh A、B 負荷劑量不變、維持劑量減半；Child-Pugh C 未研究，效益大於風險才用並監測毒性。
@@ -154955,6 +155534,8 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 主要 anti-pseudomonal 藥物
 仿單
 使用說明
+健保 10.3.8
+全民健康保險藥品給付規定 10.3.8 Cefiderocol（如 Fetroja），115/8/1 生效：限 18 歲以上、對 cefiderocol 具感受性之多重抗藥性革蘭氏陰性菌所致 (1) 複雜性泌尿道感染（含腎盂腎炎）、(2) HABP／VABP、(3) 其他高度懷疑或證實為多重抗藥性革蘭氏陰性菌感染。需經感染科專科醫師會診確認後使用，申報檢附會診紀錄；每使用滿 7 天需再會診，療程原則不超過 14 天，延長需感染科再次會診認可。
 劑量以仿單與文中所列文獻為主；Sanford Guide 為訂閱制，未逐筆比對，請以院內藥劑部或 Sanford 核對。CRRT 劑量依常見 effluent 25–35 mL/kg/h 假設，實際請會診藥師。
 原圖 → 校正
 厭氧菌
@@ -155010,13 +155591,15 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 衛生福利部疾病管制署科技研究計畫成果報告（國衛院 TSAR XII，2020 年 25 家醫院）：carbapenem 抗藥 K. pneumoniae 盛行率仍高，carbapenemase 基因仍以 blaKPC 與 blaOXA-48 為主；carbapenem 抗藥 E. coli 比例上升；mcr（colistin 抗藥基因）在 E. coli 持續上升；A. baumannii 以 class D carbapenemase 為主要抗藥機轉。
 衛生福利部雙和醫院（委託臺北醫學大學興建經營）全院常見菌種抗生素敏感試驗表，115 年第一季（2026-01～03），革蘭氏陰性菌與革蘭氏陽性菌兩表。依 CLSI M100-Ed35（2025）判讀；以病人數計；全院累積，未分檢體與病房。Colistin 只報 %I。E. coli、K. pneumoniae 的 cefotaxime 與 levofloxacin 原表為 0% 與 100%，與其他腸道菌不一致（自動藥敏套組無 cefotaxime），app 未採用，請向檢驗科確認。Staphylococcus 的 cefazolin、cephalexin 依 oxacillin，amoxicillin 依 ampicillin，doxycycline 未測時依 tetracycline，azithromycin 依 erythromycin（革蘭氏陽性菌），依 CLSI M100 的替代藥原則。
 資料來源
-資料查證日：2026-11-15（v1.5・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
+資料查證日：2026-11-24（v1.6・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
 院內 antibiogram 115Q1
 院內泌尿手術預防用藥規範（使用者提供，2026-10-25）：cefazolin 體重
 院內規範
 點藥名可顯示台灣常見商品名，僅供辨識；同成分可能有多家廠牌，院內品項以處方系統為準。
 （72 歲男性、60 kg、165 cm、SCr 1.6）
 ## drug amoxicillin
+++
+++
 01
 02
 03
@@ -155060,6 +155643,7 @@ CrCl <10
 CrCl ≥30
 CrCl ≥30
 CrCl ≥30
+Enterococcus faecalis
 HD
 HD
 HD
@@ -155075,6 +155659,7 @@ Penicillin
 app 內出現的經驗性情境（1）
 app 未收錄這個藥的肝功能劑量資料，請依仿單。
 app 未標示特別禁忌；請依仿單
+主要涵蓋（抗菌譜 ++／+）
 仿單
 仿單
 其他
@@ -155085,6 +155670,7 @@ app 未標示特別禁忌；請依仿單
 劑量 2・PO
 劑量 3・PO
 劑量依 CrCl 35 mL/min
+加入比較
 各腎功能劑量
 各腎功能劑量
 各腎功能劑量
@@ -155102,7 +155688,12 @@ app 未標示特別禁忌；請依仿單
 複製
 複製
 複製
+鏈球菌（肺炎鏈球菌、GAS、viridans）
 ## drug amoxclav
++
+++
+++
+++
 01
 02
 03
@@ -155121,7 +155712,9 @@ CRRT
 CrCl 10–29
 CrCl <10
 CrCl ≥30
+Enterococcus faecalis
 HD
+MSSA
 PD
 PO
 PO
@@ -155129,9 +155722,12 @@ Penicillin
 app 內出現的經驗性情境（5）
 app 未收錄這個藥的肝功能劑量資料，請依仿單。
 app 未標示特別禁忌；請依仿單
+主要涵蓋（抗菌譜 ++／+）
 其他
 劑量
 劑量依 CrCl 35 mL/min
+加入比較
+厭氧菌
 各腎功能劑量
 呼吸道・CAP・門診・有共病
 商品名：Curam／Augmentin
@@ -155147,6 +155743,7 @@ app 未標示特別禁忌；請依仿單
 腎功能
 藥物
 複製
+鏈球菌（肺炎鏈球菌、GAS、viridans）
 ## drug ampicillin
 +
 ++
@@ -155472,6 +156069,8 @@ app 未標示特別禁忌；請依仿單
 透析與 CRRT 劑量仿單未列，為常用做法
 鏈球菌（肺炎鏈球菌、GAS、viridans）
 ## drug cephalexin
++
+++
 01
 02
 03
@@ -155509,6 +156108,7 @@ CrCl ≥60
 HD
 HD
 IDSA SSTI 2014
+MSSA
 PD
 PD
 PO
@@ -155516,6 +156116,7 @@ PO
 app 內出現的經驗性情境（5）
 app 未收錄這個藥的肝功能劑量資料，請依仿單。
 app 未標示特別禁忌；請依仿單
+主要涵蓋（抗菌譜 ++／+）
 仿單無資料；常用 250 mg PO q24h
 仿單無資料；常用 250 mg PO q24h
 仿單無透析資料；常用 250 mg PO q24h（透析日於透析後）
@@ -155526,6 +156127,7 @@ app 未標示特別禁忌；請依仿單
 劑量 1・PO
 劑量 2・PO
 劑量依 CrCl 35 mL/min
+加入比較
 各腎功能劑量
 各腎功能劑量
 商品名：Keflex
@@ -155546,6 +156148,7 @@ app 未標示特別禁忌；請依仿單
 藥物
 複製
 複製
+鏈球菌（肺炎鏈球菌、GAS、viridans）
 ## drug cefuroxime
 +
 +
@@ -156264,6 +156867,8 @@ app 未標示特別禁忌；請依仿單
 透析與 CRRT 劑量仿單未列，為常用做法
 鏈球菌（肺炎鏈球菌、GAS、viridans）
 ## drug aztreonam
++
++
 01
 02
 03
@@ -156288,11 +156893,15 @@ HD
 IV
 IV
 PD
+Pseudomonas aeruginosa
 app 未收錄這個藥的肝功能劑量資料，請依仿單。
 app 未標示特別禁忌；請依仿單
+一般腸道 G(−)（E. coli、Klebsiella、Proteus）
+主要涵蓋（抗菌譜 ++／+）
 其他
 劑量
 劑量依 CrCl 35 mL/min
+加入比較
 各腎功能劑量
 商品名：Azactam
 商品名：Azactam
@@ -156416,6 +157025,9 @@ app 未收錄這個藥的肝功能劑量資料，請依仿單。
 高
 高血鉀；Cr 可假性上升（抑制腎小管分泌）
 ## drug nitrofurantoin
++
++
+++
 01
 02
 03
@@ -156427,6 +157039,8 @@ CRRT
 CrCl 30–59
 CrCl <30
 CrCl ≥60
+Enterococcus faecalis
+Enterococcus faecium
 HD
 IDSA/ESCMID 2010
 Nitrofurantoin
@@ -156438,10 +157052,13 @@ PO
 PO
 app 內出現的經驗性情境（1）
 app 未收錄這個藥的肝功能劑量資料，請依仿單。
+一般腸道 G(−)（E. coli、Klebsiella、Proteus）
+主要涵蓋（抗菌譜 ++／+）
 其他
 其他
 劑量
 劑量依 CrCl 35 mL/min
+加入比較
 只用於膀胱炎；不用於腎盂腎炎、前列腺炎、菌血症
 台灣供應有限，確認院內品項
 台灣供應有限，確認院內品項
@@ -158916,6 +159533,9 @@ app 未標示特別禁忌；請依仿單
 複製
 複製
 ## drug mino
++
++
++
 01
 02
 03
@@ -158928,6 +159548,8 @@ CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限
 CRRT
 HD
 IDSA AMR 2026
+MRSA
+MSSA
 Minocycline
 Minocycline
 Minocycline
@@ -158935,10 +159557,12 @@ PD
 PO/IV
 PO/IV
 app 未收錄這個藥的肝功能劑量資料，請依仿單。
+主要涵蓋（抗菌譜 ++／+）
 其他
 其他蛋白質合成抑制
 劑量
 劑量依 CrCl 35 mL/min
+加入比較
 各腎功能劑量
 懷孕：
 所有腎功能
@@ -158949,7 +159573,12 @@ app 未收錄這個藥的肝功能劑量資料，請依仿單。
 藥物
 複製
 避免（tetracycline 類）
+非典型菌（Mycoplasma、Chlamydophila、Legionella）
 ## drug isavu
++
+++
+++
+++
 01
 02
 03
@@ -158958,6 +159587,9 @@ app 未收錄這個藥的肝功能劑量資料，請依仿單。
 200 mg q8h ×6 劑，之後 200 mg q24h
 200 mg q8h ×6 劑，之後 200 mg q24h
 200 mg q8h ×6 劑，之後 200 mg q24h
+Aspergillus flavus
+Aspergillus fumigatus
+Aspergillus terreus
 CRRT
 Child-Pugh A
 Child-Pugh B
@@ -158969,18 +159601,21 @@ Isavuconazole
 Isavuconazole
 Isavuconazole
 Isavuconazole 仿單
+Mucormycosis
 PD
 PO/IV
 PO/IV
 Tacrolimus／cyclosporine／sirolimus、simvastatin、midazolam、vincristine：CYP3A4 抑制，併用藥濃度大增。調整劑量、監測濃度或避免
 不需調整
 不需調整
+主要涵蓋（抗菌譜 ++／+）
 交互作用（1）
 其他
 分級
 劑量
 劑量
 劑量依 CrCl 35 mL/min
+加入比較
 各腎功能劑量
 商品名：Cresemba
 商品名：Cresemba
@@ -158999,6 +159634,9 @@ Tacrolimus／cyclosporine／sirolimus、simvastatin、midazolam、vincristine：
 避免
 （IV 無 SBECD）；QT 縮短
 ## drug fdc
+++
+++
+++
 0.75 g IV q12h（輸注 3 h）
 0.75 g IV q12h（透析日於透析後盡早給）
 01
@@ -159018,19 +159656,25 @@ CrCl 15–29
 CrCl 30–59
 CrCl <15
 CrCl ≥60
+Enterobacter 等 AmpC 菌
 HD
 IDSA AMR 2026
 IV
 IV
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 PD
+Pseudomonas aeruginosa
 app 未收錄這個藥的肝功能劑量資料，請依仿單。
 app 未標示特別禁忌；請依仿單
+一般腸道 G(−)（E. coli、Klebsiella、Proteus）
+主要涵蓋（抗菌譜 ++／+）
 仿單無資料，請會診藥師
 依 effluent：≤2 L/h 1.5 g q12h；2.1–3 L/h 2 g q12h；3.1–4 L/h 1.5 g q8h；≥4.1 L/h 2 g q8h
+健保 10.3.8
 其他
 劑量
 劑量依 CrCl 35 mL/min
+加入比較
 各腎功能劑量
 商品名：Fetroja（伏驖佳）
 商品名：Fetroja（伏驖佳）
@@ -159044,6 +159688,12 @@ app 未標示特別禁忌；請依仿單
 藥物
 複製
 ## drug ire
++
++
+++
+++
+++
+++
 0.5 g IV q6h
 0.5 g IV q6h（透析後給）
 0.75 g IV q6h
@@ -159060,6 +159710,7 @@ CrCl 30–59
 CrCl 60–89
 CrCl <15
 CrCl ≥90
+Enterobacter 等 AmpC 菌
 HD
 IDSA AMR 2026
 IV
@@ -159069,13 +159720,19 @@ Imipenem-relebactam
 Imipenem-relebactam
 Imipenem-relebactam 仿單
 KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
+MSSA
 PD
+Pseudomonas aeruginosa
 app 未收錄這個藥的肝功能劑量資料，請依仿單。
 app 未標示特別禁忌；請依仿單
+一般腸道 G(−)（E. coli、Klebsiella、Proteus）
+主要涵蓋（抗菌譜 ++／+）
 仿單無資料，請會診藥師
 其他
 劑量
 劑量依 CrCl 35 mL/min
+加入比較
+厭氧菌
 各腎功能劑量
 商品名：Recarbrio（瑞必優）
 商品名：Recarbrio（瑞必優）
@@ -159090,7 +159747,14 @@ app 未標示特別禁忌；請依仿單
 藥物
 複製
 資料不足，仿單不建議
+鏈球菌（肺炎鏈球菌、GAS、viridans）
 ## drug mev
++
++
++
+++
+++
+++
 01
 02
 03
@@ -159106,23 +159770,30 @@ CrCl 15–29
 CrCl 30–49
 CrCl <15
 CrCl ≥50
+Enterobacter 等 AmpC 菌
 HD
 IDSA AMR 2026
 IV
 IV
 KPC CRE；對 OXA-48、MBL 無效。仿單依 eGFR 分段
+MSSA
 Meropenem-vaborbactam
 Meropenem-vaborbactam
 Meropenem-vaborbactam
 Meropenem-vaborbactam 仿單
 PD
+Pseudomonas aeruginosa
 app 未收錄這個藥的肝功能劑量資料，請依仿單。
 app 未標示特別禁忌；請依仿單
+一般腸道 G(−)（E. coli、Klebsiella、Proteus）
+主要涵蓋（抗菌譜 ++／+）
 仿單無資料，請會診藥師
 仿單無資料，請會診藥師
 其他
 劑量
 劑量依 CrCl 35 mL/min
+加入比較
+厭氧菌
 台灣查無許可證・請確認
 台灣查無許可證・請確認
 各腎功能劑量
@@ -159137,7 +159808,11 @@ app 未標示特別禁忌；請依仿單
 腎功能
 藥物
 複製
+鏈球菌（肺炎鏈球菌、GAS、viridans）
 ## drug aza
++
+++
+++
 01
 02
 03
@@ -159151,19 +159826,24 @@ CrCl 16–30
 CrCl 31–50
 CrCl >50
 CrCl ≤15
+Enterobacter 等 AmpC 菌
 HD
 IDSA AMR 2026
 IV
 IV
 NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效
 PD
+Pseudomonas aeruginosa
 app 未收錄這個藥的肝功能劑量資料，請依仿單。
 app 未標示特別禁忌；請依仿單
+一般腸道 G(−)（E. coli、Klebsiella、Proteus）
+主要涵蓋（抗菌譜 ++／+）
 仿單無資料，請會診藥師
 依 CRRT 清除率調整（高於 HD 劑量），請會診藥師
 其他
 劑量
 劑量依 CrCl 35 mL/min
+加入比較
 台灣查無許可證・請確認
 台灣查無許可證・請確認
 各腎功能劑量
@@ -159185,6 +159865,7 @@ app 未標示特別禁忌；請依仿單
 首劑 2 g/0.67 g，之後 0.75 g/0.25 g IV q6h（輸注 3 h）
 首劑 2 g/0.67 g，之後 1.5 g/0.5 g IV q6h（輸注 3 h）
 ## drug sud
+++
 01
 02
 03
@@ -159192,6 +159873,7 @@ app 未標示特別禁忌；請依仿單
 1 g/1 g IV q8h（輸注 3 h）
 1 g/1 g IV q8h（輸注 3 h）
 1 g/1 g：開始時 q12h ×3 劑後 q24h；治療中降到
+Acinetobacter baumannii
 CRAB；需合併 imipenem 或 meropenem（IDSA 2026）；對 NDM 型無效
 CRRT
 CrCl 15–29
@@ -159211,12 +159893,14 @@ Sulbactam-durlobactam 仿單
 app 未收錄這個藥的肝功能劑量資料，請依仿單。
 app 未標示特別禁忌；請依仿單
 sulbactam 1 g ＋ durlobactam 1 g IV q6h（輸注 3 h）；CrCl ≥130：q4h
+主要涵蓋（抗菌譜 ++／+）
 仿單無資料，請會診藥師
 仿單無資料，請會診藥師
 依 CrCl
 其他
 劑量
 劑量依 CrCl 35 mL/min
+加入比較
 台灣查無許可證・請確認
 台灣查無許可證・請確認
 各腎功能劑量
@@ -162578,7 +163262,7 @@ vancomycin-resistant Enterococcus
 染色體可誘導型
 條件：TMP-SMX 需感受
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 泌尿道外（肺炎、腹內、菌血症等）
 無效或不可靠
@@ -163341,7 +164025,7 @@ vancomycin-resistant Enterococcus
 替代
 染色體可誘導型
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 無效或不可靠
 無效或不可靠
@@ -164065,7 +164749,7 @@ vancomycin-resistant Enterococcus
 替代
 染色體可誘導型
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 無效或不可靠
 無效或不可靠
@@ -164786,7 +165470,7 @@ KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MRSA
 Macrolide 單用；Penicillin（腦膜炎，MIC ≥0.12）；Aminoglycoside、aztreonam、metronidazole
 Meropenem-vaborbactam
@@ -164916,6 +165600,7 @@ vancomycin-resistant Enterococcus
 正常劑量（CrCl >30）
 正常劑量（CrCl >30）
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 泌尿道外（肺炎、腹內、菌血症等）
 無效或不可靠
@@ -165084,7 +165769,7 @@ KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MRSA
 Macrolide 單用；Penicillin（腦膜炎，MIC ≥0.12）；Aminoglycoside、aztreonam、metronidazole
 Meropenem-vaborbactam
@@ -165189,6 +165874,7 @@ vancomycin-resistant Enterococcus
 更新
 染色體可誘導型
 正常劑量（CrCl >30）
+比較這 3 個藥 ›
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 泌尿道外（肺炎、腹內、菌血症等）
 無效或不可靠
@@ -165456,7 +166142,7 @@ IV
 Imipenem-relebactam
 KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MRSA
 Macrolide 單用；Penicillin（腦膜炎，MIC ≥0.12）；Aminoglycoside、aztreonam、metronidazole
 Metronidazole、piperacillin-tazobactam、carbapenem 仍可靠；clindamycin、moxifloxacin、cephamycin 抗藥高，不作經驗性厭氧涵蓋。
@@ -165538,7 +166224,7 @@ vancomycin-resistant Enterococcus
 更新
 替代
 染色體可誘導型
-比較其中 2 個藥 ›
+比較這 4 個藥 ›
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 無效或不可靠
 無效或不可靠
@@ -165640,8 +166326,8 @@ IV
 Imipenem-relebactam
 KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MBL（VIM、IMP、NDM）型
 MRSA
 Macrolide 單用；Penicillin（腦膜炎，MIC ≥0.12）；Aminoglycoside、aztreonam、metronidazole
@@ -165722,7 +166408,7 @@ vancomycin-resistant Enterococcus
 替代
 會診感染科。四個新藥（含 cefiderocol）都要請實驗室測；治療中出現抗藥約 20%，復發要重測。ESCMID 2022：重症 CRPA 用 ceftolozane-tazobactam（Conditional／very low）
 染色體可誘導型
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 無效或不可靠
 無效或不可靠
@@ -165821,7 +166507,7 @@ IV
 Imipenem-relebactam
 KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MRSA
 Macrolide 單用；Penicillin（腦膜炎，MIC ≥0.12）；Aminoglycoside、aztreonam、metronidazole
 Metronidazole、piperacillin-tazobactam、carbapenem 仍可靠；clindamycin、moxifloxacin、cephamycin 抗藥高，不作經驗性厭氧涵蓋。
@@ -165896,6 +166582,7 @@ vancomycin-resistant Enterococcus
 更新
 替代
 染色體可誘導型
+比較這 3 個藥 ›
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 無效或不可靠
 無效或不可靠
@@ -166000,7 +166687,7 @@ IV
 IV
 IV
 Imipenem-cilastatin
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MRSA
 Macrolide 單用；Penicillin（腦膜炎，MIC ≥0.12）；Aminoglycoside、aztreonam、metronidazole
 Meropenem
@@ -166102,6 +166789,7 @@ vancomycin-resistant Enterococcus
 染色體可誘導型
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 無效或不可靠
 無效或不可靠
@@ -166213,7 +166901,7 @@ IV
 IV
 IV/PO
 Levofloxacin
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MRSA
 Macrolide 單用；Penicillin（腦膜炎，MIC ≥0.12）；Aminoglycoside、aztreonam、metronidazole
 Methotrexate：骨髓抑制。避免併用
@@ -166310,6 +166998,7 @@ vancomycin-resistant Enterococcus
 替代（多為兩藥合併）
 染色體可誘導型
 正常劑量（CrCl >30）
+比較這 2 個藥 ›
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 無效或不可靠
 無效或不可靠
@@ -166483,7 +167172,7 @@ vancomycin-resistant Enterococcus
 改用
 染色體可誘導型
 正常劑量（CrCl >30）
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 無指引直接建議
 無效或不可靠
@@ -167328,7 +168017,7 @@ vancomycin-resistant Enterococcus
 收合 ▴
 改用
 染色體可誘導型
-比較其中 2 個藥 ›
+比較這 3 個藥 ›
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 無效或不可靠
 無效或不可靠
@@ -169822,7 +170511,7 @@ Klebsiella pneumoniae
 Klebsiella pneumoniae
 Klebsiella pneumoniae
 Levofloxacin
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem-vaborbactam
 Meropenem-vaborbactam、imipenem-relebactam 即使報感受也不依此選藥；cefiderocol 為替代
@@ -169961,6 +170650,7 @@ Yahav 2019
 正常劑量（CrCl >30）
 比較這 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -170171,7 +170861,7 @@ Klebsiella pneumoniae
 Klebsiella pneumoniae
 Klebsiella pneumoniae
 Levofloxacin
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MDR 風險：90 天內 IV 抗生素、septic shock、ARDS、住院 ≥5 天、急性透析。台灣 ICU 以 CRAB、K. pneumoniae（含 CRKP）、P. aeruginosa 為主，有帶菌史者會診感染科。
 MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem
@@ -170273,6 +170963,7 @@ Warfarin：INR 上升。監測 INR
 更新
 標靶治療
 正常劑量（CrCl >30）
+比較這 3 個藥 ›
 比較這 4 個藥 ›
 用法：
 用法：
@@ -170431,8 +171122,8 @@ KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 Klebsiella pneumoniae
 Levofloxacin
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MBL（VIM、IMP、NDM）型
 MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Nicolau 1995
@@ -170530,8 +171221,8 @@ cIAI／cUTI 劑量；HABP／VABP 劑量加倍（3 g q8h；HD 2.25 g 首劑後 45
 會診感染科。四個新藥（含 cefiderocol）都要請實驗室測；治療中出現抗藥約 20%，復發要重測。ESCMID 2022：重症 CRPA 用 ceftolozane-tazobactam（Conditional／very low）
 條件：僅限先前培養感受或院內 FQ 抗藥率
 標靶治療
-比較其中 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -170677,7 +171368,7 @@ KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 Klebsiella pneumoniae
 Levofloxacin
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MDR 風險：90 天內 IV 抗生素、septic shock、ARDS、住院 ≥5 天、急性透析。台灣 ICU 以 CRAB、K. pneumoniae（含 CRKP）、P. aeruginosa 為主，有帶菌史者會診感染科。
 MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem
@@ -170758,6 +171449,7 @@ Warfarin：INR 上升。監測 INR
 更新
 替代
 標靶治療
+比較這 3 個藥 ›
 比較這 4 個藥 ›
 用法：
 用法：
@@ -170902,7 +171594,7 @@ K. pneumoniae
 K. pneumoniae
 Klebsiella pneumoniae
 Levofloxacin
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem
 Minocycline
@@ -171016,6 +171708,7 @@ Yahav 2019
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 泌尿／生殖
 無 sepsis
 無需腎調整
@@ -171193,7 +171886,7 @@ K. pneumoniae
 K. pneumoniae
 Klebsiella pneumoniae
 Levofloxacin
-MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡
+MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MDR 風險：90 天內 IV 抗生素、septic shock、ARDS、住院 ≥5 天、急性透析。台灣 ICU 以 CRAB、K. pneumoniae（含 CRKP）、P. aeruginosa 為主，有帶菌史者會診感染科。
 MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem
@@ -171295,6 +171988,7 @@ Warfarin：INR 上升。監測 INR
 標靶治療
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
+比較這 3 個藥 ›
 比較這 4 個藥 ›
 無需腎調整
 用法：
