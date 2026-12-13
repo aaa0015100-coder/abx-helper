@@ -21125,6 +21125,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -21137,6 +21138,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
 IM
@@ -21183,7 +21185,7 @@ Warfarin：INR 上升。監測 INR
 全身性類固醇（尤其老人）：肌腱炎、肌腱斷裂。衛教，出現肌腱痛立即停藥
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 副睪睪丸炎
 台灣抗藥性：
@@ -21201,8 +21203,10 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 正常腎功能劑量・填腎功能 ›
 泌尿／生殖
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
 無需腎調整
@@ -21286,6 +21290,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -21299,6 +21304,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 Gentamicin
 IDSA cUTI 2025
 IDSA cUTI 2025
@@ -21364,7 +21370,7 @@ Warfarin：INR 上升。監測 INR
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 副睪睪丸炎
 台灣抗藥性：
@@ -21385,10 +21391,12 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 正常腎功能劑量・填腎功能 ›
 比較這 2 個藥 ›
 泌尿／生殖
 淋病・cephalosporin 過敏時，合併 azithromycin 2 g PO
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 淋病：gentamicin 240 mg IM ＋ azithromycin 2 g PO；腸道菌：levofloxacin
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
@@ -21477,6 +21485,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -21489,6 +21498,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
 IM
@@ -21535,7 +21545,7 @@ Warfarin：INR 上升。監測 INR
 全身性類固醇（尤其老人）：肌腱炎、肌腱斷裂。衛教，出現肌腱痛立即停藥
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 副睪睪丸炎
 劑量依 CrCl 35 mL/min
@@ -21556,7 +21566,9 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 泌尿／生殖
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
 無需腎調整
@@ -21642,6 +21654,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -21655,6 +21668,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 Gentamicin
 IDSA cUTI 2025
 IDSA cUTI 2025
@@ -21720,7 +21734,7 @@ Warfarin：INR 上升。監測 INR
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 副睪睪丸炎
 劑量依 CrCl 35 mL/min
@@ -21745,9 +21759,11 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 比較這 2 個藥 ›
 泌尿／生殖
 淋病・cephalosporin 過敏時，合併 azithromycin 2 g PO
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 淋病：gentamicin 240 mg IM ＋ azithromycin 2 g PO；腸道菌：levofloxacin
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
@@ -21839,6 +21855,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -21851,6 +21868,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
 IM
@@ -21897,7 +21915,7 @@ Warfarin：INR 上升。監測 INR
 全身性類固醇（尤其老人）：肌腱炎、肌腱斷裂。衛教，出現肌腱痛立即停藥
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 副睪睪丸炎
 劑量依 血液透析（HD）
@@ -21916,7 +21934,9 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 泌尿／生殖
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
 無需腎調整
@@ -22005,6 +22025,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -22018,6 +22039,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 Gentamicin
 IDSA cUTI 2025
 IDSA cUTI 2025
@@ -22083,7 +22105,7 @@ Warfarin：INR 上升。監測 INR
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 副睪睪丸炎
 劑量依 血液透析（HD）
@@ -22105,9 +22127,11 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 比較這 2 個藥 ›
 泌尿／生殖
 淋病・cephalosporin 過敏時，合併 azithromycin 2 g PO
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 淋病：gentamicin 240 mg IM ＋ azithromycin 2 g PO；腸道菌：levofloxacin
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
@@ -22207,6 +22231,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -22220,6 +22245,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
@@ -22277,7 +22303,7 @@ Warfarin：INR 上升。監測 INR
 全身性類固醇（尤其老人）：肌腱炎、肌腱斷裂。衛教，出現肌腱痛立即停藥
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 出處 2
 副睪睪丸炎
@@ -22297,8 +22323,10 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 正常腎功能劑量・填腎功能 ›
 泌尿／生殖
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
 無需腎調整
@@ -22393,6 +22421,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -22407,6 +22436,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 Gentamicin
 IDSA cUTI 2025
 IDSA cUTI 2025
@@ -22484,7 +22514,7 @@ Warfarin：INR 上升。監測 INR
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 出處 2
 副睪睪丸炎
@@ -22507,10 +22537,12 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 正常腎功能劑量・填腎功能 ›
 比較這 2 個藥 ›
 泌尿／生殖
 淋病・cephalosporin 過敏時，合併 azithromycin 2 g PO
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 淋病：gentamicin 240 mg IM ＋ azithromycin 2 g PO；腸道菌：levofloxacin
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
@@ -22610,6 +22642,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -22623,6 +22656,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
@@ -22680,7 +22714,7 @@ Warfarin：INR 上升。監測 INR
 全身性類固醇（尤其老人）：肌腱炎、肌腱斷裂。衛教，出現肌腱痛立即停藥
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 出處 2
 副睪睪丸炎
@@ -22704,7 +22738,9 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 泌尿／生殖
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
 無需腎調整
@@ -22801,6 +22837,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -22815,6 +22852,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 Gentamicin
 IDSA cUTI 2025
 IDSA cUTI 2025
@@ -22892,7 +22930,7 @@ Warfarin：INR 上升。監測 INR
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 出處 2
 副睪睪丸炎
@@ -22920,9 +22958,11 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 比較這 2 個藥 ›
 泌尿／生殖
 淋病・cephalosporin 過敏時，合併 azithromycin 2 g PO
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 淋病：gentamicin 240 mg IM ＋ azithromycin 2 g PO；腸道菌：levofloxacin
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
@@ -23025,6 +23065,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -23038,6 +23079,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
@@ -23095,7 +23137,7 @@ Warfarin：INR 上升。監測 INR
 全身性類固醇（尤其老人）：肌腱炎、肌腱斷裂。衛教，出現肌腱痛立即停藥
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 出處 2
 副睪睪丸炎
@@ -23116,7 +23158,9 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 泌尿／生殖
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
 無需腎調整
@@ -23217,6 +23261,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -23231,6 +23276,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 Gentamicin
 IDSA cUTI 2025
 IDSA cUTI 2025
@@ -23308,7 +23354,7 @@ Warfarin：INR 上升。監測 INR
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 出處 2
 副睪睪丸炎
@@ -23332,9 +23378,11 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 比較這 2 個藥 ›
 泌尿／生殖
 淋病・cephalosporin 過敏時，合併 azithromycin 2 g PO
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 淋病：gentamicin 240 mg IM ＋ azithromycin 2 g PO；腸道菌：levofloxacin
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
@@ -23443,6 +23491,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone ＋ Doxycycline
@@ -23459,6 +23508,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
 IM
@@ -23514,7 +23564,7 @@ Warfarin：INR 上升。監測 INR
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 副睪睪丸炎
 劑量依 CrCl 35 mL/min
@@ -23538,9 +23588,11 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 替代
 標靶治療
 泌尿／生殖
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
 無需腎調整
@@ -23636,6 +23688,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone
@@ -23650,6 +23703,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 Gentamicin
 Gentamicin ＋ Azithromycin 2 g PO 單次
 IDSA cUTI 2025
@@ -23704,7 +23758,7 @@ Warfarin：INR 上升。監測 INR
 全身性類固醇（尤其老人）：肌腱炎、肌腱斷裂。衛教，出現肌腱痛立即停藥
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 副睪睪丸炎
 劑量依 CrCl 35 mL/min
@@ -23726,10 +23780,12 @@ Warfarin：INR 上升。監測 INR
 更改
 更改
 更新
+更新
 未排除 Chlamydia 時加 doxycycline 100 mg PO q12h（尿道炎 7 天、副睪炎 10 天）
 標靶治療
 泌尿／生殖
 淋病・cephalosporin 過敏時，合併 azithromycin 2 g PO
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
 無需腎調整
@@ -23830,6 +23886,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 CRE（carbapenem 抗藥）
 Cefazolin
 Ceftriaxone
@@ -23852,6 +23909,7 @@ ESBL（ceftriaxone 抗藥）
 Escherichia coli
 Escherichia coli
 Escherichia coli
+FDA 淋病新藥 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
@@ -23941,7 +23999,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 副睪睪丸炎
 劑量依 CrCl 35 mL/min
@@ -23980,6 +24038,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 更改
 更改
 更新
+更新
 條件：Cefazolin 感受（尿路折點）時
 條件：感受時；FQ 5–7 天、TMP-SMX 7 天
 標靶治療
@@ -23990,6 +24049,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
 無需腎調整
@@ -24112,6 +24172,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 CRE（carbapenem 抗藥）
 Cefazolin
 Ceftriaxone
@@ -24131,6 +24192,7 @@ EAU 2026
 EAU 2026
 ESBL（ceftriaxone 抗藥）
 Escherichia coli
+FDA 淋病新藥 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
 IDSA cUTI 2025
@@ -24223,7 +24285,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 副睪睪丸炎
 劑量依 CrCl 35 mL/min
@@ -24262,6 +24324,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 更改
 更改
 更新
+更新
 條件：Cefazolin 感受（尿路折點）時
 條件：感受時；FQ 5–7 天、TMP-SMX 7 天
 標靶治療
@@ -24272,6 +24335,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 比較這 2 個藥 ›
 比較這 3 個藥 ›
 泌尿／生殖
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
 無需腎調整
@@ -24392,6 +24456,7 @@ CDC STI 2021
 CDC STI 2021
 CDC STI 2021
 CDC STI 2021
+CDC STI 2021
 CLSI M100 2023
 Cefepime
 Ceftriaxone
@@ -24408,6 +24473,7 @@ E. coli
 EAU 2026
 EAU 2026
 Escherichia coli
+FDA 淋病新藥 2025
 IDSA AMR 2026
 IDSA AMR 2026
 IDSA AMR 2026
@@ -24497,7 +24563,7 @@ Warfarin：INR 上升。監測 INR
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（4）
 出處 2
 出處 2
 副睪睪丸炎
@@ -24539,11 +24605,13 @@ Warfarin：INR 上升。監測 INR
 更改
 更新
 更新
+更新
 替代
 標靶治療
 比較這 2 個藥 ›
 比較這 2 個藥 ›
 泌尿／生殖
+淋病新藥：FDA 2025-12 核准口服 zoliflodacin、gepotidacin 治療單純泌尿生殖道淋病；CDC 2021 指引尚未納入，台灣未上市，副睪炎仍以 ceftriaxone 為主。
 無 sepsis
 無改善或疑膿瘍：影像追蹤。STI 病因者，性伴侶需一併治療。
 無需腎調整
@@ -33003,6 +33071,7 @@ Chlamydophila pneumoniae
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
 Influenza virus
@@ -33120,6 +33189,7 @@ Chlamydophila pneumoniae
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
 Influenza virus
@@ -33273,6 +33343,7 @@ Chlamydophila pneumoniae
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
 Influenza virus
@@ -33391,6 +33462,7 @@ Chlamydophila pneumoniae
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
 Influenza virus
@@ -33547,6 +33619,7 @@ Chlamydophila pneumoniae
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
 Influenza virus
@@ -33666,6 +33739,7 @@ Chlamydophila pneumoniae
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
 Influenza virus
@@ -33833,6 +33907,7 @@ Chlamydophila pneumoniae
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV
 IV
@@ -33993,6 +34068,7 @@ Doxycycline
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
 Influenza virus
@@ -34185,6 +34261,7 @@ Doxycycline
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
 Influenza virus
@@ -34379,6 +34456,7 @@ H. influenzae
 Haemophilus influenzae
 Haemophilus influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV
 IV
@@ -34541,6 +34619,7 @@ Doxycycline
 ESBL（ceftriaxone 抗藥）
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
@@ -34711,6 +34790,7 @@ Digoxin：Digoxin 濃度上升。監測症狀與濃度
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
 Influenza virus
@@ -34865,6 +34945,7 @@ Chlamydophila pneumoniae
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
@@ -35006,6 +35087,7 @@ DTR（FQ、cefepime、pip-tazo、carbapenem 皆抗藥）
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV
 IV
@@ -35180,6 +35262,7 @@ Chlamydophila pneumoniae
 Doxycycline
 H. influenzae
 Haemophilus influenzae
+IDSA CAP 聲明 2025
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
 Influenza virus
@@ -126425,7 +126508,7 @@ Ciprofloxacin ＋ Clindamycin
 Clindamycin
 E. coli
 E. coli
-ECIL-4
+ECIL-10 2025
 Escherichia coli
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
@@ -126484,7 +126567,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他提醒（2）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -126593,7 +126676,7 @@ Clindamycin
 E. coli
 E. coli
 E. coli
-ECIL-4
+ECIL-10 2025
 Escherichia coli
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
@@ -126674,7 +126757,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他提醒（2）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -126790,7 +126873,7 @@ Ciprofloxacin ＋ Clindamycin
 Clindamycin
 E. coli
 E. coli
-ECIL-4
+ECIL-10 2025
 Escherichia coli
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
@@ -126850,7 +126933,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他提醒（2）
 劑量依 CrCl 35 mL/min
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -126963,7 +127046,7 @@ Clindamycin
 E. coli
 E. coli
 E. coli
-ECIL-4
+ECIL-10 2025
 Escherichia coli
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
@@ -127045,7 +127128,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他提醒（2）
 劑量依 CrCl 35 mL/min
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -127163,7 +127246,7 @@ Ciprofloxacin ＋ Clindamycin
 Clindamycin
 E. coli
 E. coli
-ECIL-4
+ECIL-10 2025
 Escherichia coli
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
@@ -127223,7 +127306,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他提醒（2）
 劑量依 血液透析（HD）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -127335,7 +127418,7 @@ Clindamycin
 E. coli
 E. coli
 E. coli
-ECIL-4
+ECIL-10 2025
 Escherichia coli
 IDSA cUTI 2025
 IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床改善、可進食且腸胃吸收正常，並有感受的口服藥。
@@ -127417,7 +127500,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他提醒（2）
 劑量依 血液透析（HD）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -127555,7 +127638,7 @@ Clindamycin
 E. coli
 E. coli
 E. coli
-ECIL-4
+ECIL-10 2025
 ESBL（ceftriaxone 抗藥）
 Escherichia coli
 Escherichia coli
@@ -127664,7 +127747,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 口服 β-lactam 用於上泌尿道感染效果較差
 口服降階
 口服降階（替代）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 台灣 UTI 最常見。社區株對 FQ、TMP-SMX 不感受比例高，ESBL（CTX-M 型）逐年增加。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -127839,7 +127922,7 @@ Ciprofloxacin ＋ Clindamycin
 Clindamycin
 E. coli
 E. coli
-ECIL-4
+ECIL-10 2025
 ESBL（ceftriaxone 抗藥）
 Escherichia coli
 IDSA cUTI 2025
@@ -127949,7 +128032,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 口服 β-lactam 用於上泌尿道感染效果較差
 口服降階
 口服降階（替代）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -128120,7 +128203,7 @@ Clindamycin
 DTR（FQ、cefepime、pip-tazo、carbapenem 皆抗藥）
 E. coli
 E. coli
-ECIL-4
+ECIL-10 2025
 Escherichia coli
 IDSA AMR 2026
 IDSA AMR 2026
@@ -128225,7 +128308,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 出處 2
 劑量依 CrCl 35 mL/min
 口服降階
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -128386,7 +128469,7 @@ Ciprofloxacin ＋ Clindamycin
 Clindamycin
 E. coli
 E. coli
-ECIL-4
+ECIL-10 2025
 Escherichia coli
 IDSA SSTI 2014
 IDSA cUTI 2025
@@ -128469,7 +128552,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 其他提醒（2）
 劑量依 CrCl 35 mL/min
 口服降階
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -128596,7 +128679,7 @@ Ciprofloxacin ＋ Clindamycin
 Clindamycin
 E. coli
 E. coli
-ECIL-4
+ECIL-10 2025
 Escherichia coli
 IDSA MRSA 2011
 IDSA cUTI 2025
@@ -128668,7 +128751,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他提醒（2）
 劑量依 CrCl 35 mL/min
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -128766,6 +128849,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 5
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 8
@@ -128790,13 +128874,23 @@ Coagulase-negative staphylococci（CoNS）
 E. coli
 E. coli
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -128847,22 +128941,25 @@ Voriconazole
 ・
 ・
 ・
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 交互作用 1 項
 交互作用 1 項
 交互作用 2 項
 交互作用 2 項
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 加上（符合條件時）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Cancidas
@@ -128880,16 +128977,23 @@ Voriconazole
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 正常腎功能劑量・填腎功能 ›
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
 無需腎、肝調整；尿中濃度低
@@ -128899,6 +129003,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 管制抗生素・會診感染科
@@ -128916,7 +129021,6 @@ Voriconazole
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -128926,12 +129030,13 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 6 mg/kg IV q12h ×3 劑 → 維持 6 mg/kg q24h；第 4 天起：6 mg/kg q24h（未輸入腎功能，以正常腎功能顯示）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 輸入腎功能與體重後可估算
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -128975,6 +129080,7 @@ Voriconazole
 6
 600 mg PO/IV q12h
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 8
@@ -129010,13 +129116,23 @@ E. coli
 E. coli
 E. faecalis
 E. faecalis
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -129092,7 +129208,8 @@ Voriconazole
 ・
 ・
 ・
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 中
 中
@@ -129106,17 +129223,19 @@ Voriconazole
 交互作用 2 項
 交互作用 2 項
 交叉
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
 側鏈不同，首劑監測下可用
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 加上（符合條件時）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Azactam
@@ -129140,16 +129259,23 @@ Voriconazole
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 正常腎功能劑量・填腎功能 ›
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
@@ -129162,6 +129288,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 管制抗生素・會診感染科
@@ -129184,7 +129311,6 @@ Voriconazole
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -129198,6 +129324,8 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 6 mg/kg IV q12h ×3 劑 → 維持 6 mg/kg q24h；第 4 天起：6 mg/kg q24h（未輸入腎功能，以正常腎功能顯示）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
@@ -129205,7 +129333,6 @@ Voriconazole
 輸入腎功能與體重後可估算
 輸入腎功能與體重後可估算
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -129252,6 +129379,7 @@ Voriconazole
 5
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 8
@@ -129277,13 +129405,23 @@ Coagulase-negative staphylococci（CoNS）
 E. coli
 E. coli
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -129335,23 +129473,26 @@ Voriconazole
 ・
 ・
 一室模型估算，需依濃度調整
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 交互作用 1 項
 交互作用 1 項
 交互作用 2 項
 交互作用 2 項
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 劑量依 CrCl 35 mL/min
 加上（符合條件時）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Cancidas
@@ -129374,15 +129515,22 @@ Voriconazole
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
 無需腎、肝調整；尿中濃度低
@@ -129394,6 +129542,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 CrCl 35 調整，負荷劑量不減
@@ -129412,7 +129561,6 @@ Voriconazole
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -129422,11 +129570,12 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -129472,6 +129621,7 @@ Voriconazole
 6
 600 mg PO/IV q12h
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 8
@@ -129509,13 +129659,23 @@ E. coli
 E. coli
 E. faecalis
 E. faecalis
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -129593,7 +129753,8 @@ Voriconazole
 ・
 一室模型估算，需依濃度調整
 一室模型估算，需依濃度調整
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 中
 中
@@ -129607,18 +129768,20 @@ Voriconazole
 交互作用 2 項
 交互作用 2 項
 交叉
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
 側鏈不同，首劑監測下可用
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 劑量依 CrCl 35 mL/min
 加上（符合條件時）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Azactam
@@ -129647,16 +129810,23 @@ Voriconazole
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 正常劑量（CrCl >30）
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
@@ -129671,6 +129841,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 CrCl 35 調整，負荷劑量不減
@@ -129695,7 +129866,6 @@ Voriconazole
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -129709,12 +129879,13 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -129765,6 +129936,7 @@ Voriconazole
 500 mg IV q24h（透析日於透析後）
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 8
@@ -129789,13 +129961,23 @@ Coagulase-negative staphylococci（CoNS）
 E. coli
 E. coli
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -129846,23 +130028,26 @@ Voriconazole
 ・
 ・
 ・
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 交互作用 1 項
 交互作用 1 項
 交互作用 2 項
 交互作用 2 項
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 劑量依 血液透析（HD）
 加上（符合條件時）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Cancidas
@@ -129881,15 +130066,22 @@ Voriconazole
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
 無需腎、肝調整；尿中濃度低
@@ -129899,6 +130091,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 HD 調整，負荷劑量不減
@@ -129925,7 +130118,6 @@ Voriconazole
 血液透析（HD）劑量
 血液透析（HD）劑量
 血液透析（HD）劑量
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -129935,11 +130127,12 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 300 mg IV q12h ×3 劑 → 維持 300 mg q24h；第 4 天起：300 mg q72h，或 100 mg q24h（1/3 量）；透析不會移除；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -129984,6 +130177,7 @@ Voriconazole
 6
 600 mg PO/IV q12h
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 8
@@ -130019,13 +130213,23 @@ E. coli
 E. coli
 E. faecalis
 E. faecalis
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -130101,7 +130305,8 @@ Voriconazole
 ・
 ・
 ・
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 中
 中
@@ -130115,18 +130320,20 @@ Voriconazole
 交互作用 2 項
 交互作用 2 項
 交叉
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
 側鏈不同，首劑監測下可用
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 劑量依 血液透析（HD）
 加上（符合條件時）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Azactam
@@ -130151,15 +130358,22 @@ Voriconazole
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
@@ -130172,6 +130386,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 HD 調整，負荷劑量不減
@@ -130207,7 +130422,6 @@ Voriconazole
 血液透析（HD）劑量
 血液透析（HD）劑量
 血液透析（HD）劑量
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -130221,12 +130435,13 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 300 mg IV q12h ×3 劑 → 維持 300 mg q24h；第 4 天起：300 mg q72h，或 100 mg q24h（1/3 量）；透析不會移除；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 負荷 300 mg IV q12h ×3 劑 → 維持 300 mg q24h；第 4 天起：300 mg q72h，或 100 mg q24h（1/3 量）；透析不會移除；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -130274,6 +130489,7 @@ Voriconazole
 5
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 8
 84.5
 84.7
@@ -130291,14 +130507,23 @@ Candida albicans
 Caspofungin
 Coagulase-negative staphylococci（CoNS）
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AIIu：敗血症、休克、肺炎，或可能為 β-lactam 抗藥 G(−)（院內流行病學、已知移生或感染、30 天內用過 carbapenem）。合併未證實降低死亡率；穩定退燒即停（BIIuh）
+ECIL-10 AIIu：敗血症或休克、已知 ESBL 移生或感染，或單位內 ESBL 盛行率高。72–96 小時穩定退燒且未培養出抗藥 G(−) → 改回 piperacillin-tazobactam、cefepime 等較窄的藥（BIIuh）
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -130339,7 +130564,8 @@ Voriconazole
 ☆ 收藏
 ・
 ・
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 交互作用 1 項
 交互作用 1 項
@@ -130348,15 +130574,16 @@ Voriconazole
 交互作用 2 項
 以下 2 種擇一，加到上方的方案
 以下 4 種擇一使用，單用即可
-休克另加（抗藥 G(−) 風險）
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
 出處 2
-加上（休克必加）
+出處 2
+加上（可考慮）
+加上（符合條件時）
 加到上方的方案
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Cancidas
@@ -130372,8 +130599,16 @@ Voriconazole
 或
 或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
 更改
 更改
+更新
+更新
+更新
+更新
+更新
+更新
 更新
 更新
 正常腎功能劑量・填腎功能 ›
@@ -130387,6 +130622,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 管制抗生素・會診感染科
@@ -130403,7 +130639,6 @@ Voriconazole
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -130412,12 +130647,13 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 6 mg/kg IV q12h ×3 劑 → 維持 6 mg/kg q24h；第 4 天起：6 mg/kg q24h（未輸入腎功能，以正常腎功能顯示）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 輸入腎功能與體重後可估算
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -130430,7 +130666,7 @@ Voriconazole
 院內 %S
 首劑 20–35 mg/kg（重症 25–30），之後 15–20 mg/kg q8–12h，依 AUC 400–600 調整
 首劑 70 mg IV，之後 50 mg IV q24h
-首選（單一 anti-pseudomonal β-lactam）
+首選（carbapenem）
 高
 高
 高
@@ -130459,6 +130695,7 @@ Voriconazole
 6
 600 mg PO/IV q12h
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 8
 84.5
 84.7
@@ -130487,14 +130724,23 @@ Coagulase-negative staphylococci（CoNS）
 E. coli
 E. faecalis
 E. faecalis
-ECIL-4
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AIIu：敗血症、休克、肺炎，或可能為 β-lactam 抗藥 G(−)（院內流行病學、已知移生或感染、30 天內用過 carbapenem）。合併未證實降低死亡率；穩定退燒即停（BIIuh）
+ECIL-10 AIIu：敗血症或休克、已知 ESBL 移生或感染，或單位內 ESBL 盛行率高。72–96 小時穩定退燒且未培養出抗藥 G(−) → 改回 piperacillin-tazobactam、cefepime 等較窄的藥（BIIuh）
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -130559,7 +130805,8 @@ Voriconazole
 ・
 ・
 ・
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 中
 中
@@ -130576,15 +130823,16 @@ Voriconazole
 交叉
 以下 2 種擇一，加到上方的方案
 以下 4 種擇一使用，單用即可
-休克另加（抗藥 G(−) 風險）
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
 出處 2
-加上（休克必加）
+出處 2
+加上（可考慮）
+加上（符合條件時）
 加到上方的方案
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Azactam
@@ -130606,8 +130854,16 @@ Voriconazole
 或
 或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
 更改
 更改
+更新
+更新
+更新
+更新
+更新
+更新
 更新
 更新
 正常腎功能劑量・填腎功能 ›
@@ -130624,6 +130880,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 管制抗生素・會診感染科
@@ -130645,7 +130902,6 @@ Voriconazole
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -130658,6 +130914,8 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 6 mg/kg IV q12h ×3 劑 → 維持 6 mg/kg q24h；第 4 天起：6 mg/kg q24h（未輸入腎功能，以正常腎功能顯示）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
@@ -130665,7 +130923,6 @@ Voriconazole
 輸入腎功能與體重後可估算
 輸入腎功能與體重後可估算
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -130683,7 +130940,7 @@ Voriconazole
 首劑 20–35 mg/kg（重症 25–30），之後 15–20 mg/kg q8–12h，依 AUC 400–600 調整
 首劑 20–35 mg/kg（重症 25–30），之後 15–20 mg/kg q8–12h，依 AUC 400–600 調整
 首劑 70 mg IV，之後 50 mg IV q24h
-首選（單一 anti-pseudomonal β-lactam）
+首選（carbapenem）
 高
 高
 高
@@ -130710,6 +130967,7 @@ Voriconazole
 5
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 8
 84.5
 84.7
@@ -130728,14 +130986,23 @@ Caspofungin
 Child-Pugh B 維持 35 mg
 Coagulase-negative staphylococci（CoNS）
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AIIu：敗血症、休克、肺炎，或可能為 β-lactam 抗藥 G(−)（院內流行病學、已知移生或感染、30 天內用過 carbapenem）。合併未證實降低死亡率；穩定退燒即停（BIIuh）
+ECIL-10 AIIu：敗血症或休克、已知 ESBL 移生或感染，或單位內 ESBL 盛行率高。72–96 小時穩定退燒且未培養出抗藥 G(−) → 改回 piperacillin-tazobactam、cefepime 等較窄的藥（BIIuh）
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -130778,7 +131045,8 @@ Voriconazole
 ・
 ・
 一室模型估算，需依濃度調整
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 交互作用 1 項
 交互作用 1 項
@@ -130787,16 +131055,17 @@ Voriconazole
 交互作用 2 項
 以下 2 種擇一，加到上方的方案
 以下 4 種擇一使用，單用即可
-休克另加（抗藥 G(−) 風險）
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
 出處 2
 劑量依 CrCl 35 mL/min
-加上（休克必加）
+加上（可考慮）
+加上（符合條件時）
 加到上方的方案
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Cancidas
@@ -130816,8 +131085,16 @@ Voriconazole
 或
 或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
 更改
 更改
+更新
+更新
+更新
+更新
+更新
+更新
 更新
 更新
 比較這 2 個藥 ›
@@ -130832,6 +131109,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 CrCl 35 調整，負荷劑量不減
@@ -130849,7 +131127,6 @@ Voriconazole
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -130858,11 +131135,12 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -130875,7 +131153,7 @@ Voriconazole
 院內 %S
 首劑 1500 mg，之後 750 mg IV q24h
 首劑 70 mg IV，之後 50 mg IV q24h
-首選（單一 anti-pseudomonal β-lactam）
+首選（carbapenem）
 高
 高
 高
@@ -130906,6 +131184,7 @@ Voriconazole
 6
 600 mg PO/IV q12h
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 8
 84.5
 84.7
@@ -130936,14 +131215,23 @@ Coagulase-negative staphylococci（CoNS）
 E. coli
 E. faecalis
 E. faecalis
-ECIL-4
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AIIu：敗血症、休克、肺炎，或可能為 β-lactam 抗藥 G(−)（院內流行病學、已知移生或感染、30 天內用過 carbapenem）。合併未證實降低死亡率；穩定退燒即停（BIIuh）
+ECIL-10 AIIu：敗血症或休克、已知 ESBL 移生或感染，或單位內 ESBL 盛行率高。72–96 小時穩定退燒且未培養出抗藥 G(−) → 改回 piperacillin-tazobactam、cefepime 等較窄的藥（BIIuh）
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -131011,7 +131299,8 @@ Voriconazole
 ・
 一室模型估算，需依濃度調整
 一室模型估算，需依濃度調整
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 中
 中
@@ -131028,16 +131317,17 @@ Voriconazole
 交叉
 以下 2 種擇一，加到上方的方案
 以下 4 種擇一使用，單用即可
-休克另加（抗藥 G(−) 風險）
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
 出處 2
 劑量依 CrCl 35 mL/min
-加上（休克必加）
+加上（可考慮）
+加上（符合條件時）
 加到上方的方案
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Azactam
@@ -131063,8 +131353,16 @@ Voriconazole
 或
 或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
 更改
 更改
+更新
+更新
+更新
+更新
+更新
+更新
 更新
 更新
 正常劑量（CrCl >30）
@@ -131083,6 +131381,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 CrCl 35 調整，負荷劑量不減
@@ -131106,7 +131405,6 @@ Voriconazole
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -131119,12 +131417,13 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -131142,7 +131441,7 @@ Voriconazole
 首劑 1500 mg，之後 750 mg IV q24h
 首劑 1500 mg，之後 750 mg IV q24h
 首劑 70 mg IV，之後 50 mg IV q24h
-首選（單一 anti-pseudomonal β-lactam）
+首選（carbapenem）
 高
 高
 高
@@ -131173,6 +131472,7 @@ Voriconazole
 5–7.5 mg/kg 每次透析後，依濃度
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 8
 84.5
 84.7
@@ -131190,14 +131490,23 @@ Candida albicans
 Caspofungin
 Coagulase-negative staphylococci（CoNS）
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AIIu：敗血症、休克、肺炎，或可能為 β-lactam 抗藥 G(−)（院內流行病學、已知移生或感染、30 天內用過 carbapenem）。合併未證實降低死亡率；穩定退燒即停（BIIuh）
+ECIL-10 AIIu：敗血症或休克、已知 ESBL 移生或感染，或單位內 ESBL 盛行率高。72–96 小時穩定退燒且未培養出抗藥 G(−) → 改回 piperacillin-tazobactam、cefepime 等較窄的藥（BIIuh）
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -131239,7 +131548,8 @@ Voriconazole
 ☆ 收藏
 ・
 ・
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 交互作用 1 項
 交互作用 1 項
@@ -131248,16 +131558,17 @@ Voriconazole
 交互作用 2 項
 以下 2 種擇一，加到上方的方案
 以下 4 種擇一使用，單用即可
-休克另加（抗藥 G(−) 風險）
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
 出處 2
 劑量依 血液透析（HD）
-加上（休克必加）
+加上（可考慮）
+加上（符合條件時）
 加到上方的方案
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Cancidas
@@ -131274,8 +131585,16 @@ Voriconazole
 或
 或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
 更改
 更改
+更新
+更新
+更新
+更新
+更新
+更新
 更新
 更新
 比較這 2 個藥 ›
@@ -131288,6 +131607,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 HD 調整，負荷劑量不減
@@ -131312,7 +131632,6 @@ Voriconazole
 血液透析（HD）劑量
 血液透析（HD）劑量
 血液透析（HD）劑量
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -131321,11 +131640,12 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 300 mg IV q12h ×3 劑 → 維持 300 mg q24h；第 4 天起：300 mg q72h，或 100 mg q24h（1/3 量）；透析不會移除；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -131338,7 +131658,7 @@ Voriconazole
 院內 %S
 首劑 25 mg/kg（最多 3 g），之後每次透析後 5–10 mg/kg；依透析前濃度調整
 首劑 70 mg IV，之後 50 mg IV q24h
-首選（單一 anti-pseudomonal β-lactam）
+首選（carbapenem）
 高
 高
 高
@@ -131368,6 +131688,7 @@ Voriconazole
 6
 600 mg PO/IV q12h
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 8
 84.5
 84.7
@@ -131396,14 +131717,23 @@ Coagulase-negative staphylococci（CoNS）
 E. coli
 E. faecalis
 E. faecalis
-ECIL-4
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AIIu：敗血症、休克、肺炎，或可能為 β-lactam 抗藥 G(−)（院內流行病學、已知移生或感染、30 天內用過 carbapenem）。合併未證實降低死亡率；穩定退燒即停（BIIuh）
+ECIL-10 AIIu：敗血症或休克、已知 ESBL 移生或感染，或單位內 ESBL 盛行率高。72–96 小時穩定退燒且未培養出抗藥 G(−) → 改回 piperacillin-tazobactam、cefepime 等較窄的藥（BIIuh）
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -131469,7 +131799,8 @@ Voriconazole
 ・
 ・
 ・
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 中
 中
@@ -131486,16 +131817,17 @@ Voriconazole
 交叉
 以下 2 種擇一，加到上方的方案
 以下 4 種擇一使用，單用即可
-休克另加（抗藥 G(−) 風險）
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
 出處 2
 劑量依 血液透析（HD）
-加上（休克必加）
+加上（可考慮）
+加上（符合條件時）
 加到上方的方案
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Azactam
@@ -131518,8 +131850,16 @@ Voriconazole
 或
 或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
 更改
 更改
+更新
+更新
+更新
+更新
+更新
+更新
 更新
 更新
 比較這 2 個藥 ›
@@ -131535,6 +131875,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 HD 調整，負荷劑量不減
@@ -131568,7 +131909,6 @@ Voriconazole
 血液透析（HD）劑量
 血液透析（HD）劑量
 血液透析（HD）劑量
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -131581,12 +131921,13 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 300 mg IV q12h ×3 劑 → 維持 300 mg q24h；第 4 天起：300 mg q72h，或 100 mg q24h（1/3 量）；透析不會移除；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 負荷 300 mg IV q12h ×3 劑 → 維持 300 mg q24h；第 4 天起：300 mg q72h，或 100 mg q24h（1/3 量）；透析不會移除；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -131604,7 +131945,7 @@ Voriconazole
 首劑 25 mg/kg（最多 3 g），之後每次透析後 5–10 mg/kg；依透析前濃度調整
 首劑 25 mg/kg（最多 3 g），之後每次透析後 5–10 mg/kg；依透析前濃度調整
 首劑 70 mg IV，之後 50 mg IV q24h
-首選（單一 anti-pseudomonal β-lactam）
+首選（carbapenem）
 高
 高
 高
@@ -131639,6 +131980,7 @@ Voriconazole
 500 mg PO q12h
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 750 mg PO/IV q48h
@@ -131676,16 +132018,26 @@ E. coli
 E. coli
 E. coli
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 ESBL（ceftriaxone 抗藥）
 Enterococcus faecalis
 Escherichia coli
 Escherichia coli
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -131763,7 +132115,8 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 ・
 ・點選可更換，再點一次取消
 一室模型估算，需依濃度調整
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 中
 中
@@ -131781,8 +132134,8 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 交互作用 4 項
 交互作用 6 項
 以下 2 種擇一使用，單用即可
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
@@ -131792,14 +132145,16 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 劑量依 CrCl 35 mL/min
 加上（符合條件時）
 口服 β-lactam 用於上泌尿道感染效果較差
 口服降階
 口服降階（替代）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 台灣 UTI 最常見。社區株對 FQ、TMP-SMX 不感受比例高，ESBL（CTX-M 型）逐年增加。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -131837,13 +132192,20 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 條件：Cefazolin 感受（尿路折點）時
 條件：感受時；FQ 5–7 天、TMP-SMX 7 天
 標靶治療
@@ -131853,7 +132215,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
@@ -131869,6 +132231,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 禁忌
@@ -131898,7 +132261,6 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -131915,12 +132277,13 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
@@ -131977,6 +132340,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 500 mg PO q12h
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 750 mg PO/IV q48h
@@ -132013,14 +132377,24 @@ Coagulase-negative staphylococci（CoNS）
 E. coli
 E. coli
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 ESBL（ceftriaxone 抗藥）
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -132101,7 +132475,8 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 ・
 ・點選可更換，再點一次取消
 一室模型估算，需依濃度調整
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 中
 中
@@ -132119,8 +132494,8 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 交互作用 4 項
 交互作用 6 項
 以下 2 種擇一使用，單用即可
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
@@ -132130,14 +132505,16 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 劑量依 CrCl 35 mL/min
 加上（符合條件時）
 口服 β-lactam 用於上泌尿道感染效果較差
 口服降階
 口服降階（替代）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -132175,13 +132552,20 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 條件：Cefazolin 感受（尿路折點）時
 條件：感受時；FQ 5–7 天、TMP-SMX 7 天
 標靶治療
@@ -132191,7 +132575,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
@@ -132207,6 +132591,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 禁忌
@@ -132236,7 +132621,6 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -132253,12 +132637,13 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
@@ -132315,6 +132700,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 500 mg PO q12h
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 750 mg PO/IV q48h
@@ -132347,17 +132733,27 @@ DTR（FQ、cefepime、pip-tazo、carbapenem 皆抗藥）
 E. coli
 E. coli
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
 IDSA AMR 2026
 IDSA AMR 2026
 IDSA AMR 2026
 IDSA AMR 2026
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -132433,7 +132829,8 @@ Warfarin：INR 上升。監測 INR
 一室模型估算，需依濃度調整
 一般感受
 上列抗藥時
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 中
 中
@@ -132449,8 +132846,8 @@ Warfarin：INR 上升。監測 INR
 交互作用 6 項
 以下 2 種擇一使用，單用即可
 以下 2 種擇一使用，單用即可
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
 保留
@@ -132460,13 +132857,15 @@ Warfarin：INR 上升。監測 INR
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 出處 2
 劑量依 CrCl 35 mL/min
 加上（符合條件時）
 口服降階
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
 含 Ca／Mg／Al／Fe／Zn 製劑（制酸劑、sucralfate、鐵劑）：FQ 吸收大減。FQ 於這類藥前 2 小時或後 6 小時服用
@@ -132506,8 +132905,10 @@ Warfarin：INR 上升。監測 INR
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
@@ -132515,12 +132916,17 @@ Warfarin：INR 上升。監測 INR
 更新
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 替代
 標靶治療
 比較這 2 個藥 ›
 比較這 2 個藥 ›
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
 無需腎、肝調整；尿中濃度低
@@ -132534,6 +132940,7 @@ Warfarin：INR 上升。監測 INR
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 禁忌
@@ -132564,7 +132971,6 @@ Warfarin：INR 上升。監測 INR
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -132580,13 +132986,14 @@ Warfarin：INR 上升。監測 INR
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 說明
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
@@ -132637,6 +133044,7 @@ Warfarin：INR 上升。監測 INR
 5
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 8
@@ -132665,14 +133073,24 @@ Coagulase-negative staphylococci（CoNS）
 E. coli
 E. coli
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
 IDSA CRBSI 2009
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -132733,24 +133151,27 @@ Voriconazole
 ・
 ・點選可更換，再點一次取消
 一室模型估算，需依濃度調整
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 交互作用 1 項
 交互作用 1 項
 交互作用 2 項
 交互作用 2 項
 以下 2 種擇一使用，單用即可
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 劑量依 CrCl 35 mL/min
 加上（符合條件時）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Cancidas
@@ -132776,18 +133197,25 @@ Voriconazole
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 標靶治療
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
 無需腎、肝調整；尿中濃度低
@@ -132801,6 +133229,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 CrCl 35 調整，負荷劑量不減
@@ -132823,7 +133252,6 @@ Voriconazole
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -132835,11 +133263,12 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
@@ -132887,6 +133316,7 @@ Voriconazole
 5
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 8
@@ -132913,13 +133343,23 @@ Coagulase-negative staphylococci（CoNS）
 E. coli
 E. coli
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -132982,24 +133422,27 @@ Voriconazole
 ・
 ・點選可更換，再點一次取消
 一室模型估算，需依濃度調整
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 交互作用 1 項
 交互作用 1 項
 交互作用 2 項
 交互作用 2 項
 以下 2 種擇一使用，單用即可
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 劑量依 CrCl 35 mL/min
 加上（符合條件時）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Cancidas
@@ -133024,18 +133467,25 @@ Voriconazole
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 標靶治療
 正常劑量（CrCl ≥35）
 比較這 2 個藥 ›
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
 無導管者尿液培養出 S. aureus：抽血培養，懷疑血行性感染（SAB）。
@@ -133050,6 +133500,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 CrCl 35 調整，負荷劑量不減
@@ -133072,7 +133523,6 @@ Voriconazole
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -133084,12 +133534,13 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
@@ -133135,6 +133586,7 @@ Voriconazole
 5
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 8
@@ -133164,13 +133616,23 @@ Coagulase-negative staphylococci（CoNS）
 E. coli
 E. coli
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -133237,7 +133699,8 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 ・
 ・點選可更換，再點一次取消
 一室模型估算，需依濃度調整
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 中
 中
@@ -133248,20 +133711,22 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 交互作用 2 項
 交互作用 4 項
 以下 2 種擇一使用，單用即可
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 仿單
 仿單：尿毒症 CrCl >10 給足量負荷後每 4–5 小時給半量；CrCl ≤10 每 8–10 小時給半量。app 將 CrCl 10–50 視為需調整
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 劑量依 CrCl 35 mL/min
 加上（符合條件時）
 口服降階
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Cancidas
@@ -133288,18 +133753,25 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 標靶治療
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
 無需腎、肝調整；尿中濃度低
@@ -133313,6 +133785,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 CrCl 35 調整，負荷劑量不減
@@ -133335,7 +133808,6 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -133348,11 +133820,12 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -133402,6 +133875,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 500 mg PO q8h
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 8
@@ -133437,16 +133911,26 @@ E. coli
 E. coli
 E. faecalis
 E. faecium
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 ESC IE 2023
 Enterococcus faecalis
 Enterococcus faecalis
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -133510,7 +133994,8 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 ・
 ・點選可更換，再點一次取消
 一室模型估算，需依濃度調整
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 中
 中
@@ -133520,8 +134005,8 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 交互作用 2 項
 交互作用 2 項
 交互作用 4 項
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 仿單
 仿單
@@ -133530,7 +134015,9 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 出處 3
 出處 4
@@ -133538,7 +134025,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 劑量依 CrCl 35 mL/min
 加上（符合條件時）
 口服降階
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：Cancidas
@@ -133566,19 +134053,26 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 替代
 標靶治療
 正常劑量（CrCl ≥30）
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
 無指引直接建議
@@ -133593,6 +134087,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 CrCl 35 調整，負荷劑量不減
@@ -133616,7 +134111,6 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -133629,6 +134123,8 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 說明
@@ -133636,7 +134132,6 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -133683,6 +134178,7 @@ Warfarin：INR 上升（amoxicillin：PT 延長；minocycline：降低凝血酶�
 5
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 8
@@ -133714,18 +134210,28 @@ Coagulase-negative staphylococci（CoNS）
 E. coli
 E. coli
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 ECMM Candida 2025
 ECMM Candida 2025
 Enterococcus faecalis
 Escherichia coli
 Fluconazole
 How Long 2017
-How Long 2017
 IDSA Candida 2016
 IDSA Candida 2016
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -133788,27 +134294,30 @@ Warfarin、sulfonylurea、phenytoin：CYP2C9 抑制，濃度上升。監測 INR�
 ・
 ・點選可更換，再點一次取消
 一室模型估算，需依濃度調整
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 交互作用 1 項
 交互作用 1 項
 交互作用 2 項
 交互作用 2 項
 交互作用 2 項
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 出處 2
 劑量依 CrCl 35 mL/min
 加上（符合條件時）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：AmBisome
@@ -133839,18 +134348,25 @@ Warfarin、sulfonylurea、phenytoin：CYP2C9 抑制，濃度上升。監測 INR�
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 替代
 條件：臨床穩定、感受、血培養轉陰後
 標靶治療
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 3 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
@@ -133870,6 +134386,7 @@ Warfarin、sulfonylurea、phenytoin：CYP2C9 抑制，濃度上升。監測 INR�
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 第 4 天起依 CrCl 35 調整，負荷劑量不減
@@ -133895,7 +134412,6 @@ Warfarin、sulfonylurea、phenytoin：CYP2C9 抑制，濃度上升。監測 INR�
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -133910,11 +134426,12 @@ Warfarin、sulfonylurea、phenytoin：CYP2C9 抑制，濃度上升。監測 INR�
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -133962,6 +134479,7 @@ Warfarin、sulfonylurea、phenytoin：CYP2C9 抑制，濃度上升。監測 INR�
 5
 6
 7
+72–96 小時再評估：穩定退燒且無確定感染 → 停掉合併的 aminoglycoside、FQ、colistin、G(+) 藥；起始用 carbapenem 或新型 β-lactam 者改回 cefepime、ceftazidime、piperacillin-tazobactam 或 cefoperazone-sulbactam（BIIuh）。
 74.7
 75.2
 8
@@ -133989,15 +134507,25 @@ Coagulase-negative staphylococci（CoNS）
 E. coli
 E. coli
 E. coli
-ECIL-4
-ECIL-4
-ECIL-4
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 2025
+ECIL-10 AI；ESBL 盛行率高的單位避免 cefepime、ceftazidime。Cefoperazone-sulbactam 亦列為選項
+ECIL-10 對象為血液惡性腫瘤或造血幹細胞移植病人；實體腫瘤化療後以 IDSA 2010 為主。
 Enterococcus faecalis
 Escherichia coli
 How Long 2017
-How Long 2017
 IDSA Aspergillus 2016
 IDSA Aspergillus 2016
+IDSA FN 2010
+IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
 IDSA FN 2010
@@ -134061,7 +134589,8 @@ Voriconazole
 ・
 ・點選可更換，再點一次取消
 一室模型估算，需依濃度調整
-不明原因發燒：退燒 ≥72 小時且臨床穩定即可停藥，不必等 ANC 回升；有確定感染則依部位療程。
+不明原因發燒：IV ≥72 小時＋退燒 ≥48 小時且穩定；確定感染依部位（G(−) 菌血症 ≥7 天）
+不明原因發燒：IV 治療 ≥72 小時、血行動力學穩定且退燒 ≥48 小時即可停藥，不論 ANC 或預期嗜中性球低下天數（高風險 BI、中風險 AI）；停藥後再發燒，抽血培養後立即重新開始（AIIu）。
 中
 交互作用 1 項
 交互作用 1 項
@@ -134070,18 +134599,20 @@ Voriconazole
 交互作用 2 項
 交互作用 2 項
 以下 2 種擇一使用，單用即可
+以下 2 種擇一使用，單用即可
 以下 2 種擇一，加到上方的方案
-以下 3 種擇一使用，單用即可
 以下 4 種擇一使用，單用即可
 住在長照機構／護理之家
 免疫抑制（化療、移植、高劑量類固醇）
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
 其他 QT 延長藥（amiodarone、sotalol、haloperidol、quetiapine、ondansetron、methadone）：QT 延長、torsades。查 ECG、K、Mg；風險 moxifloxacin > levofloxacin > ciprofloxacin
-其他提醒（3）
+其他提醒（7）
+出處 2
+出處 2
 出處 2
 劑量依 CrCl 35 mL/min
 加上（符合條件時）
-台灣 ESBL 比例高：有 ESBL 帶菌或休克時直接用 carbapenem；穩定後依培養降階。
+台灣 ESBL 比例高：有 ESBL 移生或感染史、敗血症或休克時直接用 carbapenem；72–96 小時穩定後依培養降階。
 各種抗藥菌的判讀與用藥 ›
 商品名：AmBisome
 商品名：AmBisome
@@ -134110,18 +134641,25 @@ Voriconazole
 或
 或
 或
-或
 持續發燒 4–7 天（高風險）
+持續發燒但穩定：維持原 β-lactam（BI），不加 G(+) 藥（DI）或 G(−) 藥（DIIu），繼續找感染灶。
+指引不一致：IDSA 2010 在血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防時加。ECIL-10：不穩定／敗血症／肺炎＋已知 MRSA 帶菌 AIIt；僅 MRSA 帶菌 BII；疑似嚴重導管感染、皮膚軟組織感染 BIII；不穩定但無 MRSA 帶菌 CIII；不常規加（DIIru）。穩定退燒且無 G(+) 證據即停（BIIuh）
+指引不一致：IDSA 2010 將 carbapenem 與 cefepime、piperacillin-tazobactam 並列單一療法（A-I）；ECIL-10 只在敗血症／休克、ESBL 移生或感染史、ESBL 高盛行單位使用（AIIu）
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 更改
 更改
 更新
 更新
+更新
+更新
+更新
+更新
+替代
 替代
 標靶治療
 比較這 2 個藥 ›
 比較這 2 個藥 ›
-比較這 3 個藥 ›
+比較這 2 個藥 ›
 比較這 4 個藥 ›
 無 sepsis
 無需腎、肝調整；尿中濃度低
@@ -134136,6 +134674,7 @@ Voriconazole
 用法：
 療程
 發燒性嗜中性球低下
+確定感染：完成預定療程、穩定、退燒 ≥72 小時、症狀緩解（可再採檢者需已清除）即可在 ANC 回升前停藥（BIIu）；G(−) 菌血症至少 7 天（ANC 回升 AIIu、未回升 BIIu）。
 禁忌
 禁忌
 禁忌
@@ -134161,7 +134700,6 @@ Voriconazole
 藥物頁 ›
 藥物頁 ›
 藥物頁 ›
-血行動力學不穩、疑似導管或皮膚感染、肺炎、MRSA 帶菌、嚴重黏膜炎且用 FQ 預防
 複製
 複製
 複製
@@ -134174,11 +134712,12 @@ Voriconazole
 複製
 複製
 複製
+說明
+說明
 說明
 說明
 負荷 400 mg IV q12h ×3 劑 → 維持 400 mg q24h；第 4 天起：400 mg q48h，或 200 mg q24h（減半）；目標 trough > 15 mg/L（FPIA）／≥10 mg/L（HPLC）
 近期泌尿道器械檢查或手術
-退燒 ≥72 小時且臨床恢復；確定感染依部位
 透析與 CRRT 劑量仿單未列，為常用做法
 這些情況讓病人較可能感染 ESBL、MRSA、抗藥性 P. aeruginosa 或 CRE，app 會據此決定經驗性治療要不要擴大涵蓋。
 過去 1 年培養出 P. aeruginosa
@@ -139174,7 +139713,7 @@ ACEI／ARB／spironolactone／鉀補充：高血鉀。監測 K；老人與腎功
 ATS/IDSA CAP 2019
 Acinetobacter baumannii
 Aztreonam-avibactam
-CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限
+CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限。CLSI 2026：A. baumannii 的 doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受（超過時不能推定抗藥，需直接測）
 Carbapenem 天生抗藥；多見於 ICU、長期使用 carbapenem 者。
 Cefepime
 Cefiderocol
@@ -139219,7 +139758,7 @@ MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem
 Methotrexate：骨髓抑制。避免併用
 Minocycline
-NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效
+NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效。CLSI M100 2026 首次訂定腸道菌判讀標準 S ≤4/4、I 8/4、R ≥16/4 µg/mL（院內能否測定請洽檢驗科）
 P. aeruginosa
 P. aeruginosa
 P. aeruginosa
@@ -143149,7 +143688,7 @@ Amikacin
 Aminoglycoside／glycopeptide 互相、loop diuretic、顯影劑、NSAID：腎毒性、耳毒性。縮短療程、監測濃度與 Cr
 Aminoglycoside／glycopeptide 互相、loop diuretic、顯影劑、NSAID：腎毒性、耳毒性。縮短療程、監測濃度與 Cr
 Aztreonam-avibactam
-CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限
+CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限。CLSI 2026：A. baumannii 的 doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受（超過時不能推定抗藥，需直接測）
 Carbapenem 天生抗藥；多見於 ICU、長期使用 carbapenem 者。
 Cefepime
 Cefiderocol
@@ -143204,7 +143743,7 @@ MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem
 Methotrexate：骨髓抑制。避免併用
 Minocycline
-NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效
+NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效。CLSI M100 2026 首次訂定腸道菌判讀標準 S ≤4/4、I 8/4、R ≥16/4 µg/mL（院內能否測定請洽檢驗科）
 P. aeruginosa
 P. aeruginosa
 P. aeruginosa
@@ -145716,7 +146255,7 @@ ACEI／ARB／spironolactone／鉀補充：高血鉀。監測 K；老人與腎功
 ATS/IDSA CAP 2019
 Acinetobacter baumannii
 Aztreonam-avibactam
-CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限
+CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限。CLSI 2026：A. baumannii 的 doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受（超過時不能推定抗藥，需直接測）
 Carbapenem 天生抗藥；多見於 ICU、長期使用 carbapenem 者。
 Cefepime
 Cefiderocol
@@ -145759,7 +146298,7 @@ MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem
 Methotrexate：骨髓抑制。避免併用
 Minocycline
-NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效
+NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效。CLSI M100 2026 首次訂定腸道菌判讀標準 S ≤4/4、I 8/4、R ≥16/4 µg/mL（院內能否測定請洽檢驗科）
 P. aeruginosa
 P. aeruginosa
 P. aeruginosa
@@ -157717,6 +158256,7 @@ Warfarin、sulfonylurea、phenytoin
 2026-11-15 v1.5：查藥組新增「抗藥」分頁（ESBL、AmpC、CRE、DTR P. aeruginosa、CRAB、S. maltophilia、MRSA、VRE、PRSP、厭氧菌、念珠菌、天生抗藥）：好發菌、台灣與院內盛行率、藥敏報告判讀、無效或不可靠的藥、改用方案（與標靶治療共用資料）。新增 cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam 劑量（依仿單）與台灣供應狀態；CRE、DTR P. aeruginosa、CRAB、S. maltophilia 標靶治療依 IDSA AMR 2026 改寫並並列 ESCMID 2022。「目前用藥調整」與「口服降階」合併為一頁（輸入只填一次）；抗菌譜的「MDR 速查」併入「抗藥」（打開即速查清單，點標題展開完整內容），「校正紀錄」移到出處頁。
 2026-11-24 v1.6：抗菌譜補齊：抗細菌矩陣新增 amoxicillin、amoxicillin-clavulanate、cephalexin、aztreonam、nitrofurantoin、minocycline 與 5 個新型 β-lactam（cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam），逐欄附依據，並加入比較表（含 ESBL、CRE 列）；抗黴菌矩陣新增 isavuconazole。Nitrofurantoin 只限膀胱炎，不列入多欄組合。DTR-PA、CRAB 欄位說明改依 IDSA 2026。Cefiderocol 健保 10.3.8（115/8/1）納入出處。口服 vancomycin、fidaxomicin 只作用於腸道（C. difficile），不放入矩陣。測試：靜態檢查、抗菌譜與比較組合模擬、文字快照比對、瀏覽器快速模式＋抗菌譜分頁完整點擊。
 2026-11-24 v1.7：新加入抗菌譜的藥補齊其他功能。修正：用藥調整把 CRE 的新型 β-lactam 判為無效（現在 ceftazidime-avibactam、cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam 不判無效，且「需更換」不首推台灣查無許可證的藥）；cefiderocol、aztreonam-avibactam 對 G(+)／厭氧菌、sulbactam-durlobactam 對 A. baumannii 以外的菌判無效；aztreonam 對 H. influenzae 原誤判無效（仿單適應菌）；aztreonam 遇 ESBL 判無效、amoxicillin-clavulanate 遇 ESBL 警示；meropenem／imipenem 升階方向改依 carbapenemase 型別。新增：交互作用（valproic acid 補 imipenem-relebactam、meropenem-vaborbactam；ganciclovir、warfarin、methotrexate、allopurinol、probenecid、metformin、制酸劑、isotretinoin、β-lactamase 誘導劑、尿液試紙）、11 個藥的肝功能（依仿單）、5 個新型 β-lactam 的懷孕說明、升階方向、cephalosporin 過敏時 aztreonam 的側鏈警示、PK/PD 表、藥物頁「標靶治療」出處（可跳抗藥卡）、MDR 危險因子「過去培養出 CRAB」、經驗性治療的 CRE／DTR-PA／CRAB 史依型別列方案（取自標靶治療）。測試：靜態、全模組組合模擬（新增 v17 不變式並做突變測試）、快照比對、瀏覽器。
+2026-12-13 v1.8（每季指引檢查）：發燒性嗜中性球低下高風險依 ECIL-10（2025）改寫——carbapenem 起始限敗血症／休克、ESBL 移生或感染史（無風險者 piperacillin-tazobactam 或 cefepime 首選，meropenem 列替代並並列 IDSA 2010 說法）；aminoglycoside 改為敗血症或休克時「可考慮」；glycopeptide 加藥條件與 IDSA 2010 並列；新增持續發燒、72–96 小時降階、停藥條件（IV ≥72 小時＋退燒 ≥48 小時，不論 ANC）、確定感染與 G(−) 菌血症療程；CRE／CRAB 史改列依型別方案。Histoplasma 重症依 IDSA 2026 共識。健保 10.5.4（imipenem-relebactam）、CLSI M100 2026（aztreonam-avibactam 判讀標準、Acinetobacter aminoglycoside 與 minocycline 推定）、FDA 新核准 tebipenem pivoxil、cefepime-zidebactam、淋病 zoliflodacin、gepotidacin 加註；ATS CAP 2025 加 IDSA 不背書聲明出處。測試：靜態檢查、全部組合模擬（新增 fn 模組 72 組，突變測試確認抓得到舊版）、快照差異逐條確認、情境審查 14 例、e2e 完整模式。
 80 kg 2 g、>120 kg 3 g IV。邊界值（80、120 kg）app 分別歸為 2 g。
 A. baumannii
 A. baumannii
@@ -157807,6 +158347,8 @@ CLSI M100
 CLSI M100 2023
 CLSI M100 2023
 CLSI M100 2023
+CLSI M100 2026
+CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing, 36th ed（2026-01）。新增 aztreonam-avibactam 腸道菌判讀標準（MIC S ≤4/4、I 8/4、R ≥16/4 µg/mL，與 FDA 認可值相同）；Acinetobacter：amikacin、gentamicin、tobramycin 判讀標準下修一個稀釋倍數，doxycycline、tetracycline 標準移除，doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受；sulbactam-durlobactam 報告層級移到 carbapenem 之後。依 CLSI 2025-06 會議紀錄、FDA STIC 頁面與二手摘要核對，M100 原文未讀。
 CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing（最新版），Appendix B：Intrinsic Resistance。
 CLSI M39
 CLSI M39 Analysis and Presentation of Cumulative Antimicrobial Susceptibility Test Data（5th ed）：只列入分析期間 ≥30 株的菌種，每位病人每期取第一株。依 Tran C, et al. Estimated Impact of Low Isolate Numbers on the Reliability of Cumulative Antibiogram Data. Microbiol Spectr 2023;11:e03939-22 引述。
@@ -157884,6 +158426,7 @@ E. faecium 多對 ampicillin／penicillin 抗藥
 E. faecium 多抗藥
 EAU 2026
 EAU Guidelines on Urological Infections, 2026 edition（2025 版的有限更新：膀胱炎診斷與治療、新增真菌 UTI 章節、攝護腺切片預防、劑量檢視）。本版依 EAU Pocket Guidelines 2026 與 Summary of Changes 核對（uroweb.org）；前列腺炎、副睪炎、阻塞處理章節 2026 未列為修改。Urosepsis 章節更新預計 2027。
+ECIL-10 2025
 ECIL-4
 ECMM Candida 2025
 ECMM Mucor 2019
@@ -157901,12 +158444,17 @@ Echinocandin 對 Cryptococcus 無效
 Echinocandin 對 Cryptococcus 無效
 Echinocandin 對 Cryptococcus 無效
 Emblaveo UK SmPC（2026-05-28 更新）。CrCl >50：首劑 2 g/0.67 g，之後 1.5 g/0.5 g q6h（輸注 3 h）；>30–50：首劑 2 g/0.67 g，之後 0.75 g/0.25 g q6h；>15–30：首劑 1.35 g/0.45 g，之後 0.675 g/0.225 g q8h；≤15 且 HD：首劑 1 g/0.33 g，之後 0.675 g/0.225 g q12h（透析後）；≤15 未透析不建議；CRRT 劑量高於 HD。FDA 2025-02 核准（cIAI）。台灣：查無許可證資料，請確認。
+Empirical and targeted antimicrobial therapy in patients with febrile neutropenia and haematological malignancy or after haematopoietic cell transplantation: recommendations from the 10th European Conference on Infections in Leukaemia. Lancet Infect Dis 2025（online 2025-11-26；doi 10.1016/S1473-3099(25)00619-X）。對象：血液惡性腫瘤或造血幹細胞移植病人。本版依 ECIL 官網 bacterial group final recommendations（2024-09 簡報）核對；Lancet 全文未讀，與期刊版若有差異請以原文確認。
 Enterococcus 對 cephalosporin 天生抗藥
 Ertapenem
 Ertapenem
 Ertapenem
 Ertapenem 仿單
 Evans L, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49:e1063-143.
+FDA 2025-12 核准口服 zoliflodacin 與 gepotidacin 治療單純泌尿生殖道淋病（依 NYC DOHMH 2026-04-13 致醫師函）。CDC STI 2021 指引尚未納入。台灣未上市。
+FDA 2026 年中（2026-05-30／06-01 公告）核准 Zaynich（cefepime-zidebactam）IV：成人 cUTI（含腎盂腎炎），菌種 E. coli、K. pneumoniae、P. mirabilis、E. cloacae complex、P. aeruginosa。ENHANCE-1 phase 3：合併臨床與微生物反應 89% vs meropenem 68.4%。台灣未上市。
+FDA 2026-06-17 核准 Utebzi（tebipenem pivoxil）口服錠：成人 cUTI（含腎盂腎炎），限沒有其他口服選擇者；菌種 E. coli、K. pneumoniae、E. cloacae complex、K. oxytoca 等。PIVOT-PO phase 3（1,690 例，對 IV imipenem-cilastatin 不劣）。含 pivalate，不可超過建議療程（carnitine 缺乏）。台灣未上市。
+FDA 淋病新藥 2025
 FETROJA（cefiderocol）US Prescribing Information；EU Fetcroja SmPC。CrCl 60–119：2 g q8h（輸注 3 h）；≥120：2 g q6h；30–59：1.5 g q8h；15–29：1 g q8h；
 Fluconazole 仿單
 Foolad 2018
@@ -157943,8 +158491,9 @@ Hooton TM, et al. Diagnosis, Prevention, and Treatment of Catheter-Associated UT
 How Long 2017
 Hsueh PR, et al. High prevalence of macrolide- and β-lactam-resistant S. pneumoniae in Taiwan: SMART program. Antimicrob Agents Chemother 2003;47:2145-51.
 IDSA 2024 Clinical Practice Guideline Update on Complicated Intra-abdominal Infections: Part 1（風險評估、影像、微生物檢查）。Clin Infect Dis 2024;79(Suppl 3)。抗生素選擇部分尚未發布。
-IDSA 2025 Clinical Practice Guideline Update on Histoplasmosis（Part 1：histoplasmoma、輕中度急性肺部感染）。Clin Infect Dis 2025。免疫正常的輕度急性肺部感染不常規治療；中度可治療或觀察；需治療時 itraconazole 首選並監測濃度。重症劑量仍依 2007 版。
+IDSA 2025 Clinical Practice Guideline Update on Histoplasmosis（Part 1：histoplasmoma、輕中度急性肺部感染）。Clin Infect Dis 2025。免疫正常的輕度急性肺部感染不常規治療；中度可治療或觀察；需治療時 itraconazole 首選並監測濃度。重症見 HISTO26（2026 共識）。
 IDSA 2026 Guidance on the Treatment of Gram-Negative Infections: What Is New and What Should Change at the Bedside? Infect Dis Rep 2026;18(6):127；IDSA 網站 Notable Updates；Guideline Central 摘要。用來核對 IDSA AMR 2026 全文讀不到的段落：KPC 以 meropenem-vaborbactam 略優先，其次 ceftazidime-avibactam、imipenem-relebactam（治療中抗藥：CZA 約 10%，另兩者
+IDSA 2026 consensus statement on the initial antifungal treatment of severe histoplasmosis（嚴重急性肺部與瀰漫性）in adults, children, and pregnant people. Clin Infect Dis 2026（doi 10.1093/cid/ciag632；2026-09-16 刊出）。專家共識（非 GRADE，同意 >75%）：liposomal AmB 3 mg/kg/day 首選，CNS 5 mg/kg/day 誘導 4–6 週；非 CNS 誘導期傳統 7–14 天，臨床改善或毒性時可縮短；改 itraconazole（傳統劑型 200 mg tid ×3 天後 q12h；SUBA 130 mg tid ×3 天後 qd–bid），所有病人 1–2 週測隨機濃度，目標 1–4 mg/L；第一孕期避免 azole。本版依二手摘要（Afya 2026-12-02）核對，原文未讀，請以原文確認；重症定義、AmB 替代劑型與總療程未核對。
 IDSA 2026 摘要
 IDSA AMR 2024
 IDSA AMR 2026
@@ -157968,6 +158517,7 @@ IDSA Aspergillus 2016
 IDSA Aspergillus 2016
 IDSA Aspergillus 2016
 IDSA Aspergillus 2016
+IDSA CAP 聲明 2025
 IDSA CAUTI 2009
 IDSA CRBSI 2009
 IDSA Candida 2016
@@ -157978,6 +158528,7 @@ IDSA Cryptococcus 2010
 IDSA FN 2010
 IDSA Histoplasma 2007
 IDSA Histoplasma 2025
+IDSA Histoplasma 2026（重症）
 IDSA MRSA 2011
 IDSA PJI 2013
 IDSA SSTI 2014
@@ -158019,6 +158570,7 @@ Kaye KS, et al. Efficacy and safety of sulbactam–durlobactam versus colistin f
 Keflex（cephalexin）US prescribing information, Table 1：CrCl ≥60 不調整；30–59 每日上限 1 g；15–29 250 mg q8–12h；5–14 250 mg q24h；1–4 250 mg q48–60h；透析資料不足。
 Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol 2022;150:1333-93.
 Klebsiella meningitis in Taiwan: an overview. Epidemiol Infect（Cambridge）。
+Klompas M, et al. Infectious Diseases Society of America (IDSA) Position Statement: Why IDSA Did Not Endorse the Community-Acquired Pneumonia Guidelines 2025 Update. Clin Infect Dis 2025（online 2025-12-04；doi 10.1093/cid/ciaf625）。IDSA 同意 10 項建議中的 8 項；不背書的原因是呼吸道病毒檢驗陽性時仍建議給抗生素的部分，認為缺乏證據。
 Kullberg BJ, et al. Isavuconazole versus caspofungin in the treatment of candidemia and other invasive Candida infections: the ACTIVE trial. Clin Infect Dis 2019;68:1981–9。主要終點（IV 結束時整體反應）isavuconazole 60.3% vs caspofungin 71.1%，未達不劣性。
 Levaquin US prescribing information：CrCl ≥50 不調整；750 mg 方案 20–49 q48h、10–19 與 HD／CAPD 首劑 750 mg 後 500 mg q48h；500 mg 方案 20–49 首劑後 250 mg q24h、10–19 與 HD／CAPD 250 mg q48h。
 Levofloxacin
@@ -158175,6 +158727,7 @@ UCSF IDMP
 UCSF Infectious Diseases Management Program: Adult Antimicrobial Dosing（aminoglycoside）。院內規範，請以原文確認：傳統分次 1.6 mg/kg q8h（CrCl >60）、peak 5–8、trough
 Ullmann AJ, et al. Diagnosis and management of Aspergillus diseases: executive summary of the 2017 ESCMID-ECMM-ERS guideline. Clin Microbiol Infect 2018;24 Suppl 1:e1–e38。肺部侵襲性麴菌症第一線：isavuconazole、voriconazole 為首選，liposomal AmB 為中度支持。
 Unasyn US prescribing information, Table 3：CrCl ≥30 1.5–3 g q6–8h；15–29 q12h；5–14 q24h。
+Utebzi 核准 2026
 VABOMERE US Prescribing Information（2024-12 修訂）。eGFR ≥50：4 g（2 g/2 g）q8h（輸注 3 h）；30–49：2 g q8h；15–29：2 g q12h；
 VFEND（voriconazole）SmPC：Child-Pugh A、B 負荷劑量不變、維持劑量減半；Child-Pugh C 未研究，效益大於風險才用並監測毒性。
 Vancomycin 共識 2020
@@ -158190,6 +158743,7 @@ XACDURO US Prescribing Information（2023）。每劑 sulbactam 1 g ＋ durlobac
 Yahav 2019
 Yahav D, et al. Seven Versus 14 Days of Antibiotic Therapy for Uncomplicated Gram-negative Bacteremia. Clin Infect Dis 2019;69:1091-8.
 ZERBAXA US Prescribing Information：HABP／VABP CrCl >50：3 g q8h（輸注 1 h）；30–50：1.5 g q8h；15–29：750 mg q8h；ESRD 接受 HD：首劑 2.25 g，之後 450 mg q8h（透析日於透析後盡早給）。
+Zaynich 核准 2026
 Zerbaxa US prescribing information, Table 3：cIAI／cUTI CrCl 30–50 750 mg、15–29 375 mg、HD 750 mg 首劑後 150 mg（皆 q8h）；HABP／VABP 加倍；CrCl
 Zevtera (ceftobiprole medocaril) SmPC, UK eMC.
 Zinacef SmPC（UK eMC）：CrCl >20 不減量；10–20 750 mg bid；
@@ -158224,7 +158778,9 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 仿單
 使用說明
 健保 10.3.8
+健保 10.5.4
 全民健康保險藥品給付規定 10.3.8 Cefiderocol（如 Fetroja），115/8/1 生效：限 18 歲以上、對 cefiderocol 具感受性之多重抗藥性革蘭氏陰性菌所致 (1) 複雜性泌尿道感染（含腎盂腎炎）、(2) HABP／VABP、(3) 其他高度懷疑或證實為多重抗藥性革蘭氏陰性菌感染。需經感染科專科醫師會診確認後使用，申報檢附會診紀錄；每使用滿 7 天需再會診，療程原則不超過 14 天，延長需感染科再次會診認可。
+全民健康保險藥品給付規定 10.5.4 Imipenem＋cilastatin＋relebactam（如 Recarbrio），114/1/1 生效：治療 18 歲以上成人，對 carbapenem 抗藥且對 imipenem/cilastatin/relebactam 感受之致病菌引起的 (1) 複雜性腹腔內感染、(2) 複雜性泌尿道感染、(3) 院內感染型肺炎。需經會診感染科醫師同意後使用，申報時檢附會診紀錄及相關病歷。
 劑量以仿單與文中所列文獻為主；Sanford Guide 為訂閱制，未逐筆比對，請以院內藥劑部或 Sanford 核對。CRRT 劑量依常見 effluent 25–35 mL/kg/h 假設，實際請會診藥師。
 原圖 → 校正
 厭氧菌
@@ -158280,7 +158836,7 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 衛生福利部疾病管制署科技研究計畫成果報告（國衛院 TSAR XII，2020 年 25 家醫院）：carbapenem 抗藥 K. pneumoniae 盛行率仍高，carbapenemase 基因仍以 blaKPC 與 blaOXA-48 為主；carbapenem 抗藥 E. coli 比例上升；mcr（colistin 抗藥基因）在 E. coli 持續上升；A. baumannii 以 class D carbapenemase 為主要抗藥機轉。
 衛生福利部雙和醫院（委託臺北醫學大學興建經營）全院常見菌種抗生素敏感試驗表，115 年第一季（2026-01～03），革蘭氏陰性菌與革蘭氏陽性菌兩表。依 CLSI M100-Ed35（2025）判讀；以病人數計；全院累積，未分檢體與病房。Colistin 只報 %I。E. coli、K. pneumoniae 的 cefotaxime 與 levofloxacin 原表為 0% 與 100%，與其他腸道菌不一致（自動藥敏套組無 cefotaxime），app 未採用，請向檢驗科確認。Staphylococcus 的 cefazolin、cephalexin 依 oxacillin，amoxicillin 依 ampicillin，doxycycline 未測時依 tetracycline，azithromycin 依 erythromycin（革蘭氏陽性菌），依 CLSI M100 的替代藥原則。
 資料來源
-資料查證日：2026-11-24（v1.7・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
+資料查證日：2026-12-13（v1.8・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
 院內 antibiogram 115Q1
 院內泌尿手術預防用藥規範（使用者提供，2026-10-25）：cefazolin 體重
 院內規範
@@ -158328,6 +158884,7 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 2026-11-15 v1.5：查藥組新增「抗藥」分頁（ESBL、AmpC、CRE、DTR P. aeruginosa、CRAB、S. maltophilia、MRSA、VRE、PRSP、厭氧菌、念珠菌、天生抗藥）：好發菌、台灣與院內盛行率、藥敏報告判讀、無效或不可靠的藥、改用方案（與標靶治療共用資料）。新增 cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam 劑量（依仿單）與台灣供應狀態；CRE、DTR P. aeruginosa、CRAB、S. maltophilia 標靶治療依 IDSA AMR 2026 改寫並並列 ESCMID 2022。「目前用藥調整」與「口服降階」合併為一頁（輸入只填一次）；抗菌譜的「MDR 速查」併入「抗藥」（打開即速查清單，點標題展開完整內容），「校正紀錄」移到出處頁。
 2026-11-24 v1.6：抗菌譜補齊：抗細菌矩陣新增 amoxicillin、amoxicillin-clavulanate、cephalexin、aztreonam、nitrofurantoin、minocycline 與 5 個新型 β-lactam（cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam），逐欄附依據，並加入比較表（含 ESBL、CRE 列）；抗黴菌矩陣新增 isavuconazole。Nitrofurantoin 只限膀胱炎，不列入多欄組合。DTR-PA、CRAB 欄位說明改依 IDSA 2026。Cefiderocol 健保 10.3.8（115/8/1）納入出處。口服 vancomycin、fidaxomicin 只作用於腸道（C. difficile），不放入矩陣。測試：靜態檢查、抗菌譜與比較組合模擬、文字快照比對、瀏覽器快速模式＋抗菌譜分頁完整點擊。
 2026-11-24 v1.7：新加入抗菌譜的藥補齊其他功能。修正：用藥調整把 CRE 的新型 β-lactam 判為無效（現在 ceftazidime-avibactam、cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam 不判無效，且「需更換」不首推台灣查無許可證的藥）；cefiderocol、aztreonam-avibactam 對 G(+)／厭氧菌、sulbactam-durlobactam 對 A. baumannii 以外的菌判無效；aztreonam 對 H. influenzae 原誤判無效（仿單適應菌）；aztreonam 遇 ESBL 判無效、amoxicillin-clavulanate 遇 ESBL 警示；meropenem／imipenem 升階方向改依 carbapenemase 型別。新增：交互作用（valproic acid 補 imipenem-relebactam、meropenem-vaborbactam；ganciclovir、warfarin、methotrexate、allopurinol、probenecid、metformin、制酸劑、isotretinoin、β-lactamase 誘導劑、尿液試紙）、11 個藥的肝功能（依仿單）、5 個新型 β-lactam 的懷孕說明、升階方向、cephalosporin 過敏時 aztreonam 的側鏈警示、PK/PD 表、藥物頁「標靶治療」出處（可跳抗藥卡）、MDR 危險因子「過去培養出 CRAB」、經驗性治療的 CRE／DTR-PA／CRAB 史依型別列方案（取自標靶治療）。測試：靜態、全模組組合模擬（新增 v17 不變式並做突變測試）、快照比對、瀏覽器。
+2026-12-13 v1.8（每季指引檢查）：發燒性嗜中性球低下高風險依 ECIL-10（2025）改寫——carbapenem 起始限敗血症／休克、ESBL 移生或感染史（無風險者 piperacillin-tazobactam 或 cefepime 首選，meropenem 列替代並並列 IDSA 2010 說法）；aminoglycoside 改為敗血症或休克時「可考慮」；glycopeptide 加藥條件與 IDSA 2010 並列；新增持續發燒、72–96 小時降階、停藥條件（IV ≥72 小時＋退燒 ≥48 小時，不論 ANC）、確定感染與 G(−) 菌血症療程；CRE／CRAB 史改列依型別方案。Histoplasma 重症依 IDSA 2026 共識。健保 10.5.4（imipenem-relebactam）、CLSI M100 2026（aztreonam-avibactam 判讀標準、Acinetobacter aminoglycoside 與 minocycline 推定）、FDA 新核准 tebipenem pivoxil、cefepime-zidebactam、淋病 zoliflodacin、gepotidacin 加註；ATS CAP 2025 加 IDSA 不背書聲明出處。測試：靜態檢查、全部組合模擬（新增 fn 模組 72 組，突變測試確認抓得到舊版）、快照差異逐條確認、情境審查 14 例、e2e 完整模式。
 80 kg 2 g、>120 kg 3 g IV。邊界值（80、120 kg）app 分別歸為 2 g。
 A. baumannii
 A. baumannii
@@ -158418,6 +158975,8 @@ CLSI M100
 CLSI M100 2023
 CLSI M100 2023
 CLSI M100 2023
+CLSI M100 2026
+CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing, 36th ed（2026-01）。新增 aztreonam-avibactam 腸道菌判讀標準（MIC S ≤4/4、I 8/4、R ≥16/4 µg/mL，與 FDA 認可值相同）；Acinetobacter：amikacin、gentamicin、tobramycin 判讀標準下修一個稀釋倍數，doxycycline、tetracycline 標準移除，doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受；sulbactam-durlobactam 報告層級移到 carbapenem 之後。依 CLSI 2025-06 會議紀錄、FDA STIC 頁面與二手摘要核對，M100 原文未讀。
 CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing（最新版），Appendix B：Intrinsic Resistance。
 CLSI M39
 CLSI M39 Analysis and Presentation of Cumulative Antimicrobial Susceptibility Test Data（5th ed）：只列入分析期間 ≥30 株的菌種，每位病人每期取第一株。依 Tran C, et al. Estimated Impact of Low Isolate Numbers on the Reliability of Cumulative Antibiogram Data. Microbiol Spectr 2023;11:e03939-22 引述。
@@ -158495,6 +159054,7 @@ E. faecium 多對 ampicillin／penicillin 抗藥
 E. faecium 多抗藥
 EAU 2026
 EAU Guidelines on Urological Infections, 2026 edition（2025 版的有限更新：膀胱炎診斷與治療、新增真菌 UTI 章節、攝護腺切片預防、劑量檢視）。本版依 EAU Pocket Guidelines 2026 與 Summary of Changes 核對（uroweb.org）；前列腺炎、副睪炎、阻塞處理章節 2026 未列為修改。Urosepsis 章節更新預計 2027。
+ECIL-10 2025
 ECIL-4
 ECMM Candida 2025
 ECMM Mucor 2019
@@ -158512,12 +159072,17 @@ Echinocandin 對 Cryptococcus 無效
 Echinocandin 對 Cryptococcus 無效
 Echinocandin 對 Cryptococcus 無效
 Emblaveo UK SmPC（2026-05-28 更新）。CrCl >50：首劑 2 g/0.67 g，之後 1.5 g/0.5 g q6h（輸注 3 h）；>30–50：首劑 2 g/0.67 g，之後 0.75 g/0.25 g q6h；>15–30：首劑 1.35 g/0.45 g，之後 0.675 g/0.225 g q8h；≤15 且 HD：首劑 1 g/0.33 g，之後 0.675 g/0.225 g q12h（透析後）；≤15 未透析不建議；CRRT 劑量高於 HD。FDA 2025-02 核准（cIAI）。台灣：查無許可證資料，請確認。
+Empirical and targeted antimicrobial therapy in patients with febrile neutropenia and haematological malignancy or after haematopoietic cell transplantation: recommendations from the 10th European Conference on Infections in Leukaemia. Lancet Infect Dis 2025（online 2025-11-26；doi 10.1016/S1473-3099(25)00619-X）。對象：血液惡性腫瘤或造血幹細胞移植病人。本版依 ECIL 官網 bacterial group final recommendations（2024-09 簡報）核對；Lancet 全文未讀，與期刊版若有差異請以原文確認。
 Enterococcus 對 cephalosporin 天生抗藥
 Ertapenem
 Ertapenem
 Ertapenem
 Ertapenem 仿單
 Evans L, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49:e1063-143.
+FDA 2025-12 核准口服 zoliflodacin 與 gepotidacin 治療單純泌尿生殖道淋病（依 NYC DOHMH 2026-04-13 致醫師函）。CDC STI 2021 指引尚未納入。台灣未上市。
+FDA 2026 年中（2026-05-30／06-01 公告）核准 Zaynich（cefepime-zidebactam）IV：成人 cUTI（含腎盂腎炎），菌種 E. coli、K. pneumoniae、P. mirabilis、E. cloacae complex、P. aeruginosa。ENHANCE-1 phase 3：合併臨床與微生物反應 89% vs meropenem 68.4%。台灣未上市。
+FDA 2026-06-17 核准 Utebzi（tebipenem pivoxil）口服錠：成人 cUTI（含腎盂腎炎），限沒有其他口服選擇者；菌種 E. coli、K. pneumoniae、E. cloacae complex、K. oxytoca 等。PIVOT-PO phase 3（1,690 例，對 IV imipenem-cilastatin 不劣）。含 pivalate，不可超過建議療程（carnitine 缺乏）。台灣未上市。
+FDA 淋病新藥 2025
 FETROJA（cefiderocol）US Prescribing Information；EU Fetcroja SmPC。CrCl 60–119：2 g q8h（輸注 3 h）；≥120：2 g q6h；30–59：1.5 g q8h；15–29：1 g q8h；
 Fluconazole 仿單
 Foolad 2018
@@ -158554,8 +159119,9 @@ Hooton TM, et al. Diagnosis, Prevention, and Treatment of Catheter-Associated UT
 How Long 2017
 Hsueh PR, et al. High prevalence of macrolide- and β-lactam-resistant S. pneumoniae in Taiwan: SMART program. Antimicrob Agents Chemother 2003;47:2145-51.
 IDSA 2024 Clinical Practice Guideline Update on Complicated Intra-abdominal Infections: Part 1（風險評估、影像、微生物檢查）。Clin Infect Dis 2024;79(Suppl 3)。抗生素選擇部分尚未發布。
-IDSA 2025 Clinical Practice Guideline Update on Histoplasmosis（Part 1：histoplasmoma、輕中度急性肺部感染）。Clin Infect Dis 2025。免疫正常的輕度急性肺部感染不常規治療；中度可治療或觀察；需治療時 itraconazole 首選並監測濃度。重症劑量仍依 2007 版。
+IDSA 2025 Clinical Practice Guideline Update on Histoplasmosis（Part 1：histoplasmoma、輕中度急性肺部感染）。Clin Infect Dis 2025。免疫正常的輕度急性肺部感染不常規治療；中度可治療或觀察；需治療時 itraconazole 首選並監測濃度。重症見 HISTO26（2026 共識）。
 IDSA 2026 Guidance on the Treatment of Gram-Negative Infections: What Is New and What Should Change at the Bedside? Infect Dis Rep 2026;18(6):127；IDSA 網站 Notable Updates；Guideline Central 摘要。用來核對 IDSA AMR 2026 全文讀不到的段落：KPC 以 meropenem-vaborbactam 略優先，其次 ceftazidime-avibactam、imipenem-relebactam（治療中抗藥：CZA 約 10%，另兩者
+IDSA 2026 consensus statement on the initial antifungal treatment of severe histoplasmosis（嚴重急性肺部與瀰漫性）in adults, children, and pregnant people. Clin Infect Dis 2026（doi 10.1093/cid/ciag632；2026-09-16 刊出）。專家共識（非 GRADE，同意 >75%）：liposomal AmB 3 mg/kg/day 首選，CNS 5 mg/kg/day 誘導 4–6 週；非 CNS 誘導期傳統 7–14 天，臨床改善或毒性時可縮短；改 itraconazole（傳統劑型 200 mg tid ×3 天後 q12h；SUBA 130 mg tid ×3 天後 qd–bid），所有病人 1–2 週測隨機濃度，目標 1–4 mg/L；第一孕期避免 azole。本版依二手摘要（Afya 2026-12-02）核對，原文未讀，請以原文確認；重症定義、AmB 替代劑型與總療程未核對。
 IDSA 2026 摘要
 IDSA AMR 2024
 IDSA AMR 2026
@@ -158579,6 +159145,7 @@ IDSA Aspergillus 2016
 IDSA Aspergillus 2016
 IDSA Aspergillus 2016
 IDSA Aspergillus 2016
+IDSA CAP 聲明 2025
 IDSA CAUTI 2009
 IDSA CRBSI 2009
 IDSA Candida 2016
@@ -158589,6 +159156,7 @@ IDSA Cryptococcus 2010
 IDSA FN 2010
 IDSA Histoplasma 2007
 IDSA Histoplasma 2025
+IDSA Histoplasma 2026（重症）
 IDSA MRSA 2011
 IDSA PJI 2013
 IDSA SSTI 2014
@@ -158630,6 +159198,7 @@ Kaye KS, et al. Efficacy and safety of sulbactam–durlobactam versus colistin f
 Keflex（cephalexin）US prescribing information, Table 1：CrCl ≥60 不調整；30–59 每日上限 1 g；15–29 250 mg q8–12h；5–14 250 mg q24h；1–4 250 mg q48–60h；透析資料不足。
 Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol 2022;150:1333-93.
 Klebsiella meningitis in Taiwan: an overview. Epidemiol Infect（Cambridge）。
+Klompas M, et al. Infectious Diseases Society of America (IDSA) Position Statement: Why IDSA Did Not Endorse the Community-Acquired Pneumonia Guidelines 2025 Update. Clin Infect Dis 2025（online 2025-12-04；doi 10.1093/cid/ciaf625）。IDSA 同意 10 項建議中的 8 項；不背書的原因是呼吸道病毒檢驗陽性時仍建議給抗生素的部分，認為缺乏證據。
 Kullberg BJ, et al. Isavuconazole versus caspofungin in the treatment of candidemia and other invasive Candida infections: the ACTIVE trial. Clin Infect Dis 2019;68:1981–9。主要終點（IV 結束時整體反應）isavuconazole 60.3% vs caspofungin 71.1%，未達不劣性。
 Levaquin US prescribing information：CrCl ≥50 不調整；750 mg 方案 20–49 q48h、10–19 與 HD／CAPD 首劑 750 mg 後 500 mg q48h；500 mg 方案 20–49 首劑後 250 mg q24h、10–19 與 HD／CAPD 250 mg q48h。
 Levofloxacin
@@ -158786,6 +159355,7 @@ UCSF IDMP
 UCSF Infectious Diseases Management Program: Adult Antimicrobial Dosing（aminoglycoside）。院內規範，請以原文確認：傳統分次 1.6 mg/kg q8h（CrCl >60）、peak 5–8、trough
 Ullmann AJ, et al. Diagnosis and management of Aspergillus diseases: executive summary of the 2017 ESCMID-ECMM-ERS guideline. Clin Microbiol Infect 2018;24 Suppl 1:e1–e38。肺部侵襲性麴菌症第一線：isavuconazole、voriconazole 為首選，liposomal AmB 為中度支持。
 Unasyn US prescribing information, Table 3：CrCl ≥30 1.5–3 g q6–8h；15–29 q12h；5–14 q24h。
+Utebzi 核准 2026
 VABOMERE US Prescribing Information（2024-12 修訂）。eGFR ≥50：4 g（2 g/2 g）q8h（輸注 3 h）；30–49：2 g q8h；15–29：2 g q12h；
 VFEND（voriconazole）SmPC：Child-Pugh A、B 負荷劑量不變、維持劑量減半；Child-Pugh C 未研究，效益大於風險才用並監測毒性。
 Vancomycin 共識 2020
@@ -158801,6 +159371,7 @@ XACDURO US Prescribing Information（2023）。每劑 sulbactam 1 g ＋ durlobac
 Yahav 2019
 Yahav D, et al. Seven Versus 14 Days of Antibiotic Therapy for Uncomplicated Gram-negative Bacteremia. Clin Infect Dis 2019;69:1091-8.
 ZERBAXA US Prescribing Information：HABP／VABP CrCl >50：3 g q8h（輸注 1 h）；30–50：1.5 g q8h；15–29：750 mg q8h；ESRD 接受 HD：首劑 2.25 g，之後 450 mg q8h（透析日於透析後盡早給）。
+Zaynich 核准 2026
 Zerbaxa US prescribing information, Table 3：cIAI／cUTI CrCl 30–50 750 mg、15–29 375 mg、HD 750 mg 首劑後 150 mg（皆 q8h）；HABP／VABP 加倍；CrCl
 Zevtera (ceftobiprole medocaril) SmPC, UK eMC.
 Zinacef SmPC（UK eMC）：CrCl >20 不減量；10–20 750 mg bid；
@@ -158835,7 +159406,9 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 仿單
 使用說明
 健保 10.3.8
+健保 10.5.4
 全民健康保險藥品給付規定 10.3.8 Cefiderocol（如 Fetroja），115/8/1 生效：限 18 歲以上、對 cefiderocol 具感受性之多重抗藥性革蘭氏陰性菌所致 (1) 複雜性泌尿道感染（含腎盂腎炎）、(2) HABP／VABP、(3) 其他高度懷疑或證實為多重抗藥性革蘭氏陰性菌感染。需經感染科專科醫師會診確認後使用，申報檢附會診紀錄；每使用滿 7 天需再會診，療程原則不超過 14 天，延長需感染科再次會診認可。
+全民健康保險藥品給付規定 10.5.4 Imipenem＋cilastatin＋relebactam（如 Recarbrio），114/1/1 生效：治療 18 歲以上成人，對 carbapenem 抗藥且對 imipenem/cilastatin/relebactam 感受之致病菌引起的 (1) 複雜性腹腔內感染、(2) 複雜性泌尿道感染、(3) 院內感染型肺炎。需經會診感染科醫師同意後使用，申報時檢附會診紀錄及相關病歷。
 劑量以仿單與文中所列文獻為主；Sanford Guide 為訂閱制，未逐筆比對，請以院內藥劑部或 Sanford 核對。CRRT 劑量依常見 effluent 25–35 mL/kg/h 假設，實際請會診藥師。
 原圖 → 校正
 厭氧菌
@@ -158891,7 +159464,7 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 衛生福利部疾病管制署科技研究計畫成果報告（國衛院 TSAR XII，2020 年 25 家醫院）：carbapenem 抗藥 K. pneumoniae 盛行率仍高，carbapenemase 基因仍以 blaKPC 與 blaOXA-48 為主；carbapenem 抗藥 E. coli 比例上升；mcr（colistin 抗藥基因）在 E. coli 持續上升；A. baumannii 以 class D carbapenemase 為主要抗藥機轉。
 衛生福利部雙和醫院（委託臺北醫學大學興建經營）全院常見菌種抗生素敏感試驗表，115 年第一季（2026-01～03），革蘭氏陰性菌與革蘭氏陽性菌兩表。依 CLSI M100-Ed35（2025）判讀；以病人數計；全院累積，未分檢體與病房。Colistin 只報 %I。E. coli、K. pneumoniae 的 cefotaxime 與 levofloxacin 原表為 0% 與 100%，與其他腸道菌不一致（自動藥敏套組無 cefotaxime），app 未採用，請向檢驗科確認。Staphylococcus 的 cefazolin、cephalexin 依 oxacillin，amoxicillin 依 ampicillin，doxycycline 未測時依 tetracycline，azithromycin 依 erythromycin（革蘭氏陽性菌），依 CLSI M100 的替代藥原則。
 資料來源
-資料查證日：2026-11-24（v1.7・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
+資料查證日：2026-12-13（v1.8・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
 院內 antibiogram 115Q1
 院內泌尿手術預防用藥規範（使用者提供，2026-10-25）：cefazolin 體重
 院內規範
@@ -158939,6 +159512,7 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 2026-11-15 v1.5：查藥組新增「抗藥」分頁（ESBL、AmpC、CRE、DTR P. aeruginosa、CRAB、S. maltophilia、MRSA、VRE、PRSP、厭氧菌、念珠菌、天生抗藥）：好發菌、台灣與院內盛行率、藥敏報告判讀、無效或不可靠的藥、改用方案（與標靶治療共用資料）。新增 cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam 劑量（依仿單）與台灣供應狀態；CRE、DTR P. aeruginosa、CRAB、S. maltophilia 標靶治療依 IDSA AMR 2026 改寫並並列 ESCMID 2022。「目前用藥調整」與「口服降階」合併為一頁（輸入只填一次）；抗菌譜的「MDR 速查」併入「抗藥」（打開即速查清單，點標題展開完整內容），「校正紀錄」移到出處頁。
 2026-11-24 v1.6：抗菌譜補齊：抗細菌矩陣新增 amoxicillin、amoxicillin-clavulanate、cephalexin、aztreonam、nitrofurantoin、minocycline 與 5 個新型 β-lactam（cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam），逐欄附依據，並加入比較表（含 ESBL、CRE 列）；抗黴菌矩陣新增 isavuconazole。Nitrofurantoin 只限膀胱炎，不列入多欄組合。DTR-PA、CRAB 欄位說明改依 IDSA 2026。Cefiderocol 健保 10.3.8（115/8/1）納入出處。口服 vancomycin、fidaxomicin 只作用於腸道（C. difficile），不放入矩陣。測試：靜態檢查、抗菌譜與比較組合模擬、文字快照比對、瀏覽器快速模式＋抗菌譜分頁完整點擊。
 2026-11-24 v1.7：新加入抗菌譜的藥補齊其他功能。修正：用藥調整把 CRE 的新型 β-lactam 判為無效（現在 ceftazidime-avibactam、cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam 不判無效，且「需更換」不首推台灣查無許可證的藥）；cefiderocol、aztreonam-avibactam 對 G(+)／厭氧菌、sulbactam-durlobactam 對 A. baumannii 以外的菌判無效；aztreonam 對 H. influenzae 原誤判無效（仿單適應菌）；aztreonam 遇 ESBL 判無效、amoxicillin-clavulanate 遇 ESBL 警示；meropenem／imipenem 升階方向改依 carbapenemase 型別。新增：交互作用（valproic acid 補 imipenem-relebactam、meropenem-vaborbactam；ganciclovir、warfarin、methotrexate、allopurinol、probenecid、metformin、制酸劑、isotretinoin、β-lactamase 誘導劑、尿液試紙）、11 個藥的肝功能（依仿單）、5 個新型 β-lactam 的懷孕說明、升階方向、cephalosporin 過敏時 aztreonam 的側鏈警示、PK/PD 表、藥物頁「標靶治療」出處（可跳抗藥卡）、MDR 危險因子「過去培養出 CRAB」、經驗性治療的 CRE／DTR-PA／CRAB 史依型別列方案（取自標靶治療）。測試：靜態、全模組組合模擬（新增 v17 不變式並做突變測試）、快照比對、瀏覽器。
+2026-12-13 v1.8（每季指引檢查）：發燒性嗜中性球低下高風險依 ECIL-10（2025）改寫——carbapenem 起始限敗血症／休克、ESBL 移生或感染史（無風險者 piperacillin-tazobactam 或 cefepime 首選，meropenem 列替代並並列 IDSA 2010 說法）；aminoglycoside 改為敗血症或休克時「可考慮」；glycopeptide 加藥條件與 IDSA 2010 並列；新增持續發燒、72–96 小時降階、停藥條件（IV ≥72 小時＋退燒 ≥48 小時，不論 ANC）、確定感染與 G(−) 菌血症療程；CRE／CRAB 史改列依型別方案。Histoplasma 重症依 IDSA 2026 共識。健保 10.5.4（imipenem-relebactam）、CLSI M100 2026（aztreonam-avibactam 判讀標準、Acinetobacter aminoglycoside 與 minocycline 推定）、FDA 新核准 tebipenem pivoxil、cefepime-zidebactam、淋病 zoliflodacin、gepotidacin 加註；ATS CAP 2025 加 IDSA 不背書聲明出處。測試：靜態檢查、全部組合模擬（新增 fn 模組 72 組，突變測試確認抓得到舊版）、快照差異逐條確認、情境審查 14 例、e2e 完整模式。
 80 kg 2 g、>120 kg 3 g IV。邊界值（80、120 kg）app 分別歸為 2 g。
 A. baumannii
 A. baumannii
@@ -159029,6 +159603,8 @@ CLSI M100
 CLSI M100 2023
 CLSI M100 2023
 CLSI M100 2023
+CLSI M100 2026
+CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing, 36th ed（2026-01）。新增 aztreonam-avibactam 腸道菌判讀標準（MIC S ≤4/4、I 8/4、R ≥16/4 µg/mL，與 FDA 認可值相同）；Acinetobacter：amikacin、gentamicin、tobramycin 判讀標準下修一個稀釋倍數，doxycycline、tetracycline 標準移除，doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受；sulbactam-durlobactam 報告層級移到 carbapenem 之後。依 CLSI 2025-06 會議紀錄、FDA STIC 頁面與二手摘要核對，M100 原文未讀。
 CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing（最新版），Appendix B：Intrinsic Resistance。
 CLSI M39
 CLSI M39 Analysis and Presentation of Cumulative Antimicrobial Susceptibility Test Data（5th ed）：只列入分析期間 ≥30 株的菌種，每位病人每期取第一株。依 Tran C, et al. Estimated Impact of Low Isolate Numbers on the Reliability of Cumulative Antibiogram Data. Microbiol Spectr 2023;11:e03939-22 引述。
@@ -159106,6 +159682,7 @@ E. faecium 多對 ampicillin／penicillin 抗藥
 E. faecium 多抗藥
 EAU 2026
 EAU Guidelines on Urological Infections, 2026 edition（2025 版的有限更新：膀胱炎診斷與治療、新增真菌 UTI 章節、攝護腺切片預防、劑量檢視）。本版依 EAU Pocket Guidelines 2026 與 Summary of Changes 核對（uroweb.org）；前列腺炎、副睪炎、阻塞處理章節 2026 未列為修改。Urosepsis 章節更新預計 2027。
+ECIL-10 2025
 ECIL-4
 ECMM Candida 2025
 ECMM Mucor 2019
@@ -159123,12 +159700,17 @@ Echinocandin 對 Cryptococcus 無效
 Echinocandin 對 Cryptococcus 無效
 Echinocandin 對 Cryptococcus 無效
 Emblaveo UK SmPC（2026-05-28 更新）。CrCl >50：首劑 2 g/0.67 g，之後 1.5 g/0.5 g q6h（輸注 3 h）；>30–50：首劑 2 g/0.67 g，之後 0.75 g/0.25 g q6h；>15–30：首劑 1.35 g/0.45 g，之後 0.675 g/0.225 g q8h；≤15 且 HD：首劑 1 g/0.33 g，之後 0.675 g/0.225 g q12h（透析後）；≤15 未透析不建議；CRRT 劑量高於 HD。FDA 2025-02 核准（cIAI）。台灣：查無許可證資料，請確認。
+Empirical and targeted antimicrobial therapy in patients with febrile neutropenia and haematological malignancy or after haematopoietic cell transplantation: recommendations from the 10th European Conference on Infections in Leukaemia. Lancet Infect Dis 2025（online 2025-11-26；doi 10.1016/S1473-3099(25)00619-X）。對象：血液惡性腫瘤或造血幹細胞移植病人。本版依 ECIL 官網 bacterial group final recommendations（2024-09 簡報）核對；Lancet 全文未讀，與期刊版若有差異請以原文確認。
 Enterococcus 對 cephalosporin 天生抗藥
 Ertapenem
 Ertapenem
 Ertapenem
 Ertapenem 仿單
 Evans L, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49:e1063-143.
+FDA 2025-12 核准口服 zoliflodacin 與 gepotidacin 治療單純泌尿生殖道淋病（依 NYC DOHMH 2026-04-13 致醫師函）。CDC STI 2021 指引尚未納入。台灣未上市。
+FDA 2026 年中（2026-05-30／06-01 公告）核准 Zaynich（cefepime-zidebactam）IV：成人 cUTI（含腎盂腎炎），菌種 E. coli、K. pneumoniae、P. mirabilis、E. cloacae complex、P. aeruginosa。ENHANCE-1 phase 3：合併臨床與微生物反應 89% vs meropenem 68.4%。台灣未上市。
+FDA 2026-06-17 核准 Utebzi（tebipenem pivoxil）口服錠：成人 cUTI（含腎盂腎炎），限沒有其他口服選擇者；菌種 E. coli、K. pneumoniae、E. cloacae complex、K. oxytoca 等。PIVOT-PO phase 3（1,690 例，對 IV imipenem-cilastatin 不劣）。含 pivalate，不可超過建議療程（carnitine 缺乏）。台灣未上市。
+FDA 淋病新藥 2025
 FETROJA（cefiderocol）US Prescribing Information；EU Fetcroja SmPC。CrCl 60–119：2 g q8h（輸注 3 h）；≥120：2 g q6h；30–59：1.5 g q8h；15–29：1 g q8h；
 Fluconazole 仿單
 Foolad 2018
@@ -159165,8 +159747,9 @@ Hooton TM, et al. Diagnosis, Prevention, and Treatment of Catheter-Associated UT
 How Long 2017
 Hsueh PR, et al. High prevalence of macrolide- and β-lactam-resistant S. pneumoniae in Taiwan: SMART program. Antimicrob Agents Chemother 2003;47:2145-51.
 IDSA 2024 Clinical Practice Guideline Update on Complicated Intra-abdominal Infections: Part 1（風險評估、影像、微生物檢查）。Clin Infect Dis 2024;79(Suppl 3)。抗生素選擇部分尚未發布。
-IDSA 2025 Clinical Practice Guideline Update on Histoplasmosis（Part 1：histoplasmoma、輕中度急性肺部感染）。Clin Infect Dis 2025。免疫正常的輕度急性肺部感染不常規治療；中度可治療或觀察；需治療時 itraconazole 首選並監測濃度。重症劑量仍依 2007 版。
+IDSA 2025 Clinical Practice Guideline Update on Histoplasmosis（Part 1：histoplasmoma、輕中度急性肺部感染）。Clin Infect Dis 2025。免疫正常的輕度急性肺部感染不常規治療；中度可治療或觀察；需治療時 itraconazole 首選並監測濃度。重症見 HISTO26（2026 共識）。
 IDSA 2026 Guidance on the Treatment of Gram-Negative Infections: What Is New and What Should Change at the Bedside? Infect Dis Rep 2026;18(6):127；IDSA 網站 Notable Updates；Guideline Central 摘要。用來核對 IDSA AMR 2026 全文讀不到的段落：KPC 以 meropenem-vaborbactam 略優先，其次 ceftazidime-avibactam、imipenem-relebactam（治療中抗藥：CZA 約 10%，另兩者
+IDSA 2026 consensus statement on the initial antifungal treatment of severe histoplasmosis（嚴重急性肺部與瀰漫性）in adults, children, and pregnant people. Clin Infect Dis 2026（doi 10.1093/cid/ciag632；2026-09-16 刊出）。專家共識（非 GRADE，同意 >75%）：liposomal AmB 3 mg/kg/day 首選，CNS 5 mg/kg/day 誘導 4–6 週；非 CNS 誘導期傳統 7–14 天，臨床改善或毒性時可縮短；改 itraconazole（傳統劑型 200 mg tid ×3 天後 q12h；SUBA 130 mg tid ×3 天後 qd–bid），所有病人 1–2 週測隨機濃度，目標 1–4 mg/L；第一孕期避免 azole。本版依二手摘要（Afya 2026-12-02）核對，原文未讀，請以原文確認；重症定義、AmB 替代劑型與總療程未核對。
 IDSA 2026 摘要
 IDSA AMR 2024
 IDSA AMR 2026
@@ -159190,6 +159773,7 @@ IDSA Aspergillus 2016
 IDSA Aspergillus 2016
 IDSA Aspergillus 2016
 IDSA Aspergillus 2016
+IDSA CAP 聲明 2025
 IDSA CAUTI 2009
 IDSA CRBSI 2009
 IDSA Candida 2016
@@ -159200,6 +159784,7 @@ IDSA Cryptococcus 2010
 IDSA FN 2010
 IDSA Histoplasma 2007
 IDSA Histoplasma 2025
+IDSA Histoplasma 2026（重症）
 IDSA MRSA 2011
 IDSA PJI 2013
 IDSA SSTI 2014
@@ -159241,6 +159826,7 @@ Kaye KS, et al. Efficacy and safety of sulbactam–durlobactam versus colistin f
 Keflex（cephalexin）US prescribing information, Table 1：CrCl ≥60 不調整；30–59 每日上限 1 g；15–29 250 mg q8–12h；5–14 250 mg q24h；1–4 250 mg q48–60h；透析資料不足。
 Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol 2022;150:1333-93.
 Klebsiella meningitis in Taiwan: an overview. Epidemiol Infect（Cambridge）。
+Klompas M, et al. Infectious Diseases Society of America (IDSA) Position Statement: Why IDSA Did Not Endorse the Community-Acquired Pneumonia Guidelines 2025 Update. Clin Infect Dis 2025（online 2025-12-04；doi 10.1093/cid/ciaf625）。IDSA 同意 10 項建議中的 8 項；不背書的原因是呼吸道病毒檢驗陽性時仍建議給抗生素的部分，認為缺乏證據。
 Kullberg BJ, et al. Isavuconazole versus caspofungin in the treatment of candidemia and other invasive Candida infections: the ACTIVE trial. Clin Infect Dis 2019;68:1981–9。主要終點（IV 結束時整體反應）isavuconazole 60.3% vs caspofungin 71.1%，未達不劣性。
 Levaquin US prescribing information：CrCl ≥50 不調整；750 mg 方案 20–49 q48h、10–19 與 HD／CAPD 首劑 750 mg 後 500 mg q48h；500 mg 方案 20–49 首劑後 250 mg q24h、10–19 與 HD／CAPD 250 mg q48h。
 Levofloxacin
@@ -159397,6 +159983,7 @@ UCSF IDMP
 UCSF Infectious Diseases Management Program: Adult Antimicrobial Dosing（aminoglycoside）。院內規範，請以原文確認：傳統分次 1.6 mg/kg q8h（CrCl >60）、peak 5–8、trough
 Ullmann AJ, et al. Diagnosis and management of Aspergillus diseases: executive summary of the 2017 ESCMID-ECMM-ERS guideline. Clin Microbiol Infect 2018;24 Suppl 1:e1–e38。肺部侵襲性麴菌症第一線：isavuconazole、voriconazole 為首選，liposomal AmB 為中度支持。
 Unasyn US prescribing information, Table 3：CrCl ≥30 1.5–3 g q6–8h；15–29 q12h；5–14 q24h。
+Utebzi 核准 2026
 VABOMERE US Prescribing Information（2024-12 修訂）。eGFR ≥50：4 g（2 g/2 g）q8h（輸注 3 h）；30–49：2 g q8h；15–29：2 g q12h；
 VFEND（voriconazole）SmPC：Child-Pugh A、B 負荷劑量不變、維持劑量減半；Child-Pugh C 未研究，效益大於風險才用並監測毒性。
 Vancomycin 共識 2020
@@ -159412,6 +159999,7 @@ XACDURO US Prescribing Information（2023）。每劑 sulbactam 1 g ＋ durlobac
 Yahav 2019
 Yahav D, et al. Seven Versus 14 Days of Antibiotic Therapy for Uncomplicated Gram-negative Bacteremia. Clin Infect Dis 2019;69:1091-8.
 ZERBAXA US Prescribing Information：HABP／VABP CrCl >50：3 g q8h（輸注 1 h）；30–50：1.5 g q8h；15–29：750 mg q8h；ESRD 接受 HD：首劑 2.25 g，之後 450 mg q8h（透析日於透析後盡早給）。
+Zaynich 核准 2026
 Zerbaxa US prescribing information, Table 3：cIAI／cUTI CrCl 30–50 750 mg、15–29 375 mg、HD 750 mg 首劑後 150 mg（皆 q8h）；HABP／VABP 加倍；CrCl
 Zevtera (ceftobiprole medocaril) SmPC, UK eMC.
 Zinacef SmPC（UK eMC）：CrCl >20 不減量；10–20 750 mg bid；
@@ -159446,7 +160034,9 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 仿單
 使用說明
 健保 10.3.8
+健保 10.5.4
 全民健康保險藥品給付規定 10.3.8 Cefiderocol（如 Fetroja），115/8/1 生效：限 18 歲以上、對 cefiderocol 具感受性之多重抗藥性革蘭氏陰性菌所致 (1) 複雜性泌尿道感染（含腎盂腎炎）、(2) HABP／VABP、(3) 其他高度懷疑或證實為多重抗藥性革蘭氏陰性菌感染。需經感染科專科醫師會診確認後使用，申報檢附會診紀錄；每使用滿 7 天需再會診，療程原則不超過 14 天，延長需感染科再次會診認可。
+全民健康保險藥品給付規定 10.5.4 Imipenem＋cilastatin＋relebactam（如 Recarbrio），114/1/1 生效：治療 18 歲以上成人，對 carbapenem 抗藥且對 imipenem/cilastatin/relebactam 感受之致病菌引起的 (1) 複雜性腹腔內感染、(2) 複雜性泌尿道感染、(3) 院內感染型肺炎。需經會診感染科醫師同意後使用，申報時檢附會診紀錄及相關病歷。
 劑量以仿單與文中所列文獻為主；Sanford Guide 為訂閱制，未逐筆比對，請以院內藥劑部或 Sanford 核對。CRRT 劑量依常見 effluent 25–35 mL/kg/h 假設，實際請會診藥師。
 原圖 → 校正
 厭氧菌
@@ -159502,7 +160092,7 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 衛生福利部疾病管制署科技研究計畫成果報告（國衛院 TSAR XII，2020 年 25 家醫院）：carbapenem 抗藥 K. pneumoniae 盛行率仍高，carbapenemase 基因仍以 blaKPC 與 blaOXA-48 為主；carbapenem 抗藥 E. coli 比例上升；mcr（colistin 抗藥基因）在 E. coli 持續上升；A. baumannii 以 class D carbapenemase 為主要抗藥機轉。
 衛生福利部雙和醫院（委託臺北醫學大學興建經營）全院常見菌種抗生素敏感試驗表，115 年第一季（2026-01～03），革蘭氏陰性菌與革蘭氏陽性菌兩表。依 CLSI M100-Ed35（2025）判讀；以病人數計；全院累積，未分檢體與病房。Colistin 只報 %I。E. coli、K. pneumoniae 的 cefotaxime 與 levofloxacin 原表為 0% 與 100%，與其他腸道菌不一致（自動藥敏套組無 cefotaxime），app 未採用，請向檢驗科確認。Staphylococcus 的 cefazolin、cephalexin 依 oxacillin，amoxicillin 依 ampicillin，doxycycline 未測時依 tetracycline，azithromycin 依 erythromycin（革蘭氏陽性菌），依 CLSI M100 的替代藥原則。
 資料來源
-資料查證日：2026-11-24（v1.7・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
+資料查證日：2026-12-13（v1.8・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
 院內 antibiogram 115Q1
 院內泌尿手術預防用藥規範（使用者提供，2026-10-25）：cefazolin 體重
 院內規範
@@ -163829,7 +164419,8 @@ app 未標示特別禁忌；請依仿單
 200 mg PO/IV q12h
 200 mg PO/IV q12h
 A. baumannii・CRAB：過渡／台灣可行（合併）
-CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限
+CLSI M100 2026
+CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限。CLSI 2026：A. baumannii 的 doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受（超過時不能推定抗藥，需直接測）
 CRRT
 Child-Pugh A
 Child-Pugh B
@@ -164053,7 +164644,7 @@ Imipenem-relebactam
 Imipenem-relebactam
 Imipenem-relebactam 仿單
 Imipenem-relebactam 仿單
-KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
+KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效。健保 10.5.4：限 carbapenem 抗藥且對本藥感受之 cIAI、cUTI、院內肺炎，需感染科會診同意
 MSSA
 P. aeruginosa・DTR：首選、替代
 PD
@@ -164068,6 +164659,7 @@ app 內出現的標靶治療（2）
 交互作用（2）
 人類資料不足；動物：imipenem-cilastatin 猴胚胎流失、relebactam 小鼠胎兒異常，需告知風險
 仿單無資料，請會診藥師
+健保 10.5.4
 其他
 分級
 劑量
@@ -164186,6 +164778,7 @@ Aztreonam-avibactam
 Aztreonam-avibactam
 Aztreonam-avibactam 仿單
 Aztreonam-avibactam 仿單
+CLSI M100 2026
 CRRT
 Carbapenem／Monobactam
 Child-Pugh A
@@ -164200,7 +164793,7 @@ HD
 IDSA AMR 2026
 IV
 IV
-NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效
+NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效。CLSI M100 2026 首次訂定腸道菌判讀標準 S ≤4/4、I 8/4、R ≥16/4 µg/mL（院內能否測定請洽檢驗科）
 PD
 Probenecid：抑制腎小管分泌，抗生素血中濃度上升（nitrofurantoin 尿中濃度下降、療效可能減少）。避免併用（amoxicillin-clavulanate、cephalexin、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam 仿單不建議）
 Pseudomonas aeruginosa
@@ -167590,9 +168183,11 @@ TMP-SMX
 TSAR 菌血症 2002–2020
 Tigecycline
 Tigecycline 仿單
+Utebzi 核准 2026
 VRE
 Vancomycin、teicoplanin；Cephalosporin、clindamycin、TMP-SMX；Tigecycline（菌血症）
 Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
+Zaynich 核准 2026
 carbapenem-resistant Acinetobacter baumannii
 carbapenem-resistant Enterobacterales
 difficult-to-treat resistance
@@ -167660,6 +168255,10 @@ vancomycin-resistant Enterococcus
 或
 收合 ▴
 改用
+新核准・指引尚未納入
+新核准・指引尚未納入
+更新
+更新
 更新
 替代
 染色體可誘導型
@@ -167712,8 +168311,10 @@ vancomycin-resistant Enterococcus
 高
 高血鉀；Cr 可假性上升（抑制腎小管分泌）
 黴菌
+：Cefepime-zidebactam（Zaynich）IV：FDA 2026 年中核准用於 cUTI（含腎盂腎炎）；ENHANCE-1 合併療效 89% vs meropenem 68.4%；台灣未上市，app 不給劑量
 ：IDSA 2026 不建議（臨床資料不足）；ESCMID 2022 建議不用（Conditional against）；台灣常作非重症 UTI 的 carbapenem-sparing 選項（觀察性資料）
 ：Pyelo／cUTI 與泌尿道外避免，即使報 S（IDSA 2026）；ESCMID 2022 亦建議不用（Conditional against）
+：Tebipenem pivoxil（Utebzi）：第一個口服 carbapenem，FDA 2026-06 核准用於 cUTI（含腎盂腎炎），限沒有其他口服選擇者；台灣未上市，app 不給劑量
 ：不用於 UTI、菌血症（ESCMID 2022 Strong against）
 ：泌尿道外不建議（MERINO：菌血症 30 天死亡率 12.3% vs meropenem 3.7%）。IDSA 2026 列為 cUTI 替代（非重症、無菌血症）；ESCMID 2022：低風險、非重症可用（Conditional／moderate）
 ：被水解，無效
@@ -167808,6 +168409,7 @@ Theophylline：Theophylline 中毒。監測濃度或換藥
 Tigecycline
 Tigecycline 仿單
 Tizanidine：CYP1A2 抑制，tizanidine 濃度大增（低血壓、嗜睡）。禁止併用
+Utebzi 核准 2026
 VRE
 Valproic acid：VPA 濃度大幅下降，可致癲癇。避免併用，改其他抗生素或抗癲癇藥
 Valproic acid：VPA 濃度大幅下降，可致癲癇。避免併用，改其他抗生素或抗癲癇藥
@@ -167815,6 +168417,7 @@ Vancomycin、teicoplanin；Cephalosporin、clindamycin、TMP-SMX；Tigecycline�
 Warfarin：CYP2C9 抑制，INR 明顯上升。避免或密切監測 INR
 Warfarin：INR 上升。監測 INR
 Warfarin：INR 上升。監測 INR
+Zaynich 核准 2026
 cUTI 可用，宜短期
 carbapenem-resistant Acinetobacter baumannii
 carbapenem-resistant Enterobacterales
@@ -167907,6 +168510,10 @@ vancomycin-resistant Enterococcus
 採仿單院內肺炎（較高）劑量欄，適用重症／PsA
 收合 ▴
 改用
+新核准・指引尚未納入
+新核准・指引尚未納入
+更新
+更新
 更新
 替代
 替代（cUTI、非重症、無菌血症）
@@ -167987,8 +168594,10 @@ vancomycin-resistant Enterococcus
 高
 高血鉀；Cr 可假性上升（抑制腎小管分泌）
 黴菌
+：Cefepime-zidebactam（Zaynich）IV：FDA 2026 年中核准用於 cUTI（含腎盂腎炎）；ENHANCE-1 合併療效 89% vs meropenem 68.4%；台灣未上市，app 不給劑量
 ：IDSA 2026 不建議（臨床資料不足）；ESCMID 2022 建議不用（Conditional against）；台灣常作非重症 UTI 的 carbapenem-sparing 選項（觀察性資料）
 ：Pyelo／cUTI 與泌尿道外避免，即使報 S（IDSA 2026）；ESCMID 2022 亦建議不用（Conditional against）
+：Tebipenem pivoxil（Utebzi）：第一個口服 carbapenem，FDA 2026-06 核准用於 cUTI（含腎盂腎炎），限沒有其他口服選擇者；台灣未上市，app 不給劑量
 ：不用於 UTI、菌血症（ESCMID 2022 Strong against）
 ：泌尿道外不建議（MERINO：菌血症 30 天死亡率 12.3% vs meropenem 3.7%）。IDSA 2026 列為 cUTI 替代（非重症、無菌血症）；ESCMID 2022：低風險、非重症可用（Conditional／moderate）
 ：被水解，無效
@@ -168046,10 +168655,12 @@ Stenotrophomonas maltophilia
 TSAR 菌血症 2002–2020
 Tigecycline
 Tigecycline 仿單
+Utebzi 核准 2026
 VRE
 Valproic acid：VPA 濃度大幅下降，可致癲癇。避免併用，改其他抗生素或抗癲癇藥
 Valproic acid：VPA 濃度大幅下降，可致癲癇。避免併用，改其他抗生素或抗癲癇藥
 Vancomycin、teicoplanin；Cephalosporin、clindamycin、TMP-SMX；Tigecycline（菌血症）
+Zaynich 核准 2026
 carbapenem-resistant Acinetobacter baumannii
 carbapenem-resistant Enterobacterales
 difficult-to-treat resistance
@@ -168106,6 +168717,10 @@ vancomycin-resistant Enterococcus
 或
 收合 ▴
 改用
+新核准・指引尚未納入
+新核准・指引尚未納入
+更新
+更新
 更新
 染色體可誘導型
 正常劑量（CrCl >30）
@@ -168148,8 +168763,10 @@ vancomycin-resistant Enterococcus
 預期抗藥表現型
 首選
 黴菌
+：Cefepime-zidebactam（Zaynich）IV：FDA 2026 年中核准用於 cUTI（含腎盂腎炎）；ENHANCE-1 合併療效 89% vs meropenem 68.4%；台灣未上市，app 不給劑量
 ：IDSA 2026 不建議（臨床資料不足）；ESCMID 2022 建議不用（Conditional against）；台灣常作非重症 UTI 的 carbapenem-sparing 選項（觀察性資料）
 ：Pyelo／cUTI 與泌尿道外避免，即使報 S（IDSA 2026）；ESCMID 2022 亦建議不用（Conditional against）
+：Tebipenem pivoxil（Utebzi）：第一個口服 carbapenem，FDA 2026-06 核准用於 cUTI（含腎盂腎炎），限沒有其他口服選擇者；台灣未上市，app 不給劑量
 ：不用於 UTI、菌血症（ESCMID 2022 Strong against）
 ：泌尿道外不建議（MERINO：菌血症 30 天死亡率 12.3% vs meropenem 3.7%）。IDSA 2026 列為 cUTI 替代（非重症、無菌血症）；ESCMID 2022：低風險、非重症可用（Conditional／moderate）
 ：被水解，無效
@@ -168206,9 +168823,11 @@ Stenotrophomonas maltophilia
 TSAR 菌血症 2002–2020
 Tigecycline
 Tigecycline 仿單
+Utebzi 核准 2026
 VRE
 Valproic acid：VPA 濃度大幅下降，可致癲癇。避免併用，改其他抗生素或抗癲癇藥
 Vancomycin、teicoplanin；Cephalosporin、clindamycin、TMP-SMX；Tigecycline（菌血症）
+Zaynich 核准 2026
 carbapenem-resistant Acinetobacter baumannii
 carbapenem-resistant Enterobacterales
 difficult-to-treat resistance
@@ -168260,6 +168879,10 @@ vancomycin-resistant Enterococcus
 感染部位
 收合 ▴
 改用
+新核准・指引尚未納入
+新核准・指引尚未納入
+更新
+更新
 染色體可誘導型
 泌尿道外首選 carbapenem；pyelo／cUTI 感受時 TMP-SMX 或 FQ；膀胱炎用 nitrofurantoin、TMP-SMX 或單劑 aminoglycoside。即使報告 S，cefepime 與（泌尿道外）piperacillin-tazobactam 不可靠。
 泌尿道外（肺炎、腹內、菌血症等）
@@ -168293,8 +168916,10 @@ vancomycin-resistant Enterococcus
 預期抗藥表現型
 首選
 黴菌
+：Cefepime-zidebactam（Zaynich）IV：FDA 2026 年中核准用於 cUTI（含腎盂腎炎）；ENHANCE-1 合併療效 89% vs meropenem 68.4%；台灣未上市，app 不給劑量
 ：IDSA 2026 不建議（臨床資料不足）；ESCMID 2022 建議不用（Conditional against）；台灣常作非重症 UTI 的 carbapenem-sparing 選項（觀察性資料）
 ：Pyelo／cUTI 與泌尿道外避免，即使報 S（IDSA 2026）；ESCMID 2022 亦建議不用（Conditional against）
+：Tebipenem pivoxil（Utebzi）：第一個口服 carbapenem，FDA 2026-06 核准用於 cUTI（含腎盂腎炎），限沒有其他口服選擇者；台灣未上市，app 不給劑量
 ：不用於 UTI、菌血症（ESCMID 2022 Strong against）
 ：泌尿道外不建議（MERINO：菌血症 30 天死亡率 12.3% vs meropenem 3.7%）。IDSA 2026 列為 cUTI 替代（非重症、無菌血症）；ESCMID 2022：低風險、非重症可用（Conditional／moderate）
 ：被水解，無效
@@ -169884,7 +170509,7 @@ IV
 IV
 Imipenem-relebactam
 K. pneumoniae（台灣 CRE 以 CRKP 為主）、E. coli、Enterobacter。型別：KPC、OXA-48-like（serine）；NDM、VIM、IMP（MBL，金屬型）；另有不產 carbapenemase 型（porin 缺損 ＋ ESBL／AmpC）。
-KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
+KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效。健保 10.5.4：限 carbapenem 抗藥且對本藥感受之 cIAI、cUTI、院內肺炎，需感染科會診同意
 KPC CRE；對 OXA-48、MBL 無效。仿單依 eGFR 分段
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
@@ -169899,7 +170524,7 @@ Meropenem-vaborbactam、imipenem-relebactam 即使報感受也不依此選藥；
 Meropenem／imipenem MIC ≤1 但 ertapenem R、carbapenemase 陰性：可用延長輸注 meropenem
 Methotrexate：骨髓抑制。避免併用
 Metronidazole、piperacillin-tazobactam、carbapenem 仍可靠；clindamycin、moxifloxacin、cephamycin 抗藥高，不作經驗性厭氧涵蓋。
-NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效
+NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效。CLSI M100 2026 首次訂定腸道菌判讀標準 S ≤4/4、I 8/4、R ≥16/4 µg/mL（院內能否測定請洽檢驗科）
 NDM：ceftazidime-avibactam 報 R；aztreonam 單用會被共存的 ESBL 水解
 NDM：台灣可行（合併）
 NDM：替代
@@ -170202,7 +170827,7 @@ IV
 IV
 Imipenem-relebactam
 K. pneumoniae（台灣 CRE 以 CRKP 為主）、E. coli、Enterobacter。型別：KPC、OXA-48-like（serine）；NDM、VIM、IMP（MBL，金屬型）；另有不產 carbapenemase 型（porin 缺損 ＋ ESBL／AmpC）。
-KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
+KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效。健保 10.5.4：限 carbapenem 抗藥且對本藥感受之 cIAI、cUTI、院內肺炎，需感染科會診同意
 KPC CRE；對 OXA-48、MBL 無效。仿單依 eGFR 分段
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
@@ -170216,7 +170841,7 @@ Meropenem-vaborbactam、imipenem-relebactam
 Meropenem-vaborbactam、imipenem-relebactam 即使報感受也不依此選藥；cefiderocol 為替代
 Meropenem／imipenem MIC ≤1 但 ertapenem R、carbapenemase 陰性：可用延長輸注 meropenem
 Metronidazole、piperacillin-tazobactam、carbapenem 仍可靠；clindamycin、moxifloxacin、cephamycin 抗藥高，不作經驗性厭氧涵蓋。
-NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效
+NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效。CLSI M100 2026 首次訂定腸道菌判讀標準 S ≤4/4、I 8/4、R ≥16/4 µg/mL（院內能否測定請洽檢驗科）
 NDM：ceftazidime-avibactam 報 R；aztreonam 單用會被共存的 ESBL 水解
 NDM：台灣可行（合併）
 NDM：替代
@@ -170597,7 +171222,7 @@ IV
 IV
 IV
 Imipenem-relebactam
-KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
+KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效。健保 10.5.4：限 carbapenem 抗藥且對本藥感受之 cIAI、cUTI、院內肺炎，需感染科會診同意
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MRSA
@@ -170789,7 +171414,7 @@ IV
 IV
 IV
 Imipenem-relebactam
-KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
+KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效。健保 10.5.4：限 carbapenem 抗藥且對本藥感受之 cIAI、cUTI、院內肺炎，需感染科會診同意
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
@@ -170981,7 +171606,7 @@ IV
 IV
 IV
 Imipenem-relebactam
-KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
+KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效。健保 10.5.4：限 carbapenem 抗藥且對本藥感受之 cIAI、cUTI、院內肺炎，需感染科會診同意
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 MBL（NDM 等）CRE、DTR P. aeruginosa、S. maltophilia；CRAB 只作合併或過渡。健保 10.3.8：需感染科會診確認，每 7 天再會診
 MRSA
@@ -171129,9 +171754,11 @@ B. fragilis group
 CBA = colistin base activity；需合併其他藥；腎毒性、神經毒性
 CLSI M100
 CLSI M100
+CLSI M100 2026
+CLSI M100 2026：Acinetobacter 的 amikacin、gentamicin、tobramycin 判讀標準下修一個稀釋倍數，doxycycline、tetracycline 標準移除；院內表若仍依舊版判讀，aminoglycoside %S 可能偏高
 CRAB
 CRAB 高劑量 sulbactam 方案，需合併第二個藥
-CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限
+CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限。CLSI 2026：A. baumannii 的 doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受（超過時不能推定抗藥，需直接測）
 CRAB；需合併 imipenem 或 meropenem（IDSA 2026）；對 NDM 型無效
 CRE
 Carbapenem 天生無效。IDSA 2026 侵襲性感染首選 cefiderocol 單用；TMP-SMX、minocycline、levofloxacin、aztreonam-avibactam 為替代（多合併）。
@@ -171335,6 +171962,7 @@ vancomycin-resistant Enterococcus
 過渡／台灣可行（合併）
 酒精、warfarin：Disulfiram 樣反應；vitamin K 缺乏致出血。避免飲酒；監測 PT／INR
 院內 antibiogram 115Q1
+院內 antibiogram 115Q1
 院內（115Q1，全院）：CRAB 74.0%；colistin %I 98.6、minocycline %S 67.6
 非腦膜炎的肺炎用 ceftriaxone（MIC ≤1）仍有效；腦膜炎用 ceftriaxone ＋ vancomycin。Macrolide 不可單用（台灣抗藥 >80%）。
 革蘭陰性
@@ -171368,7 +171996,7 @@ CLSI 2023 minocycline 折點下修（S ≤1 µg/mL）
 CLSI M100
 CLSI M100
 CRAB
-CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限
+CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限。CLSI 2026：A. baumannii 的 doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受（超過時不能推定抗藥，需直接測）
 CRE
 Carbapenem 天生無效。IDSA 2026 侵襲性感染首選 cefiderocol 單用；TMP-SMX、minocycline、levofloxacin、aztreonam-avibactam 為替代（多合併）。
 Carbapenem、aminoglycoside
@@ -171406,7 +172034,7 @@ Macrolide 單用；Penicillin（腦膜炎，MIC ≥0.12）；Aminoglycoside、az
 Methotrexate：骨髓抑制。避免併用
 Metronidazole、piperacillin-tazobactam、carbapenem 仍可靠；clindamycin、moxifloxacin、cephamycin 抗藥高，不作經驗性厭氧涵蓋。
 Minocycline
-NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效
+NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效。CLSI M100 2026 首次訂定腸道菌判讀標準 S ≤4/4、I 8/4、R ≥16/4 µg/mL（院內能否測定請洽檢驗科）
 PO/IV
 PO/IV
 PRSP
@@ -175024,7 +175652,7 @@ Imipenem-relebactam
 K. pneumoniae
 K. pneumoniae
 K. pneumoniae
-KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
+KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效。健保 10.5.4：限 carbapenem 抗藥且對本藥感受之 cIAI、cUTI、院內肺炎，需感染科會診同意
 KPC CRE；對 OXA-48、MBL 無效。仿單依 eGFR 分段
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
@@ -175039,7 +175667,7 @@ MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem-vaborbactam
 Meropenem-vaborbactam、imipenem-relebactam 即使報感受也不依此選藥；cefiderocol 為替代
 Methotrexate：骨髓抑制。避免併用
-NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效
+NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效。CLSI M100 2026 首次訂定腸道菌判讀標準 S ≤4/4、I 8/4、R ≥16/4 µg/mL（院內能否測定請洽檢驗科）
 NDM：台灣可行（合併）
 NDM：替代
 Nicolau 1995
@@ -175394,7 +176022,7 @@ K. pneumoniae
 K. pneumoniae
 K. pneumoniae
 K. pneumoniae
-KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
+KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效。健保 10.5.4：限 carbapenem 抗藥且對本藥感受之 cIAI、cUTI、院內肺炎，需感染科會診同意
 KPC CRE；對 OXA-48、MBL 無效。仿單依 eGFR 分段
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
@@ -175410,7 +176038,7 @@ MDR（多重抗藥菌）危險因子 ・勾選符合項目
 Meropenem
 Meropenem-vaborbactam
 Meropenem-vaborbactam、imipenem-relebactam 即使報感受也不依此選藥；cefiderocol 為替代
-NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效
+NDM 等 MBL CRE；腹內感染需合併 metronidazole；對 Acinetobacter、G(+) 無效。CLSI M100 2026 首次訂定腸道菌判讀標準 S ≤4/4、I 8/4、R ≥16/4 µg/mL（院內能否測定請洽檢驗科）
 NDM：台灣可行（合併）
 NDM：替代
 P. aeruginosa
@@ -175680,7 +176308,7 @@ IV 轉口服條件：退燒 ≥24–48 小時、血行動力學穩定、臨床�
 Imipenem-relebactam
 K. pneumoniae
 K. pneumoniae
-KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
+KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效。健保 10.5.4：限 carbapenem 抗藥且對本藥感受之 cIAI、cUTI、院內肺炎，需感染科會診同意
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 Klebsiella pneumoniae
 Levofloxacin
@@ -175938,7 +176566,7 @@ Imipenem-relebactam
 K. pneumoniae
 K. pneumoniae
 K. pneumoniae
-KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效
+KPC CRE、DTR P. aeruginosa；對 OXA-48、MBL 無效。健保 10.5.4：限 carbapenem 抗藥且對本藥感受之 cIAI、cUTI、院內肺炎，需感染科會診同意
 KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam
 Klebsiella pneumoniae
 Levofloxacin
@@ -176129,7 +176757,7 @@ Ampicillin-sulbactam ＋ （Cefiderocol 或 Minocycline 或 Colistin，擇一）
 CBA = colistin base activity；需合併其他藥；腎毒性、神經毒性
 CRAB
 CRAB 高劑量 sulbactam 方案，需合併第二個藥
-CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限
+CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限。CLSI 2026：A. baumannii 的 doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受（超過時不能推定抗藥，需直接測）
 CRAB：判讀與不可靠的藥 ›
 CRAB；需合併 imipenem 或 meropenem（IDSA 2026）；對 NDM 型無效
 Carbapenem 感受
@@ -176441,7 +177069,7 @@ Ampicillin-sulbactam ＋ （Cefiderocol 或 Minocycline 或 Colistin，擇一）
 CBA = colistin base activity；需合併其他藥；腎毒性、神經毒性
 CRAB
 CRAB 高劑量 sulbactam 方案，需合併第二個藥
-CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限
+CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限。CLSI 2026：A. baumannii 的 doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受（超過時不能推定抗藥，需直接測）
 CRAB：判讀與不可靠的藥 ›
 CRAB；需合併 imipenem 或 meropenem（IDSA 2026）；對 NDM 型無效
 Carbapenem 感受

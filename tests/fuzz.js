@@ -1,4 +1,4 @@
-// 組合模擬：node tests/fuzz.js [模組…]   模組：drug tdm px pf search emp cmp cmpentry abg res（預設全部）
+// 組合模擬：node tests/fuzz.js [模組…]   模組：drug tdm px pf search emp cmp cmpentry abg res fn（預設全部）
 const {load,mk}=require('./harness');
 const {A}=load(process.argv.find(a=>a.endsWith('.html')));
 const set=mk(A);
@@ -369,6 +369,24 @@ if(on("v17")){
 }
 
 const by={}; for(const f of fails){const k=f[0].split("#")[0]+" | "+f[2].slice(0,90);(by[k]=by[k]||[]).push(f[1]);}
+// v1.8 發燒性嗜中性球低下（ECIL-10）：MDR 史 × 嚴重度窮舉
+if(on("fn")){
+  const MD=[[],["prevESBL"],["prevMRSA"],["prevCRE"],["prevCRAB"],["prevESBL","prevMRSA"],["prevCRE","prevMRSA"],["prevCRAB","prevESBL"]];
+  for(const sev of ["none","sepsis","shock"]) for(const mdr of MD) for(const pt of ["none","c25","hd"]){
+    run("fn",Object.assign({tab:"emp",sys:"fn",sub:"fn_high",sev,mdr},PT[pt]),()=>A.render("emp"),t=>{
+      const crit=sev!=="none", esbl=mdr.includes("prevESBL"), cre=mdr.includes("prevCRE"), mrsa=mdr.includes("prevMRSA");
+      if(cre&&/首選（單一|首選（carbapenem）/.test(t)) return "CRE 史仍列一般首選";
+      if(!cre&&(esbl||crit)&&/首選（單一/.test(t)) return "ESBL／重症卻首選非 carbapenem";
+      if(!cre&&!esbl&&!crit&&/首選（carbapenem）/.test(t)) return "無風險卻首選 carbapenem";
+      if(!cre&&!/Meropenem/.test(t)) return "無 meropenem";
+      if(/加上（可考慮）/.test(t)!==crit) return "aminoglycoside 出現條件錯";
+      if(/MRSA 帶菌＋重症/.test(t)!==(mrsa&&crit)) return "glycopeptide 標籤條件錯";
+      if(cre&&!/CRE 史・/.test(t)) return "CRE 史未列依型別方案";
+      if(/ECIL-4/.test(t.split("其他提醒")[0])) return "主方案仍引用 ECIL-4";
+    });
+  }
+}
+
 console.log("FUZZ TOTAL",n,"FAILS",fails.length);
 for(const [k,v] of Object.entries(by)) console.log(v.length+"× "+k+"\n  e.g. "+JSON.stringify(v[0]).slice(0,240));
 process.exit(fails.length?1:0);
