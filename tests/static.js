@@ -24,7 +24,8 @@ for(const [k,r] of Object.entries(A.REF)) if(!r.s||!r.f) bad.push("REF 缺欄位
 const used=new Set(), missing=new Set();
 const scan=h=>{ for(const m of h.matchAll(/data-ref="([^"]*)"/g)){ used.add(m[1]); if(!A.REF[m[1]]) missing.add(m[1]); } };
 for(const [sk,sy] of Object.entries(A.SYS)) for(const sub of sy.subs){ set({tab:"emp",sys:sk,sub:sub.id,sev:"shock",allergy:"pen_ana"}); scan(A.render("emp")); for(const p of (A.PL[sub.id]||[])){ set({tab:"emp",sys:sk,sub:sub.id,path:p}); scan(A.render("emp")); } }
-for(const t of ["spec","cur","res","px","vanco","teico","ix","ref"]){ set({tab:t}); scan(A.render(t)); }
+// 來源頁不算引用（v1.8.1 起來源頁每筆都是出處按鈕）
+for(const t of ["spec","cur","res","px","vanco","teico","ix"]){ set({tab:t}); scan(A.render(t)); }
 // 新模組：每個藥物頁、每個手術、TDM 各藥各用途（含濃度）、PEN-FAST 各分數
 const PTS=[{},{pt:{age:72,sex:"M",wt:60,ht:165,scr:1.6,method:"cg"}},{pt:{age:60,sex:"F",wt:55,method:"hd"}}];
 for(const k of Object.keys(A.D)) for(const pt of PTS){ set(Object.assign({tab:"drug",drug:k},JSON.parse(JSON.stringify(pt)))); scan(A.render("drug")); }
@@ -39,6 +40,9 @@ for(const [p,ph] of [["kpn","CRE"],["psa","DTR"],["abau","CR"],["smalt","any"]])
 // 每筆 REF 都有被引用（來源頁本身不算）
 set({tab:"ref"}); const refHtml=A.render("ref");
 Object.keys(A.REF).forEach(k=>{ if(!refHtml.includes(A.REF[k].s)) bad.push("REF 未列在來源頁 "+k); });
+// v1.8.1：來源頁每個 REF 鍵剛好出現一次（分組不漏、不重複）
+Object.keys(A.REF).forEach(k=>{ const c=(refHtml.slice(refHtml.indexOf('id="refGroups"'),refHtml.indexOf('抗菌譜校正紀錄')).match(new RegExp('data-ref="'+k+'"',"g"))||[]).length; if(c!==1) bad.push("來源頁分組 "+k+" 出現 "+c+" 次"); });
+{ set({tab:"ref"}); A.UI.refq="zzz-none"; const h=A.render("ref"); if(!/沒有符合/.test(h)) bad.push("出處篩選無結果時沒有提示"); A.UI.refq="ESBL"; const h2=A.render("ref"); if(!/open/.test(h2)||/沒有符合/.test(h2)) bad.push("出處篩選有結果時沒有展開"); A.UI.refq=""; }
 const unused=Object.keys(A.REF).filter(k=>!used.has(k)); if(unused.length) console.log("（提示）未被任何情境引用的 REF："+unused.join(", "));
 missing.forEach(k=>bad.push("出處鍵不存在 "+k));
 // 每個藥恰好屬於一個清單分組（DGRP）

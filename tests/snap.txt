@@ -158256,8 +158256,8 @@ Warfarin、sulfonylurea、phenytoin
 2026-11-15 v1.5：查藥組新增「抗藥」分頁（ESBL、AmpC、CRE、DTR P. aeruginosa、CRAB、S. maltophilia、MRSA、VRE、PRSP、厭氧菌、念珠菌、天生抗藥）：好發菌、台灣與院內盛行率、藥敏報告判讀、無效或不可靠的藥、改用方案（與標靶治療共用資料）。新增 cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam 劑量（依仿單）與台灣供應狀態；CRE、DTR P. aeruginosa、CRAB、S. maltophilia 標靶治療依 IDSA AMR 2026 改寫並並列 ESCMID 2022。「目前用藥調整」與「口服降階」合併為一頁（輸入只填一次）；抗菌譜的「MDR 速查」併入「抗藥」（打開即速查清單，點標題展開完整內容），「校正紀錄」移到出處頁。
 2026-11-24 v1.6：抗菌譜補齊：抗細菌矩陣新增 amoxicillin、amoxicillin-clavulanate、cephalexin、aztreonam、nitrofurantoin、minocycline 與 5 個新型 β-lactam（cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam），逐欄附依據，並加入比較表（含 ESBL、CRE 列）；抗黴菌矩陣新增 isavuconazole。Nitrofurantoin 只限膀胱炎，不列入多欄組合。DTR-PA、CRAB 欄位說明改依 IDSA 2026。Cefiderocol 健保 10.3.8（115/8/1）納入出處。口服 vancomycin、fidaxomicin 只作用於腸道（C. difficile），不放入矩陣。測試：靜態檢查、抗菌譜與比較組合模擬、文字快照比對、瀏覽器快速模式＋抗菌譜分頁完整點擊。
 2026-11-24 v1.7：新加入抗菌譜的藥補齊其他功能。修正：用藥調整把 CRE 的新型 β-lactam 判為無效（現在 ceftazidime-avibactam、cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam 不判無效，且「需更換」不首推台灣查無許可證的藥）；cefiderocol、aztreonam-avibactam 對 G(+)／厭氧菌、sulbactam-durlobactam 對 A. baumannii 以外的菌判無效；aztreonam 對 H. influenzae 原誤判無效（仿單適應菌）；aztreonam 遇 ESBL 判無效、amoxicillin-clavulanate 遇 ESBL 警示；meropenem／imipenem 升階方向改依 carbapenemase 型別。新增：交互作用（valproic acid 補 imipenem-relebactam、meropenem-vaborbactam；ganciclovir、warfarin、methotrexate、allopurinol、probenecid、metformin、制酸劑、isotretinoin、β-lactamase 誘導劑、尿液試紙）、11 個藥的肝功能（依仿單）、5 個新型 β-lactam 的懷孕說明、升階方向、cephalosporin 過敏時 aztreonam 的側鏈警示、PK/PD 表、藥物頁「標靶治療」出處（可跳抗藥卡）、MDR 危險因子「過去培養出 CRAB」、經驗性治療的 CRE／DTR-PA／CRAB 史依型別列方案（取自標靶治療）。測試：靜態、全模組組合模擬（新增 v17 不變式並做突變測試）、快照比對、瀏覽器。
+2026-12-13 v1.8.1：出處頁整理——資料來源依類別分組收合（點出處看完整引用）、已有新版的出處標「舊版」放在各組最後、加篩選框；使用說明收成一張條列卡，抗菌譜校正紀錄與較早版本紀錄改為收合。臨床內容未變。測試：靜態檢查、快照文字比對（內容相同，只多分組標題）、e2e 快速模式與出處頁。
 2026-12-13 v1.8（每季指引檢查）：發燒性嗜中性球低下高風險依 ECIL-10（2025）改寫——carbapenem 起始限敗血症／休克、ESBL 移生或感染史（無風險者 piperacillin-tazobactam 或 cefepime 首選，meropenem 列替代並並列 IDSA 2010 說法）；aminoglycoside 改為敗血症或休克時「可考慮」；glycopeptide 加藥條件與 IDSA 2010 並列；新增持續發燒、72–96 小時降階、停藥條件（IV ≥72 小時＋退燒 ≥48 小時，不論 ANC）、確定感染與 G(−) 菌血症療程；CRE／CRAB 史改列依型別方案。Histoplasma 重症依 IDSA 2026 共識。健保 10.5.4（imipenem-relebactam）、CLSI M100 2026（aztreonam-avibactam 判讀標準、Acinetobacter aminoglycoside 與 minocycline 推定）、FDA 新核准 tebipenem pivoxil、cefepime-zidebactam、淋病 zoliflodacin、gepotidacin 加註；ATS CAP 2025 加 IDSA 不背書聲明出處。測試：靜態檢查、全部組合模擬（新增 fn 模組 72 組，突變測試確認抓得到舊版）、快照差異逐條確認、情境審查 14 例、e2e 完整模式。
-80 kg 2 g、>120 kg 3 g IV。邊界值（80、120 kg）app 分別歸為 2 g。
 A. baumannii
 A. baumannii
 A. baumannii
@@ -158267,7 +158267,6 @@ A. baumannii
 AAAAI/ACAAI 2022
 AASLD 2021
 ACOG 717
-ACOG Committee Opinion No. 717: Sulfonamides, Nitrofurantoin, and Risk of Birth Defects. Obstet Gynecol 2017;130:e150-2.
 ACTIVE 2019
 AGA CDI 2026
 AGS Beers 2023
@@ -158283,14 +158282,8 @@ ATTACK 2023
 AUA BPS 2019
 AUA 輸精管結紮 2026
 AWMF S3 2025
-Aguilar-Guisado M, et al. Optimisation of empirical antimicrobial therapy in patients with haematological malignancies and febrile neutropenia (How Long study). Lancet Haematol 2017;4:e573-83.
-American Gastroenterological Association. Management of Clostridioides difficile Infection in Adults（2026-06-30）。依 Guideline Central 摘要核對：首次非猛爆型 fidaxomicin 優先、vancomycin 可接受；metronidazole 不用於非猛爆型；第一次復發 vancomycin 遞減或 fidaxomicin；第二次復發後糞便微菌叢治療。
-American Geriatrics Society 2023 Updated AGS Beers Criteria：nitrofurantoin 在 CrCl
-American Urological Association. Best Practice Statement: Urologic Procedures and Antimicrobial Prophylaxis (2019 update), Table V（Recommended antimicrobial prophylaxis for urologic procedures）。
-American Urological Association. Vasectomy: AUA Guideline (2026). Statement 7: Clinicians may forego peri-procedural antibiotics for patients undergoing vasectomy unless the patient is at high risk of infection（Expert Opinion）。
 Amikacin
 Amox-clav 仿單
-Amoxicillin capsules US Prescribing Information 第 7 節：probenecid、口服抗凝血劑（INR 上升）、allopurinol（皮疹增加）、口服避孕藥；無肝功能劑量調整。EMA PRAC（amoxicillin PSUSA 2022）：penicillin 可減少 methotrexate 排除、增加毒性。
 Amoxicillin 仿單
 AmpC 穩定
 AmpC 穩定
@@ -158309,38 +158302,21 @@ Ampicillin-sulbactam
 Ampicillin-sulbactam
 Ampicillin-sulbactam 仿單
 Anidulafungin
-Antimicrobial resistance among imipenem-non-susceptible Escherichia coli and Klebsiella pneumoniae isolates, with an emphasis on novel β-lactam/β-lactamase inhibitor combinations and tetracycline derivatives（TSAR 2020–2022）. J Microbiol Immunol Infect 2025。3,260 株 E. coli、1,457 株 K. pneumoniae 中，imipenem 不感受分別 0.9%、9.5%。
 Aspergillus flavus
 Aspergillus fumigatus
 Aspergillus terreus
-Augmentin（amoxicillin／clavulanate）US prescribing information：GFR
-Averbuch D, et al. European guidelines for empirical antibacterial therapy for febrile neutropenic patients in the era of growing resistance (ECIL-4). Haematologica 2013;98:1826-35.
-Avycaz US prescribing information, Table 3：CrCl 31–50 1.25 g q8h；16–30 0.94 g q12h；6–15 0.94 g q24h；≤5 0.94 g q48h；透析日於透析後。
-Aztreonam for Injection US prescribing information（Pfizer）：CrCl 10–30 首劑後減半；
 Aztreonam 仿單
 Aztreonam-avibactam 仿單
 B. fragilis 抗藥上升
 B. fragilis 產 β-lactamase
 BALANCE 2024
-BALANCE Investigators. Antibiotic Treatment for 7 versus 14 Days in Patients with Bloodstream Infections. N Engl J Med 2024 (doi:10.1056/NEJMoa2404991).
-Bactrim DS US prescribing information：CrCl >30 一般劑量；15–30 半量；
-Bennett JE, Dolin R, Blaser MJ. Mandell, Douglas, and Bennett's Principles and Practice of Infectious Diseases, 9th ed. Elsevier 2020.
-Berbari EF, et al. 2015 IDSA Clinical Practice Guidelines for the Diagnosis and Treatment of Native Vertebral Osteomyelitis in Adults. Clin Infect Dis 2015;61:e26-46.
-Bernard L, et al. Antibiotic Therapy for 6 or 12 Weeks for Prosthetic Joint Infection. N Engl J Med 2021;384:1991-2001.
 Bezlotoxumab 下市
-Biggins SW, et al. Diagnosis, Evaluation, and Management of Ascites, SBP and Hepatorenal Syndrome: 2021 Practice Guidance by AASLD. Hepatology 2021;74:1014-48.
-Bodilsen J, et al. ESCMID guidelines on diagnosis and treatment of brain abscess in children and adults. Clin Microbiol Infect 2024;30:66-89.
-Bratzler DW, et al. Clinical practice guidelines for antimicrobial prophylaxis in surgery. Am J Health Syst Pharm 2013;70:195-283.
 Britt 2015
-Britt NS, et al. Comparison of the effectiveness and safety of linezolid and daptomycin in vancomycin-resistant enterococcal bloodstream infection: a national cohort study of Veterans Affairs patients. Clin Infect Dis 2015;61:871-8。Linezolid 治療失敗較多（調整 RR 1.15），依同期社論（McKinnell & Arias, CID 2015;61:879-82）摘要。
 Bugs & Drugs
-Bugs & Drugs（Alberta Health Services），Enterococcus faecalis：ampicillin 感受不一定代表 piperacillin-tazobactam 感受；ampicillin 抗藥則可推定 piperacillin-tazobactam 抗藥。（CLSI M100 原文未讀到，請確認）
 CDC STI 2021
 CDC Vibrio 2024
-CDC. Clinical Overview of Vibriosis（2024 更新）：3rd-gen cephalosporin（如 ceftazidime）＋ doxycycline，並積極清創。
 CLSI 2023：amikacin 對 P. aeruginosa 的判讀標準只適用泌尿道來源
 CLSI 2023：gentamicin 不再是 P. aeruginosa 的治療選項（判讀標準已移除）
-CLSI AST News Update（June 2023）: M100-Ed33 updated aminoglycoside breakpoints for Enterobacterales and P. aeruginosa。Gentamicin 不再列為 P. aeruginosa 的建議治療選項，建議實驗室不報告或報 R。
 CLSI M100
 CLSI M100
 CLSI M100
@@ -158348,21 +158324,15 @@ CLSI M100 2023
 CLSI M100 2023
 CLSI M100 2023
 CLSI M100 2026
-CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing, 36th ed（2026-01）。新增 aztreonam-avibactam 腸道菌判讀標準（MIC S ≤4/4、I 8/4、R ≥16/4 µg/mL，與 FDA 認可值相同）；Acinetobacter：amikacin、gentamicin、tobramycin 判讀標準下修一個稀釋倍數，doxycycline、tetracycline 標準移除，doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受；sulbactam-durlobactam 報告層級移到 carbapenem 之後。依 CLSI 2025-06 會議紀錄、FDA STIC 頁面與二手摘要核對，M100 原文未讀。
-CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing（最新版），Appendix B：Intrinsic Resistance。
 CLSI M39
-CLSI M39 Analysis and Presentation of Cumulative Antimicrobial Susceptibility Test Data（5th ed）：只列入分析期間 ≥30 株的菌種，每位病人每期取第一株。依 Tran C, et al. Estimated Impact of Low Isolate Numbers on the Reliability of Cumulative Antibiogram Data. Microbiol Spectr 2023;11:e03939-22 引述。
 CRAB 多對 FQ 抗藥
 CRAB 多對 FQ 抗藥
 CRAB 多對 FQ 抗藥
-Cancidas（caspofungin）SmPC 4.2（UK eMC）：Child-Pugh 5–6 不需調整；7–9 首日 70 mg，之後 35 mg/day；>9 無臨床經驗。
 Caspofungin
 Caspofungin 仿單
-Cefazolin for Injection USP, US prescribing information, Table 5：CrCl 35–54 每 8 小時以上；11–34 半量 q12h；≤10 半量 q18–24h。透析與 CRRT 未列。
 Cefazolin 仿單
 Cefepime
 Cefepime
-Cefepime US prescribing information, Table 2：CrCl >60 正常；30–60、11–29、
 Cefepime 仿單
 Cefiderocol 仿單
 Ceftazidime
@@ -158381,36 +158351,22 @@ Ceftolozane-tazobactam 仿單（HABP／VABP）
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone
-Ceftriaxone US prescribing information 5.7：單純肝功能不全不需調整；合併肝與明顯腎功能不全時每日不超過 2 g 並密切監測。
 Ceftriaxone 仿單
 Cefuroxime 仿單
 Cephalexin 仿單
-Chang CC, et al. Global guideline for the diagnosis and management of cryptococcosis: an initiative of ECMM and ISHAM in cooperation with ASM. Lancet Infect Dis 2024（2024-02）。高所得地區腦膜炎誘導：liposomal AmB 3–4 mg/kg/day ＋ flucytosine 25 mg/kg q6h。
-Changing epidemiology and antimicrobial resistance of bacteria causing bacteremia in Taiwan: 2002–2020. Microbiol Spectr 2024（TSAR，29 家醫院 14,539 株）。E. coli、K. pneumoniae 的 3rd-gen ceph 與 FQ 不感受明顯上升，carbapenem 不感受上升但幅度較小；MRSA 整體 51.2%；E. faecium vancomycin 抗藥由 2004 年 10.0% 升至 2020 年 47.7%。
-Chehab MA, et al. Adult and Pediatric Antibiotic Prophylaxis during Vascular and IR Procedures: A Society of Interventional Radiology Practice Parameter Update Endorsed by CIRSE and CAIR. J Vasc Interv Radiol 2018;29(11):1483-1501（網站最後更新 2024-01）。泌尿：經皮腎造廔置放與更換（IIb，C-LD／C-EO）。
 Chua 2023
-Chua KYL, et al. Antimicrobial resistance and its detection in Staphylococcus saprophyticus urinary isolates. Pathology 2023;55(7)。302 株尿液分離株：TMP-SMX 感受 98%、nitrofurantoin 100%、ciprofloxacin 100%；mecA 陽性（methicillin 抗藥）5.6%；VITEK2 判讀 methicillin 抗藥特異性差。
-Cipro US prescribing information, Table 4：CrCl 30–50 250–500 mg q12h；5–29 250–500 mg q18h；血液或腹膜透析 250–500 mg q24h（透析後）。
 Ciprofloxacin
 Ciprofloxacin
 Ciprofloxacin
 Ciprofloxacin
 Ciprofloxacin 仿單
 Clindamycin
-Copaescu AM, et al. Efficacy of a Clinical Decision Rule to Enable Direct Oral Challenge in Patients With Low-Risk Penicillin Allergy: The PALACE Randomized Clinical Trial. JAMA Intern Med 2023（PMID 37459086）。門診過敏科成人、PEN-FAST
-Cornely OA, et al. Global guideline for the diagnosis and management of candidiasis: an initiative of ECMM in cooperation with ISHAM and ASM. Lancet Infect Dis 2025.
-Cornely OA, et al. Global guideline for the diagnosis and management of mucormycosis. Lancet Infect Dis 2019;19:e405-21.
-Cresemba（isavuconazole）SmPC 4.2（2025-07）：Child-Pugh A、B 不需調整；Child-Pugh C 未研究，除非效益大於風險否則不建議。
 Cryptococcus neoformans
 Cryptococcus neoformans
 Cryptococcus neoformans
-Cubicin RF US prescribing information：CrCl ≥30 不調整；
 DATIPO 2021
 Daptomycin 仿單
-Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948-4042.
-Diflucan US prescribing information：負荷劑量不減；CrCl >50 100%；≤50（未透析）50%；血液透析每次透析後給 100%。
 Drekonja 2021
-Drekonja DM, et al. Effect of 7 vs 14 Days of Antibiotic Therapy on Resolution of Symptoms Among Afebrile Men With UTI. JAMA 2021;326:324-31.
 E. faecalis
 E. faecalis
 E. faecalis
@@ -158425,7 +158381,6 @@ E. faecium 多對 ampicillin 抗藥
 E. faecium 多對 ampicillin／penicillin 抗藥
 E. faecium 多抗藥
 EAU 2026
-EAU Guidelines on Urological Infections, 2026 edition（2025 版的有限更新：膀胱炎診斷與治療、新增真菌 UTI 章節、攝護腺切片預防、劑量檢視）。本版依 EAU Pocket Guidelines 2026 與 Summary of Changes 核對（uroweb.org）；前列腺炎、副睪炎、阻塞處理章節 2026 未列為修改。Urosepsis 章節更新預計 2027。
 ECIL-10 2025
 ECIL-4
 ECMM Candida 2025
@@ -158438,31 +158393,20 @@ ESCMID MDR-GNB 2022
 ESCMID 腦膜炎 2016
 ESCMID 腦膿瘍 2024
 ESCMID-ECMM-ERS Aspergillus 2017
-EUCAST Expected Resistant Phenotypes v1.2（2023-01-13）。≥90% 菌株抗藥即列為預期抗藥（例如 K. pneumoniae 對 ampicillin），不需測藥敏、可直接報 R。
 EUCAST 預期抗藥表現型 v1.2
 Echinocandin 對 Cryptococcus 無效
 Echinocandin 對 Cryptococcus 無效
 Echinocandin 對 Cryptococcus 無效
-Emblaveo UK SmPC（2026-05-28 更新）。CrCl >50：首劑 2 g/0.67 g，之後 1.5 g/0.5 g q6h（輸注 3 h）；>30–50：首劑 2 g/0.67 g，之後 0.75 g/0.25 g q6h；>15–30：首劑 1.35 g/0.45 g，之後 0.675 g/0.225 g q8h；≤15 且 HD：首劑 1 g/0.33 g，之後 0.675 g/0.225 g q12h（透析後）；≤15 未透析不建議；CRRT 劑量高於 HD。FDA 2025-02 核准（cIAI）。台灣：查無許可證資料，請確認。
-Empirical and targeted antimicrobial therapy in patients with febrile neutropenia and haematological malignancy or after haematopoietic cell transplantation: recommendations from the 10th European Conference on Infections in Leukaemia. Lancet Infect Dis 2025（online 2025-11-26；doi 10.1016/S1473-3099(25)00619-X）。對象：血液惡性腫瘤或造血幹細胞移植病人。本版依 ECIL 官網 bacterial group final recommendations（2024-09 簡報）核對；Lancet 全文未讀，與期刊版若有差異請以原文確認。
 Enterococcus 對 cephalosporin 天生抗藥
 Ertapenem
 Ertapenem
 Ertapenem
 Ertapenem 仿單
-Evans L, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49:e1063-143.
-FDA 2025-12 核准口服 zoliflodacin 與 gepotidacin 治療單純泌尿生殖道淋病（依 NYC DOHMH 2026-04-13 致醫師函）。CDC STI 2021 指引尚未納入。台灣未上市。
-FDA 2026 年中（2026-05-30／06-01 公告）核准 Zaynich（cefepime-zidebactam）IV：成人 cUTI（含腎盂腎炎），菌種 E. coli、K. pneumoniae、P. mirabilis、E. cloacae complex、P. aeruginosa。ENHANCE-1 phase 3：合併臨床與微生物反應 89% vs meropenem 68.4%。台灣未上市。
-FDA 2026-06-17 核准 Utebzi（tebipenem pivoxil）口服錠：成人 cUTI（含腎盂腎炎），限沒有其他口服選擇者；菌種 E. coli、K. pneumoniae、E. cloacae complex、K. oxytoca 等。PIVOT-PO phase 3（1,690 例，對 IV imipenem-cilastatin 不劣）。含 pivalate，不可超過建議療程（carnitine 缺乏）。台灣未上市。
 FDA 淋病新藥 2025
-FETROJA（cefiderocol）US Prescribing Information；EU Fetcroja SmPC。CrCl 60–119：2 g q8h（輸注 3 h）；≥120：2 g q6h；30–59：1.5 g q8h；15–29：1 g q8h；
 Fluconazole 仿單
 Foolad 2018
-Foolad F, Taylor BD, Shelburne SA, Arias CA, Aitken SL. Association of daptomycin dosing regimen and mortality in patients with VRE bacteraemia: a review. J Antimicrob Chemother 2018;73:2277-83。結論：VRE 菌血症以 daptomycin 為優先；≥9 mg/kg 與較低 14 天死亡率相關（Chuang 2017 調整 OR 0.09，回溯性）。
-Fortaz US prescribing information, Table 4：CrCl 31–50 1 g q12h；16–30 1 g q24h；6–15 500 mg q24h；
 Fosfomycin trometamol
 Fosfomycin trometamol
-Freifeld AG, et al. Clinical Practice Guideline for the Use of Antimicrobial Agents in Neutropenic Patients with Cancer: 2010 Update by IDSA. Clin Infect Dis 2011;52:e56-93.
 Fusarium
 Fusarium
 GAS 多感受；台灣肺炎鏈球菌抗藥高
@@ -158479,21 +158423,9 @@ GNB
 GNB
 Gentamicin
 Gjika 2019
-Gjika E, et al. Two weeks versus four weeks of antibiotic therapy after surgical drainage for native joint bacterial arthritis: a prospective, randomised, non-inferiority trial. Ann Rheum Dis 2019;78:1114-21.
-Gomi H, et al. Tokyo Guidelines 2018: antimicrobial therapy for acute cholangitis and cholecystitis. J Hepatobiliary Pancreat Sci 2018;25:3-16.
-Gupta K, et al. International Clinical Practice Guidelines for the Treatment of Acute Uncomplicated Cystitis and Pyelonephritis in Women. Clin Infect Dis 2011;52:e103-20.
 Hamada 2022
-Hamada Y, et al. PK/PD Analysis and Dose Optimization of Cefmetazole and Flomoxef against ESBL-Producing Enterobacterales in Invasive UTI Considering Renal Function. Antibiotics 2022;11:456.
 Hamilton HHS
-Hamilton Health Sciences ID Handbook: Aminoglycoside Dosing（© 2020）。院內規範，請以原文確認：每日一次 5–7 mg/kg（amikacin 15 mg/kg，濃度先 ÷2 再標 Hartford nomogram）；傳統分次劑量與 peak／trough 目標；透析劑量與透析前濃度目標。
-Harris PNA, et al. Effect of Piperacillin-Tazobactam vs Meropenem on 30-Day Mortality for Patients With E coli or Klebsiella pneumoniae Bloodstream Infection and Ceftriaxone Resistance: A Randomized Clinical Trial. JAMA 2018;320:984-94。30 天死亡率 12.3% vs 3.7%。
-Hooton TM, et al. Diagnosis, Prevention, and Treatment of Catheter-Associated UTI in Adults. Clin Infect Dis 2010;50:625-63.
 How Long 2017
-Hsueh PR, et al. High prevalence of macrolide- and β-lactam-resistant S. pneumoniae in Taiwan: SMART program. Antimicrob Agents Chemother 2003;47:2145-51.
-IDSA 2024 Clinical Practice Guideline Update on Complicated Intra-abdominal Infections: Part 1（風險評估、影像、微生物檢查）。Clin Infect Dis 2024;79(Suppl 3)。抗生素選擇部分尚未發布。
-IDSA 2025 Clinical Practice Guideline Update on Histoplasmosis（Part 1：histoplasmoma、輕中度急性肺部感染）。Clin Infect Dis 2025。免疫正常的輕度急性肺部感染不常規治療；中度可治療或觀察；需治療時 itraconazole 首選並監測濃度。重症見 HISTO26（2026 共識）。
-IDSA 2026 Guidance on the Treatment of Gram-Negative Infections: What Is New and What Should Change at the Bedside? Infect Dis Rep 2026;18(6):127；IDSA 網站 Notable Updates；Guideline Central 摘要。用來核對 IDSA AMR 2026 全文讀不到的段落：KPC 以 meropenem-vaborbactam 略優先，其次 ceftazidime-avibactam、imipenem-relebactam（治療中抗藥：CZA 約 10%，另兩者
-IDSA 2026 consensus statement on the initial antifungal treatment of severe histoplasmosis（嚴重急性肺部與瀰漫性）in adults, children, and pregnant people. Clin Infect Dis 2026（doi 10.1093/cid/ciag632；2026-09-16 刊出）。專家共識（非 GRADE，同意 >75%）：liposomal AmB 3 mg/kg/day 首選，CNS 5 mg/kg/day 誘導 4–6 週；非 CNS 誘導期傳統 7–14 天，臨床改善或毒性時可縮短；改 itraconazole（傳統劑型 200 mg tid ×3 天後 q12h；SUBA 130 mg tid ×3 天後 qd–bid），所有病人 1–2 週測隨機濃度，目標 1–4 mg/L；第一孕期避免 azole。本版依二手摘要（Afya 2026-12-02）核對，原文未讀，請以原文確認；重症定義、AmB 替代劑型與總療程未核對。
 IDSA 2026 摘要
 IDSA AMR 2024
 IDSA AMR 2026
@@ -158534,24 +158466,19 @@ IDSA PJI 2013
 IDSA SSTI 2014
 IDSA cIAI 2024（Part 1）
 IDSA cUTI 2025
-IDSA cUTI 2025 只處理經驗性用藥（未針對 Enterococcus、S. aureus、S. saprophyticus 給建議），IDSA AMR 2026 只涵蓋 G(−) 抗藥菌，IDSA MRSA 2011 未涵蓋泌尿道感染。此選項依同一行其他出處（原始研究、綜論、教科書）與仿單。
 IDSA 脊椎骨髓炎 2015
 IDSA 腦膜炎 2004
 IDSA 院內腦膜炎 2017
 IDSA/ATS HAP/VAP 2016
 IDSA/ESCMID 2010
-IDSA/ESCMID 2026 Guidance: Staphylococcus aureus Bacteremia — Risk Stratification, Diagnostic Evaluation, and Management of Adults and Children。依 Guideline Central 摘要核對：48 小時抽 ≥2 套追蹤血培養、之後每 24–48 小時至轉陰；所有成人 TTE；有增加風險特徵者 TEE；增加風險且病灶不明做全身影像；評估後無深部病灶 14 天。口服降階、用藥選擇部分未核對。
 IDSA/ESCMID SAB 2026
 IDSA/SHEA CDI 2021
 IWGDF/IDSA 2023
-Imipenem and Cilastatin for Injection, US prescribing information, Table 3（依 CrCl 劑量）。
 Imipenem 仿單
 Imipenem-cilastatin
 Imipenem-cilastatin
 Imipenem-cilastatin
 Imipenem-relebactam 仿單
-Infectious Diseases Society of America. 2025 Guideline on Management and Treatment of Complicated Urinary Tract Infections. Clin Infect Dis, published July 17, 2025.
-Invanz US prescribing information：CrCl ≤30 500 mg q24h；透析前 6 小時內給藥者，透析後補 150 mg。
 Isavuconazole 仿單
 Itraconazole
 Itraconazole
@@ -158561,37 +158488,19 @@ Itraconazole 對 Fusarium 多無效
 Itraconazole 為麴菌症替代藥
 Itraconazole 為麴菌症替代藥
 Itraconazole 為麴菌症替代藥
-Iversen K, et al. Partial Oral versus Intravenous Antibiotic Treatment of Endocarditis. N Engl J Med 2019;380:415-24.
-Johnson S, et al. Clinical Practice Guideline by IDSA and SHEA: 2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults. Clin Infect Dis 2021;73:e1029-44.
-Jones BE, et al. Diagnosis and Management of Community-acquired Pneumonia. An Official ATS Clinical Practice Guideline. Am J Respir Crit Care Med 2025（IDSA 未背書此更新）.
-Kaasch AJ, et al. Efficacy and safety of an early oral switch in low-risk Staphylococcus aureus bloodstream infection (SABATO). Lancet Infect Dis 2024 (PMID 38244557).
-Kalil AC, et al. Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines by IDSA and ATS. Clin Infect Dis 2016;63:e61-111.
-Kaye KS, et al. Efficacy and safety of sulbactam–durlobactam versus colistin for the treatment of patients with serious infections caused by Acinetobacter baumannii–calcoaceticus complex (ATTACK): a multicentre, randomised, active-controlled, phase 3, non-inferiority clinical trial. Lancet Infect Dis 2023;23:1072-84。CRAB 28 天死亡率 19%（12/63）vs colistin 32%（20/62）；腎毒性 13% vs 38%（兩組皆合併 imipenem）。
-Keflex（cephalexin）US prescribing information, Table 1：CrCl ≥60 不調整；30–59 每日上限 1 g；15–29 250 mg q8–12h；5–14 250 mg q24h；1–4 250 mg q48–60h；透析資料不足。
-Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol 2022;150:1333-93.
-Klebsiella meningitis in Taiwan: an overview. Epidemiol Infect（Cambridge）。
-Klompas M, et al. Infectious Diseases Society of America (IDSA) Position Statement: Why IDSA Did Not Endorse the Community-Acquired Pneumonia Guidelines 2025 Update. Clin Infect Dis 2025（online 2025-12-04；doi 10.1093/cid/ciaf625）。IDSA 同意 10 項建議中的 8 項；不背書的原因是呼吸道病毒檢驗陽性時仍建議給抗生素的部分，認為缺乏證據。
-Kullberg BJ, et al. Isavuconazole versus caspofungin in the treatment of candidemia and other invasive Candida infections: the ACTIVE trial. Clin Infect Dis 2019;68:1981–9。主要終點（IV 結束時整體反應）isavuconazole 60.3% vs caspofungin 71.1%，未達不劣性。
-Levaquin US prescribing information：CrCl ≥50 不調整；750 mg 方案 20–49 q48h、10–19 與 HD／CAPD 首劑 750 mg 後 500 mg q48h；500 mg 方案 20–49 首劑後 250 mg q24h、10–19 與 HD／CAPD 250 mg q48h。
 Levofloxacin
 Levofloxacin
 Levofloxacin
 Levofloxacin 750 mg 為呼吸道 FQ
 Levofloxacin 仿單
-Li HK, et al. Oral versus Intravenous Antibiotics for Bone and Joint Infection. N Engl J Med 2019;380:425-36.
-Liu C, et al. Clinical Practice Guidelines by IDSA for the Treatment of MRSA Infections. Clin Infect Dis 2011;52:e18-55.
-Liu CY, et al. Increasing trends in antimicrobial resistance among clinically important anaerobes and Bacteroides fragilis isolates causing nosocomial infections: emerging resistance to carbapenems. Antimicrob Agents Chemother 2008;52:3161-8（台大醫院）。2006 年菌血症 B. fragilis：imipenem／meropenem 不感受 7%／12%，moxifloxacin 感受 90%；ampicillin-sulbactam、cefmetazole、clindamycin 感受率逐年下降。
 MERINO 2018
-MINOCIN（minocycline）US Prescribing Information：肝毒性（肝功能不全者謹慎）；交互作用：抗凝血劑、penicillin、含 Al／Ca／Mg 制酸劑與鐵劑、isotretinoin（假性腦瘤）、口服避孕藥、ergot；懷孕可能傷害胎兒。
 MRSA
 MRSA 只作合併用藥（IV 劑型）；口服劑型僅用於膀胱炎
-MSD Manual Professional, Monobactams（2024）。Aztreonam 與其他 β-lactam 交叉過敏少見，但與 ceftazidime、cefiderocol 的 R1 側鏈相似。
 MSD Manual：Monobactam
 MSSA
 MSSA
 MSSA
 MSSA
-Macrobid（nitrofurantoin monohydrate／macrocrystals）US prescribing information：無尿、少尿或明顯腎功能不全（CrCl
 Mandell 9th
 Mandell 9th
 Mandell 9th
@@ -158608,36 +158517,25 @@ Mandell 9th
 Mandell 9th
 Mandell 9th
 Mason 2023
-Mason CY, Sobti A, Goodman AL. Staphylococcus aureus bacteriuria: implications and management. JAC Antimicrob Resist 2023（doi 10.1093/jacamr/dlac123）。無症狀者不治療（孕婦、泌尿道器械前例外）；全身不適（發燒、發炎指數上升、急性入院）時抽血液培養，閾值宜低；用藥依藥敏。
 Matzke 1984
-Matzke GR, et al. Pharmacokinetics of vancomycin in patients with various degrees of renal function. Antimicrob Agents Chemother 1984;25:433-7.
 Melioidosis NEJM
-Merck 於 2025 年初將 bezlotoxumab（ZINPLAVA）自全球市場撤出。
-Mermel LA, et al. Clinical Practice Guidelines for the Diagnosis and Management of Intravascular Catheter-Related Infection: 2009 Update by IDSA. Clin Infect Dis 2009;49:1-45.
 Meropenem
 Meropenem
-Meropenem US prescribing information, Table 1：CrCl >50 q8h；26–50 原劑量 q12h；10–25 半量 q12h；
 Meropenem 仿單
 Meropenem-vaborbactam 仿單
-Metlay JP, et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia. Am J Respir Crit Care Med 2019;200:e45-67.
-Metronidazole Tablets USP US label（2021，FDA）：Child-Pugh A、B 不需調整但監測不良反應；Child-Pugh C 劑量減 50%。IV 劑型仿單未另行核對。
 Metronidazole 仿單
 Micafungin
-Micafungin for injection US label 8.6：中度（Child-Pugh 7–9）、重度（10–12）肝功能不全不需調整。
 Micafungin 仿單
 Minocycline 仿單
 Molton 2020
-Molton JS, et al. Oral vs Intravenous Antibiotics for Patients With Klebsiella pneumoniae Liver Abscess: A Randomized, Controlled Noninferiority Study. Clin Infect Dis 2020;71:952-9.
 Moxifloxacin
 Moxifloxacin
 Moxifloxacin
 Moxifloxacin
 Moxifloxacin
 Nicolau 1995
-Nicolau DP, et al. Experience with a once-daily aminoglycoside program administered to 2,184 adult patients. Antimicrob Agents Chemother 1995;39:650-5.
 Nitrofurantoin 仿單
 OVIVA 2019
-Osmon DR, et al. Diagnosis and Management of Prosthetic Joint Infection: Clinical Practice Guidelines by IDSA. Clin Infect Dis 2013;56:e1-25.
 P. aeruginosa
 P. aeruginosa
 P. aeruginosa
@@ -158645,30 +158543,17 @@ P. aeruginosa
 PALACE 2023
 PEN-FAST 2020
 POET 2019
-Pappas PG, et al. Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by IDSA. Clin Infect Dis 2016;62:e1-50.
 Parente 2018
-Parente DM, et al. The Clinical Utility of MRSA Nasal Screening to Rule Out MRSA Pneumonia: A Diagnostic Meta-analysis. Clin Infect Dis 2018;67:1-7.
-Patterson TF, et al. Practice Guidelines for the Diagnosis and Management of Aspergillosis: 2016 Update by IDSA. Clin Infect Dis 2016;63:e1-60.
-Paul M, et al. ESCMID guidelines for the treatment of infections caused by multidrug-resistant Gram-negative bacilli (endorsed by ESICM). Clin Microbiol Infect 2022;28:521-47。2025 年起改版中（查證時尚未發表），本 app 依 2022 版。3GCephRE：菌血症重症用 carbapenem（Strong／moderate）；無休克可用 ertapenem（Conditional／moderate）；低風險非重症可用 piperacillin-tazobactam、amoxicillin-clavulanate、quinolone（Conditional／moderate）；cUTI 無休克用 aminoglycoside（Conditional／moderate）或 IV fosfomycin（Strong／high）；不建議 tigecycline（Strong against）、cephamycin 與 cefepime（Conditional against）。CRE：重症用 ceftazidime-avibactam 或 meropenem-vaborbactam（Conditional；MEV moderate、CZA low）；MBL 或對新藥抗藥用 cefiderocol（Conditional／low）或 aztreonam ＋ ceftazidime-avibactam（Conditional／moderate）；imipenem-relebactam 無建議；新藥感受時不建議合併治療（Strong against）。CRPA：重症用 ceftolozane-tazobactam（Conditional／very low）。CRAB：sulbactam 感受的 HAP／VAP 用 ampicillin-sulbactam（Conditional／low）；不建議 cefiderocol（Conditional against／low）；不建議 polymyxin ＋ meropenem 或 ＋ rifampin（Strong against）；重症用兩個體外有效藥（Conditional／very low）。
 Penicillin G
 Penicillin G
 Penicillin G 仿單
-Perfect JR, et al. Clinical Practice Guidelines for the Management of Cryptococcal Disease: 2010 Update by IDSA. Clin Infect Dis 2010;50:291-322.
-Perioperative and Peri-Interventional Antibiotic Prophylaxis in Urology: Key Recommendations from the German AWMF S3 Guideline, compared with EAU 2025. Urol Int 2025 (doi:10.1159/000550029).
-Pfizerpen（penicillin G potassium）US prescribing information：只有重度腎功能不全需調整；尿毒症 CrCl >10：足量負荷後半量 q4–5h；CrCl
 Piperacillin-tazobactam
 Piperacillin-tazobactam
 Piperacillin-tazobactam
 Piperacillin-tazobactam 仿單
 Polymyxin 共識 2019
-Posaconazole delayed-release tablets US label：Child-Pugh A、B、C 不需調整（未專門研究）；口服懸液劑無肝功能劑量建議。
 Posaconazole 仿單
-Prescott HC, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026. Crit Care Med 2026（2026-03-23；doi 10.1097/CCM.0000000000007089）。依 Executive Summary 摘要核對：休克 1 小時內給藥；可能 sepsis 無休克在 3 小時內（與 2021 相同）；負荷劑量後延長輸注 β-lactam 升為 Strong；有微生物結果後降階升為 Strong；無危險因子不常規涵蓋厭氧菌；不建議常規經驗性抗黴菌。
 Pugh 1973
-Pugh RN, et al. Transection of the oesophagus for bleeding oesophageal varices. Br J Surg 1973;60:646-9（Child-Pugh 分級：bilirubin、albumin、INR／PT、腹水、肝腦病變各 1–3 分；5–6 A、7–9 B、10–15 C）。
-RECARBRIO US Prescribing Information。CrCl ≥90：1.25 g q6h（輸注 30 min）；60–89：1 g；30–59：0.75 g；15–29 或 HD：0.5 g q6h（透析後）；
-Resistance rates of non-albicans Candida infections in Taiwan after the revision of 2012 CLSI breakpoints. Infect Drug Resist 2019;12:235-40（5 家醫學中心，2011–2014）。C. tropicalis 占 42.4%，fluconazole 不感受 36.3%；C. glabrata fluconazole SDD 94.4%、R 5.6%；echinocandin 中 micafungin、anidulafungin 感受率仍高。
-Rybak MJ, et al. Therapeutic monitoring of vancomycin for serious MRSA infections: revised consensus guideline (ASHP/IDSA/PIDS/SIDP). Am J Health Syst Pharm 2020;77:835-64.
 S. aureus 只作合併用藥（IV 劑型）；口服劑型僅用於膀胱炎
 SABATO 2024
 SIR 2018
@@ -158677,14 +158562,8 @@ SIS/IDSA cIAI 2010
 SSC 2021
 SSC 2026
 STOP-IT 2015
-Sawyer RG, et al. Trial of Short-Course Antimicrobial Therapy for Intraabdominal Infection. N Engl J Med 2015;372:1996-2005.
-Senneville É, et al. IWGDF/IDSA Guidelines on the Diagnosis and Treatment of Diabetes-related Foot Infections (IWGDF/IDSA 2023). Clin Infect Dis 2023.
 Siu 2012
-Siu LK, et al. Klebsiella pneumoniae liver abscess: a new invasive syndrome. Lancet Infect Dis 2012;12:881-7.
-Solomkin JS, et al. Diagnosis and Management of Complicated Intra-abdominal Infection in Adults and Children: Guidelines by SIS and IDSA. Clin Infect Dis 2010;50:133-64.
 Stanford AG 2021
-Stanford Health Care Aminoglycoside Dosing Guideline（rev. 06/2021）。院內規範，請以原文確認：Hartford 7 mg/kg、Urban-Craig 5 mg/kg（amikacin 15 mg/kg）；兩點濃度藥動公式；協同劑量；HD／CRRT 劑量。
-Stevens DL, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update. Clin Infect Dis 2014;59:e10-52.
 Strep
 Strep
 Strep
@@ -158692,7 +158571,6 @@ Strep
 Strep
 Sulbactam-durlobactam 仿單
 Sulbactam/cefoperazone 仿單
-Sulbactam/cefoperazone（Pfizer）仿單：成人劑量、sulbactam 每日上限 4 g、腎功能調整。
 TMP-SMX 仿單
 TSAR CRE 2020–2022
 TSAR 國衛院
@@ -158704,51 +158582,19 @@ TSAR 國衛院
 TSAR 國衛院
 TSAR 國衛院
 TSAR 菌血症 2002–2020
-Taiwan Surveillance of Antimicrobial Resistance (TSAR). Antimicrobial Non-Susceptibility of E. coli from Outpatients and ER Patients in Taiwan. PLoS One 2015;10:e0144103.
 Talan 2016
-Talan DA, et al. Trimethoprim-Sulfamethoxazole versus Placebo for Uncomplicated Skin Abscess. N Engl J Med 2016;374:823-32.
-Tamma PD, Bonomo RA, Heil EL, Justo JA, Satlin MJ, Mathers AJ. IDSA 2026 Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections. Clin Infect Dis 2026（2026-07-30 上線；doi 10.1093/cid/ciag481），取代 2024 版。ESBL、AmpC、CRE 泌尿道感染依原文核對；DTR P. aeruginosa、CRAB、S. maltophilia 因網頁全文截斷，依 IDSA 與 Guideline Central 更新摘要核對，請以原文確認。
-Tamma PD, et al. Infectious Diseases Society of America 2024 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections. Clin Infect Dis 2024（已由 2026 版取代，僅用於標示舊版說法）。
-Taplitz RA, et al. Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: ASCO and IDSA Clinical Practice Guideline Update. J Clin Oncol 2018;36:1443-53.
-Targocid (teicoplanin) Summary of Product Characteristics（EMA Article 30 統一仿單；UK eMC）。
 Teicoplanin 仿單
-Teng LJ, et al. High Incidence of Cefoxitin and Clindamycin Resistance among Anaerobes in Taiwan. Antimicrob Agents Chemother 2002;46:2908-13。B. fragilis clindamycin 抗藥 33%；非 fragilis 的 B. fragilis group clindamycin 50–70%、cefoxitin 31–65%；meropenem 抗藥
-The Surgical Infection Society Guidelines on the Management of Intra-Abdominal Infection: 2024 Update. Surg Infect 2024（doi 10.1089/sur.2024.137）。全文未能取得，抗生素建議內容請確認。
-Tigecycline US prescribing information：Child-Pugh A、B 不需調整；Child-Pugh C 首劑 100 mg，之後 25 mg q12h，謹慎使用並監測療效。
 Tigecycline 仿單
 Tokyo Guidelines 2018
-Torres A, et al. International ERS/ESICM/ESCMID/ALAT guidelines for the management of HAP and VAP. Eur Respir J 2017;50:1700582.
-Trubiano JA, et al. Development and Validation of a Penicillin Allergy Clinical Decision Rule. JAMA Intern Med 2020（PMID 32176248）。F：≤5 年 2 分；A/S：過敏性休克／血管性水腫或 SCAR 2 分；T：需要治療 1 分。
-Tsai YT, et al. The first invasive Candida auris infection in Taiwan. Emerg Microbes Infect 2022;11:1867-75。2018 年首例（傷口）、2022 年首例念珠菌血症（越南住院後），皆 South Asian clade，對 fluconazole、amphotericin B、echinocandin 感受。
-Tsuji BT, et al. International Consensus Guidelines for the Optimal Use of the Polymyxins. Pharmacotherapy 2019;39:10-39.
-Tunkel AR, et al. 2017 IDSA Clinical Practice Guidelines for Healthcare-Associated Ventriculitis and Meningitis. Clin Infect Dis 2017;64:e34-65.
-Tunkel AR, et al. Practice Guidelines for the Management of Bacterial Meningitis. Clin Infect Dis 2004;39:1267-84.
 UCSF IDMP
-UCSF Infectious Diseases Management Program: Adult Antimicrobial Dosing（aminoglycoside）。院內規範，請以原文確認：傳統分次 1.6 mg/kg q8h（CrCl >60）、peak 5–8、trough
-Ullmann AJ, et al. Diagnosis and management of Aspergillus diseases: executive summary of the 2017 ESCMID-ECMM-ERS guideline. Clin Microbiol Infect 2018;24 Suppl 1:e1–e38。肺部侵襲性麴菌症第一線：isavuconazole、voriconazole 為首選，liposomal AmB 為中度支持。
-Unasyn US prescribing information, Table 3：CrCl ≥30 1.5–3 g q6–8h；15–29 q12h；5–14 q24h。
 Utebzi 核准 2026
-VABOMERE US Prescribing Information（2024-12 修訂）。eGFR ≥50：4 g（2 g/2 g）q8h（輸注 3 h）；30–49：2 g q8h；15–29：2 g q12h；
-VFEND（voriconazole）SmPC：Child-Pugh A、B 負荷劑量不變、維持劑量減半；Child-Pugh C 未研究，效益大於風險才用並監測毒性。
 Vancomycin 共識 2020
 Voriconazole
 Voriconazole 仿單
 Voriconazole 為 Fusarium 首選之一
-Wheat LJ, et al. Clinical Practice Guidelines for the Management of Patients with Histoplasmosis: 2007 Update by IDSA. Clin Infect Dis 2007;45:807-25.
-Wiersinga WJ, Currie BJ, Peacock SJ. Melioidosis. N Engl J Med 2012;367:1035-44.
 Wingler 2021
-Wingler MJ, et al. Linezolid for the Treatment of Urinary Tract Infections Caused by Vancomycin-Resistant Enterococci. Pharmacy (Basel) 2021;9:175。單中心 45 例（linezolid 33 例，皆 ampicillin 抗藥 E. faecium）：微生物清除 100%，臨床治癒與其他藥物無顯著差異；樣本小。
-Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep 2021;70(4).
-XACDURO US Prescribing Information（2023）。每劑 sulbactam 1 g ＋ durlobactam 1 g，輸注 3 h：CrCl ≥130 q4h；45–129 q6h；30–44 q8h；15–29 q12h；
 Yahav 2019
-Yahav D, et al. Seven Versus 14 Days of Antibiotic Therapy for Uncomplicated Gram-negative Bacteremia. Clin Infect Dis 2019;69:1091-8.
-ZERBAXA US Prescribing Information：HABP／VABP CrCl >50：3 g q8h（輸注 1 h）；30–50：1.5 g q8h；15–29：750 mg q8h；ESRD 接受 HD：首劑 2.25 g，之後 450 mg q8h（透析日於透析後盡早給）。
 Zaynich 核准 2026
-Zerbaxa US prescribing information, Table 3：cIAI／cUTI CrCl 30–50 750 mg、15–29 375 mg、HD 750 mg 首劑後 150 mg（皆 q8h）；HABP／VABP 加倍；CrCl
-Zevtera (ceftobiprole medocaril) SmPC, UK eMC.
-Zinacef SmPC（UK eMC）：CrCl >20 不減量；10–20 750 mg bid；
-Zosyn US prescribing information, Table 1：院內肺炎 CrCl >40 4.5 g q6h；20–40 3.375 g q6h；
-van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacterial meningitis. Clin Microbiol Infect 2016;22 Suppl 3:S37-62.
 ± → +
 ± → +
 ± → +
@@ -158767,6 +158613,11 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 ± → −
 ± → −
 ± → −
+→ CLSI M100 2026
+→ ECIL-10 2025
+→ IDSA AMR 2026
+→ IDSA Histoplasma 2025／2026
+→ SSC 2026
 − → +
 − → ±
 − → ±
@@ -158776,11 +158627,12 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 主要 anti-pseudomonal 藥物
 主要 anti-pseudomonal 藥物
 仿單
+仿單
 使用說明
 健保 10.3.8
 健保 10.5.4
-全民健康保險藥品給付規定 10.3.8 Cefiderocol（如 Fetroja），115/8/1 生效：限 18 歲以上、對 cefiderocol 具感受性之多重抗藥性革蘭氏陰性菌所致 (1) 複雜性泌尿道感染（含腎盂腎炎）、(2) HABP／VABP、(3) 其他高度懷疑或證實為多重抗藥性革蘭氏陰性菌感染。需經感染科專科醫師會診確認後使用，申報檢附會診紀錄；每使用滿 7 天需再會診，療程原則不超過 14 天，延長需感染科再次會診認可。
-全民健康保險藥品給付規定 10.5.4 Imipenem＋cilastatin＋relebactam（如 Recarbrio），114/1/1 生效：治療 18 歲以上成人，對 carbapenem 抗藥且對 imipenem/cilastatin/relebactam 感受之致病菌引起的 (1) 複雜性腹腔內感染、(2) 複雜性泌尿道感染、(3) 院內感染型肺炎。需經會診感染科醫師同意後使用，申報時檢附會診紀錄及相關病歷。
+健保給付規定
+劑量、TDM、過敏與特殊族群
 劑量以仿單與文中所列文獻為主；Sanford Guide 為訂閱制，未逐筆比對，請以院內藥劑部或 Sanford 核對。CRRT 劑量依常見 effluent 25–35 mL/kg/h 假設，實際請會診藥師。
 原圖 → 校正
 厭氧菌
@@ -158801,12 +158653,10 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 台灣厭氧菌 2002
 台灣厭氧菌 2008
 台灣感染症醫學會
-台灣感染症醫學會（IDST）：成人肺炎抗生素治療指引，第二版。
 台灣抗藥資料為全國或文獻層級，與單一醫院可能不同；有院內 antibiogram 時以院內為準。
+台灣與院內流行病學
 台灣非 albicans 念珠菌血症
 台灣首例侵襲性 C. auris
-各藥仿單與 Mandell 9th ed. 之口服生體可用率；數值為約略值，受進食與劑型影響。
-各藥品仿單（FDA label／DailyMed、台灣仿單）。v1.0 已將主要腎調整藥物改為各藥仿單出處；仍標「仿單」者多為不需腎調整的藥（ceftriaxone、moxifloxacin、doxycycline、linezolid、metronidazole、oxacillin、fusidic acid、rifampin、itraconazole）或仿單未列分段（ampicillin、amoxicillin）。Sanford Guide 為訂閱制，未逐筆比對。
 呼吸道 FQ
 單用易產生抗藥
 填入範例病人數值
@@ -158817,12 +158667,25 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 對 ampicillin 感受 E. faecalis 有活性
 抗菌譜原圖與目前指引或台灣抗藥資料不一致之處已直接改正，列表如下（點抗菌譜的圓點也會顯示）。
 抗菌譜校正紀錄
+指引・CNS 與心內膜炎
+指引・嗜中性球低下與 C. difficile
+指引・手術預防
+指引・抗藥菌
+指引・敗血症與菌血症
+指引・泌尿道與 STI
+指引・皮膚軟組織與骨關節
+指引・肺炎
+指引・腹腔感染
+指引・黴菌
 收藏只存在這次開啟的頁面（部位、嚴重度、危險因子），重新整理即清空；不存病人資料。
+教科書與其他
+新藥核准與下市
 會被 ESBL 水解
 欄位
 涵蓋 ESBL
 涵蓋 ESBL，為 ESBL 首選之一
 無指引直接建議
+版本紀錄
 理由
 生體可用率
 畫底線的縮寫可點開看全稱；每張卡片只標第一次出現的位置。
@@ -158832,15 +158695,39 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 肺炎鏈球菌活性差，不屬呼吸道 FQ
 肺炎鏈球菌（含 penicillin 不感受株，非腦膜炎）首選
 腎功能：Cockcroft-Gault，體重自動選擇（低於 IBW 用實際體重、≤120% IBW 用 IBW、>120% 用 AdjBW）；未填身高時用實際體重。eGFR（mL/min/1.73m²）在極端體型下與 CrCl 差異大，仿單劑量多以 CrCl 為準。
+臨床試驗與文獻
+舊版：
+舊版：
+舊版：
+舊版：
+舊版：
+藥敏判讀標準
 藥物
-衛生福利部疾病管制署科技研究計畫成果報告（國衛院 TSAR XII，2020 年 25 家醫院）：carbapenem 抗藥 K. pneumoniae 盛行率仍高，carbapenemase 基因仍以 blaKPC 與 blaOXA-48 為主；carbapenem 抗藥 E. coli 比例上升；mcr（colistin 抗藥基因）在 E. coli 持續上升；A. baumannii 以 class D carbapenemase 為主要抗藥機轉。
-衛生福利部雙和醫院（委託臺北醫學大學興建經營）全院常見菌種抗生素敏感試驗表，115 年第一季（2026-01～03），革蘭氏陰性菌與革蘭氏陽性菌兩表。依 CLSI M100-Ed35（2025）判讀；以病人數計；全院累積，未分檢體與病房。Colistin 只報 %I。E. coli、K. pneumoniae 的 cefotaxime 與 levofloxacin 原表為 0% 與 100%，與其他腸道菌不一致（自動藥敏套組無 cefotaxime），app 未採用，請向檢驗科確認。Staphylococcus 的 cefazolin、cephalexin 依 oxacillin，amoxicillin 依 ampicillin，doxycycline 未測時依 tetracycline，azithromycin 依 erythromycin（革蘭氏陽性菌），依 CLSI M100 的替代藥原則。
 資料來源
-資料查證日：2026-12-13（v1.8・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
+資料查證日：2026-12-13（v1.8.1・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
+較早版本（10）
 院內 antibiogram 115Q1
-院內泌尿手術預防用藥規範（使用者提供，2026-10-25）：cefazolin 體重
 院內規範
 點藥名可顯示台灣常見商品名，僅供辨識；同成分可能有多家廠牌，院內品項以處方系統為準。
+（10）
+（11）
+（12）
+（162 筆，點出處看完整引用）
+（24）
+（2）
+（41）
+（4）
+（4）
+（5）
+（5）
+（5）
+（5）
+（5）
+（5）
+（6）
+（6）
+（6）
+（6）
 （72 歲男性、60 kg、165 cm、SCr 1.6）
 ## ref c35
 + → ++
@@ -158884,8 +158771,8 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 2026-11-15 v1.5：查藥組新增「抗藥」分頁（ESBL、AmpC、CRE、DTR P. aeruginosa、CRAB、S. maltophilia、MRSA、VRE、PRSP、厭氧菌、念珠菌、天生抗藥）：好發菌、台灣與院內盛行率、藥敏報告判讀、無效或不可靠的藥、改用方案（與標靶治療共用資料）。新增 cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam 劑量（依仿單）與台灣供應狀態；CRE、DTR P. aeruginosa、CRAB、S. maltophilia 標靶治療依 IDSA AMR 2026 改寫並並列 ESCMID 2022。「目前用藥調整」與「口服降階」合併為一頁（輸入只填一次）；抗菌譜的「MDR 速查」併入「抗藥」（打開即速查清單，點標題展開完整內容），「校正紀錄」移到出處頁。
 2026-11-24 v1.6：抗菌譜補齊：抗細菌矩陣新增 amoxicillin、amoxicillin-clavulanate、cephalexin、aztreonam、nitrofurantoin、minocycline 與 5 個新型 β-lactam（cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam），逐欄附依據，並加入比較表（含 ESBL、CRE 列）；抗黴菌矩陣新增 isavuconazole。Nitrofurantoin 只限膀胱炎，不列入多欄組合。DTR-PA、CRAB 欄位說明改依 IDSA 2026。Cefiderocol 健保 10.3.8（115/8/1）納入出處。口服 vancomycin、fidaxomicin 只作用於腸道（C. difficile），不放入矩陣。測試：靜態檢查、抗菌譜與比較組合模擬、文字快照比對、瀏覽器快速模式＋抗菌譜分頁完整點擊。
 2026-11-24 v1.7：新加入抗菌譜的藥補齊其他功能。修正：用藥調整把 CRE 的新型 β-lactam 判為無效（現在 ceftazidime-avibactam、cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam 不判無效，且「需更換」不首推台灣查無許可證的藥）；cefiderocol、aztreonam-avibactam 對 G(+)／厭氧菌、sulbactam-durlobactam 對 A. baumannii 以外的菌判無效；aztreonam 對 H. influenzae 原誤判無效（仿單適應菌）；aztreonam 遇 ESBL 判無效、amoxicillin-clavulanate 遇 ESBL 警示；meropenem／imipenem 升階方向改依 carbapenemase 型別。新增：交互作用（valproic acid 補 imipenem-relebactam、meropenem-vaborbactam；ganciclovir、warfarin、methotrexate、allopurinol、probenecid、metformin、制酸劑、isotretinoin、β-lactamase 誘導劑、尿液試紙）、11 個藥的肝功能（依仿單）、5 個新型 β-lactam 的懷孕說明、升階方向、cephalosporin 過敏時 aztreonam 的側鏈警示、PK/PD 表、藥物頁「標靶治療」出處（可跳抗藥卡）、MDR 危險因子「過去培養出 CRAB」、經驗性治療的 CRE／DTR-PA／CRAB 史依型別列方案（取自標靶治療）。測試：靜態、全模組組合模擬（新增 v17 不變式並做突變測試）、快照比對、瀏覽器。
+2026-12-13 v1.8.1：出處頁整理——資料來源依類別分組收合（點出處看完整引用）、已有新版的出處標「舊版」放在各組最後、加篩選框；使用說明收成一張條列卡，抗菌譜校正紀錄與較早版本紀錄改為收合。臨床內容未變。測試：靜態檢查、快照文字比對（內容相同，只多分組標題）、e2e 快速模式與出處頁。
 2026-12-13 v1.8（每季指引檢查）：發燒性嗜中性球低下高風險依 ECIL-10（2025）改寫——carbapenem 起始限敗血症／休克、ESBL 移生或感染史（無風險者 piperacillin-tazobactam 或 cefepime 首選，meropenem 列替代並並列 IDSA 2010 說法）；aminoglycoside 改為敗血症或休克時「可考慮」；glycopeptide 加藥條件與 IDSA 2010 並列；新增持續發燒、72–96 小時降階、停藥條件（IV ≥72 小時＋退燒 ≥48 小時，不論 ANC）、確定感染與 G(−) 菌血症療程；CRE／CRAB 史改列依型別方案。Histoplasma 重症依 IDSA 2026 共識。健保 10.5.4（imipenem-relebactam）、CLSI M100 2026（aztreonam-avibactam 判讀標準、Acinetobacter aminoglycoside 與 minocycline 推定）、FDA 新核准 tebipenem pivoxil、cefepime-zidebactam、淋病 zoliflodacin、gepotidacin 加註；ATS CAP 2025 加 IDSA 不背書聲明出處。測試：靜態檢查、全部組合模擬（新增 fn 模組 72 組，突變測試確認抓得到舊版）、快照差異逐條確認、情境審查 14 例、e2e 完整模式。
-80 kg 2 g、>120 kg 3 g IV。邊界值（80、120 kg）app 分別歸為 2 g。
 A. baumannii
 A. baumannii
 A. baumannii
@@ -158895,7 +158782,6 @@ A. baumannii
 AAAAI/ACAAI 2022
 AASLD 2021
 ACOG 717
-ACOG Committee Opinion No. 717: Sulfonamides, Nitrofurantoin, and Risk of Birth Defects. Obstet Gynecol 2017;130:e150-2.
 ACTIVE 2019
 AGA CDI 2026
 AGS Beers 2023
@@ -158911,14 +158797,8 @@ ATTACK 2023
 AUA BPS 2019
 AUA 輸精管結紮 2026
 AWMF S3 2025
-Aguilar-Guisado M, et al. Optimisation of empirical antimicrobial therapy in patients with haematological malignancies and febrile neutropenia (How Long study). Lancet Haematol 2017;4:e573-83.
-American Gastroenterological Association. Management of Clostridioides difficile Infection in Adults（2026-06-30）。依 Guideline Central 摘要核對：首次非猛爆型 fidaxomicin 優先、vancomycin 可接受；metronidazole 不用於非猛爆型；第一次復發 vancomycin 遞減或 fidaxomicin；第二次復發後糞便微菌叢治療。
-American Geriatrics Society 2023 Updated AGS Beers Criteria：nitrofurantoin 在 CrCl
-American Urological Association. Best Practice Statement: Urologic Procedures and Antimicrobial Prophylaxis (2019 update), Table V（Recommended antimicrobial prophylaxis for urologic procedures）。
-American Urological Association. Vasectomy: AUA Guideline (2026). Statement 7: Clinicians may forego peri-procedural antibiotics for patients undergoing vasectomy unless the patient is at high risk of infection（Expert Opinion）。
 Amikacin
 Amox-clav 仿單
-Amoxicillin capsules US Prescribing Information 第 7 節：probenecid、口服抗凝血劑（INR 上升）、allopurinol（皮疹增加）、口服避孕藥；無肝功能劑量調整。EMA PRAC（amoxicillin PSUSA 2022）：penicillin 可減少 methotrexate 排除、增加毒性。
 Amoxicillin 仿單
 AmpC 穩定
 AmpC 穩定
@@ -158937,38 +158817,21 @@ Ampicillin-sulbactam
 Ampicillin-sulbactam
 Ampicillin-sulbactam 仿單
 Anidulafungin
-Antimicrobial resistance among imipenem-non-susceptible Escherichia coli and Klebsiella pneumoniae isolates, with an emphasis on novel β-lactam/β-lactamase inhibitor combinations and tetracycline derivatives（TSAR 2020–2022）. J Microbiol Immunol Infect 2025。3,260 株 E. coli、1,457 株 K. pneumoniae 中，imipenem 不感受分別 0.9%、9.5%。
 Aspergillus flavus
 Aspergillus fumigatus
 Aspergillus terreus
-Augmentin（amoxicillin／clavulanate）US prescribing information：GFR
-Averbuch D, et al. European guidelines for empirical antibacterial therapy for febrile neutropenic patients in the era of growing resistance (ECIL-4). Haematologica 2013;98:1826-35.
-Avycaz US prescribing information, Table 3：CrCl 31–50 1.25 g q8h；16–30 0.94 g q12h；6–15 0.94 g q24h；≤5 0.94 g q48h；透析日於透析後。
-Aztreonam for Injection US prescribing information（Pfizer）：CrCl 10–30 首劑後減半；
 Aztreonam 仿單
 Aztreonam-avibactam 仿單
 B. fragilis 抗藥上升
 B. fragilis 產 β-lactamase
 BALANCE 2024
-BALANCE Investigators. Antibiotic Treatment for 7 versus 14 Days in Patients with Bloodstream Infections. N Engl J Med 2024 (doi:10.1056/NEJMoa2404991).
-Bactrim DS US prescribing information：CrCl >30 一般劑量；15–30 半量；
-Bennett JE, Dolin R, Blaser MJ. Mandell, Douglas, and Bennett's Principles and Practice of Infectious Diseases, 9th ed. Elsevier 2020.
-Berbari EF, et al. 2015 IDSA Clinical Practice Guidelines for the Diagnosis and Treatment of Native Vertebral Osteomyelitis in Adults. Clin Infect Dis 2015;61:e26-46.
-Bernard L, et al. Antibiotic Therapy for 6 or 12 Weeks for Prosthetic Joint Infection. N Engl J Med 2021;384:1991-2001.
 Bezlotoxumab 下市
-Biggins SW, et al. Diagnosis, Evaluation, and Management of Ascites, SBP and Hepatorenal Syndrome: 2021 Practice Guidance by AASLD. Hepatology 2021;74:1014-48.
-Bodilsen J, et al. ESCMID guidelines on diagnosis and treatment of brain abscess in children and adults. Clin Microbiol Infect 2024;30:66-89.
-Bratzler DW, et al. Clinical practice guidelines for antimicrobial prophylaxis in surgery. Am J Health Syst Pharm 2013;70:195-283.
 Britt 2015
-Britt NS, et al. Comparison of the effectiveness and safety of linezolid and daptomycin in vancomycin-resistant enterococcal bloodstream infection: a national cohort study of Veterans Affairs patients. Clin Infect Dis 2015;61:871-8。Linezolid 治療失敗較多（調整 RR 1.15），依同期社論（McKinnell & Arias, CID 2015;61:879-82）摘要。
 Bugs & Drugs
-Bugs & Drugs（Alberta Health Services），Enterococcus faecalis：ampicillin 感受不一定代表 piperacillin-tazobactam 感受；ampicillin 抗藥則可推定 piperacillin-tazobactam 抗藥。（CLSI M100 原文未讀到，請確認）
 CDC STI 2021
 CDC Vibrio 2024
-CDC. Clinical Overview of Vibriosis（2024 更新）：3rd-gen cephalosporin（如 ceftazidime）＋ doxycycline，並積極清創。
 CLSI 2023：amikacin 對 P. aeruginosa 的判讀標準只適用泌尿道來源
 CLSI 2023：gentamicin 不再是 P. aeruginosa 的治療選項（判讀標準已移除）
-CLSI AST News Update（June 2023）: M100-Ed33 updated aminoglycoside breakpoints for Enterobacterales and P. aeruginosa。Gentamicin 不再列為 P. aeruginosa 的建議治療選項，建議實驗室不報告或報 R。
 CLSI M100
 CLSI M100
 CLSI M100
@@ -158976,21 +158839,15 @@ CLSI M100 2023
 CLSI M100 2023
 CLSI M100 2023
 CLSI M100 2026
-CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing, 36th ed（2026-01）。新增 aztreonam-avibactam 腸道菌判讀標準（MIC S ≤4/4、I 8/4、R ≥16/4 µg/mL，與 FDA 認可值相同）；Acinetobacter：amikacin、gentamicin、tobramycin 判讀標準下修一個稀釋倍數，doxycycline、tetracycline 標準移除，doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受；sulbactam-durlobactam 報告層級移到 carbapenem 之後。依 CLSI 2025-06 會議紀錄、FDA STIC 頁面與二手摘要核對，M100 原文未讀。
-CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing（最新版），Appendix B：Intrinsic Resistance。
 CLSI M39
-CLSI M39 Analysis and Presentation of Cumulative Antimicrobial Susceptibility Test Data（5th ed）：只列入分析期間 ≥30 株的菌種，每位病人每期取第一株。依 Tran C, et al. Estimated Impact of Low Isolate Numbers on the Reliability of Cumulative Antibiogram Data. Microbiol Spectr 2023;11:e03939-22 引述。
 CRAB 多對 FQ 抗藥
 CRAB 多對 FQ 抗藥
 CRAB 多對 FQ 抗藥
-Cancidas（caspofungin）SmPC 4.2（UK eMC）：Child-Pugh 5–6 不需調整；7–9 首日 70 mg，之後 35 mg/day；>9 無臨床經驗。
 Caspofungin
 Caspofungin 仿單
-Cefazolin for Injection USP, US prescribing information, Table 5：CrCl 35–54 每 8 小時以上；11–34 半量 q12h；≤10 半量 q18–24h。透析與 CRRT 未列。
 Cefazolin 仿單
 Cefepime
 Cefepime
-Cefepime US prescribing information, Table 2：CrCl >60 正常；30–60、11–29、
 Cefepime 仿單
 Cefiderocol 仿單
 Ceftazidime
@@ -159009,36 +158866,22 @@ Ceftolozane-tazobactam 仿單（HABP／VABP）
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone
-Ceftriaxone US prescribing information 5.7：單純肝功能不全不需調整；合併肝與明顯腎功能不全時每日不超過 2 g 並密切監測。
 Ceftriaxone 仿單
 Cefuroxime 仿單
 Cephalexin 仿單
-Chang CC, et al. Global guideline for the diagnosis and management of cryptococcosis: an initiative of ECMM and ISHAM in cooperation with ASM. Lancet Infect Dis 2024（2024-02）。高所得地區腦膜炎誘導：liposomal AmB 3–4 mg/kg/day ＋ flucytosine 25 mg/kg q6h。
-Changing epidemiology and antimicrobial resistance of bacteria causing bacteremia in Taiwan: 2002–2020. Microbiol Spectr 2024（TSAR，29 家醫院 14,539 株）。E. coli、K. pneumoniae 的 3rd-gen ceph 與 FQ 不感受明顯上升，carbapenem 不感受上升但幅度較小；MRSA 整體 51.2%；E. faecium vancomycin 抗藥由 2004 年 10.0% 升至 2020 年 47.7%。
-Chehab MA, et al. Adult and Pediatric Antibiotic Prophylaxis during Vascular and IR Procedures: A Society of Interventional Radiology Practice Parameter Update Endorsed by CIRSE and CAIR. J Vasc Interv Radiol 2018;29(11):1483-1501（網站最後更新 2024-01）。泌尿：經皮腎造廔置放與更換（IIb，C-LD／C-EO）。
 Chua 2023
-Chua KYL, et al. Antimicrobial resistance and its detection in Staphylococcus saprophyticus urinary isolates. Pathology 2023;55(7)。302 株尿液分離株：TMP-SMX 感受 98%、nitrofurantoin 100%、ciprofloxacin 100%；mecA 陽性（methicillin 抗藥）5.6%；VITEK2 判讀 methicillin 抗藥特異性差。
-Cipro US prescribing information, Table 4：CrCl 30–50 250–500 mg q12h；5–29 250–500 mg q18h；血液或腹膜透析 250–500 mg q24h（透析後）。
 Ciprofloxacin
 Ciprofloxacin
 Ciprofloxacin
 Ciprofloxacin
 Ciprofloxacin 仿單
 Clindamycin
-Copaescu AM, et al. Efficacy of a Clinical Decision Rule to Enable Direct Oral Challenge in Patients With Low-Risk Penicillin Allergy: The PALACE Randomized Clinical Trial. JAMA Intern Med 2023（PMID 37459086）。門診過敏科成人、PEN-FAST
-Cornely OA, et al. Global guideline for the diagnosis and management of candidiasis: an initiative of ECMM in cooperation with ISHAM and ASM. Lancet Infect Dis 2025.
-Cornely OA, et al. Global guideline for the diagnosis and management of mucormycosis. Lancet Infect Dis 2019;19:e405-21.
-Cresemba（isavuconazole）SmPC 4.2（2025-07）：Child-Pugh A、B 不需調整；Child-Pugh C 未研究，除非效益大於風險否則不建議。
 Cryptococcus neoformans
 Cryptococcus neoformans
 Cryptococcus neoformans
-Cubicin RF US prescribing information：CrCl ≥30 不調整；
 DATIPO 2021
 Daptomycin 仿單
-Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948-4042.
-Diflucan US prescribing information：負荷劑量不減；CrCl >50 100%；≤50（未透析）50%；血液透析每次透析後給 100%。
 Drekonja 2021
-Drekonja DM, et al. Effect of 7 vs 14 Days of Antibiotic Therapy on Resolution of Symptoms Among Afebrile Men With UTI. JAMA 2021;326:324-31.
 E. faecalis
 E. faecalis
 E. faecalis
@@ -159053,7 +158896,6 @@ E. faecium 多對 ampicillin 抗藥
 E. faecium 多對 ampicillin／penicillin 抗藥
 E. faecium 多抗藥
 EAU 2026
-EAU Guidelines on Urological Infections, 2026 edition（2025 版的有限更新：膀胱炎診斷與治療、新增真菌 UTI 章節、攝護腺切片預防、劑量檢視）。本版依 EAU Pocket Guidelines 2026 與 Summary of Changes 核對（uroweb.org）；前列腺炎、副睪炎、阻塞處理章節 2026 未列為修改。Urosepsis 章節更新預計 2027。
 ECIL-10 2025
 ECIL-4
 ECMM Candida 2025
@@ -159066,31 +158908,20 @@ ESCMID MDR-GNB 2022
 ESCMID 腦膜炎 2016
 ESCMID 腦膿瘍 2024
 ESCMID-ECMM-ERS Aspergillus 2017
-EUCAST Expected Resistant Phenotypes v1.2（2023-01-13）。≥90% 菌株抗藥即列為預期抗藥（例如 K. pneumoniae 對 ampicillin），不需測藥敏、可直接報 R。
 EUCAST 預期抗藥表現型 v1.2
 Echinocandin 對 Cryptococcus 無效
 Echinocandin 對 Cryptococcus 無效
 Echinocandin 對 Cryptococcus 無效
-Emblaveo UK SmPC（2026-05-28 更新）。CrCl >50：首劑 2 g/0.67 g，之後 1.5 g/0.5 g q6h（輸注 3 h）；>30–50：首劑 2 g/0.67 g，之後 0.75 g/0.25 g q6h；>15–30：首劑 1.35 g/0.45 g，之後 0.675 g/0.225 g q8h；≤15 且 HD：首劑 1 g/0.33 g，之後 0.675 g/0.225 g q12h（透析後）；≤15 未透析不建議；CRRT 劑量高於 HD。FDA 2025-02 核准（cIAI）。台灣：查無許可證資料，請確認。
-Empirical and targeted antimicrobial therapy in patients with febrile neutropenia and haematological malignancy or after haematopoietic cell transplantation: recommendations from the 10th European Conference on Infections in Leukaemia. Lancet Infect Dis 2025（online 2025-11-26；doi 10.1016/S1473-3099(25)00619-X）。對象：血液惡性腫瘤或造血幹細胞移植病人。本版依 ECIL 官網 bacterial group final recommendations（2024-09 簡報）核對；Lancet 全文未讀，與期刊版若有差異請以原文確認。
 Enterococcus 對 cephalosporin 天生抗藥
 Ertapenem
 Ertapenem
 Ertapenem
 Ertapenem 仿單
-Evans L, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49:e1063-143.
-FDA 2025-12 核准口服 zoliflodacin 與 gepotidacin 治療單純泌尿生殖道淋病（依 NYC DOHMH 2026-04-13 致醫師函）。CDC STI 2021 指引尚未納入。台灣未上市。
-FDA 2026 年中（2026-05-30／06-01 公告）核准 Zaynich（cefepime-zidebactam）IV：成人 cUTI（含腎盂腎炎），菌種 E. coli、K. pneumoniae、P. mirabilis、E. cloacae complex、P. aeruginosa。ENHANCE-1 phase 3：合併臨床與微生物反應 89% vs meropenem 68.4%。台灣未上市。
-FDA 2026-06-17 核准 Utebzi（tebipenem pivoxil）口服錠：成人 cUTI（含腎盂腎炎），限沒有其他口服選擇者；菌種 E. coli、K. pneumoniae、E. cloacae complex、K. oxytoca 等。PIVOT-PO phase 3（1,690 例，對 IV imipenem-cilastatin 不劣）。含 pivalate，不可超過建議療程（carnitine 缺乏）。台灣未上市。
 FDA 淋病新藥 2025
-FETROJA（cefiderocol）US Prescribing Information；EU Fetcroja SmPC。CrCl 60–119：2 g q8h（輸注 3 h）；≥120：2 g q6h；30–59：1.5 g q8h；15–29：1 g q8h；
 Fluconazole 仿單
 Foolad 2018
-Foolad F, Taylor BD, Shelburne SA, Arias CA, Aitken SL. Association of daptomycin dosing regimen and mortality in patients with VRE bacteraemia: a review. J Antimicrob Chemother 2018;73:2277-83。結論：VRE 菌血症以 daptomycin 為優先；≥9 mg/kg 與較低 14 天死亡率相關（Chuang 2017 調整 OR 0.09，回溯性）。
-Fortaz US prescribing information, Table 4：CrCl 31–50 1 g q12h；16–30 1 g q24h；6–15 500 mg q24h；
 Fosfomycin trometamol
 Fosfomycin trometamol
-Freifeld AG, et al. Clinical Practice Guideline for the Use of Antimicrobial Agents in Neutropenic Patients with Cancer: 2010 Update by IDSA. Clin Infect Dis 2011;52:e56-93.
 Fusarium
 Fusarium
 GAS 多感受；台灣肺炎鏈球菌抗藥高
@@ -159107,21 +158938,9 @@ GNB
 GNB
 Gentamicin
 Gjika 2019
-Gjika E, et al. Two weeks versus four weeks of antibiotic therapy after surgical drainage for native joint bacterial arthritis: a prospective, randomised, non-inferiority trial. Ann Rheum Dis 2019;78:1114-21.
-Gomi H, et al. Tokyo Guidelines 2018: antimicrobial therapy for acute cholangitis and cholecystitis. J Hepatobiliary Pancreat Sci 2018;25:3-16.
-Gupta K, et al. International Clinical Practice Guidelines for the Treatment of Acute Uncomplicated Cystitis and Pyelonephritis in Women. Clin Infect Dis 2011;52:e103-20.
 Hamada 2022
-Hamada Y, et al. PK/PD Analysis and Dose Optimization of Cefmetazole and Flomoxef against ESBL-Producing Enterobacterales in Invasive UTI Considering Renal Function. Antibiotics 2022;11:456.
 Hamilton HHS
-Hamilton Health Sciences ID Handbook: Aminoglycoside Dosing（© 2020）。院內規範，請以原文確認：每日一次 5–7 mg/kg（amikacin 15 mg/kg，濃度先 ÷2 再標 Hartford nomogram）；傳統分次劑量與 peak／trough 目標；透析劑量與透析前濃度目標。
-Harris PNA, et al. Effect of Piperacillin-Tazobactam vs Meropenem on 30-Day Mortality for Patients With E coli or Klebsiella pneumoniae Bloodstream Infection and Ceftriaxone Resistance: A Randomized Clinical Trial. JAMA 2018;320:984-94。30 天死亡率 12.3% vs 3.7%。
-Hooton TM, et al. Diagnosis, Prevention, and Treatment of Catheter-Associated UTI in Adults. Clin Infect Dis 2010;50:625-63.
 How Long 2017
-Hsueh PR, et al. High prevalence of macrolide- and β-lactam-resistant S. pneumoniae in Taiwan: SMART program. Antimicrob Agents Chemother 2003;47:2145-51.
-IDSA 2024 Clinical Practice Guideline Update on Complicated Intra-abdominal Infections: Part 1（風險評估、影像、微生物檢查）。Clin Infect Dis 2024;79(Suppl 3)。抗生素選擇部分尚未發布。
-IDSA 2025 Clinical Practice Guideline Update on Histoplasmosis（Part 1：histoplasmoma、輕中度急性肺部感染）。Clin Infect Dis 2025。免疫正常的輕度急性肺部感染不常規治療；中度可治療或觀察；需治療時 itraconazole 首選並監測濃度。重症見 HISTO26（2026 共識）。
-IDSA 2026 Guidance on the Treatment of Gram-Negative Infections: What Is New and What Should Change at the Bedside? Infect Dis Rep 2026;18(6):127；IDSA 網站 Notable Updates；Guideline Central 摘要。用來核對 IDSA AMR 2026 全文讀不到的段落：KPC 以 meropenem-vaborbactam 略優先，其次 ceftazidime-avibactam、imipenem-relebactam（治療中抗藥：CZA 約 10%，另兩者
-IDSA 2026 consensus statement on the initial antifungal treatment of severe histoplasmosis（嚴重急性肺部與瀰漫性）in adults, children, and pregnant people. Clin Infect Dis 2026（doi 10.1093/cid/ciag632；2026-09-16 刊出）。專家共識（非 GRADE，同意 >75%）：liposomal AmB 3 mg/kg/day 首選，CNS 5 mg/kg/day 誘導 4–6 週；非 CNS 誘導期傳統 7–14 天，臨床改善或毒性時可縮短；改 itraconazole（傳統劑型 200 mg tid ×3 天後 q12h；SUBA 130 mg tid ×3 天後 qd–bid），所有病人 1–2 週測隨機濃度，目標 1–4 mg/L；第一孕期避免 azole。本版依二手摘要（Afya 2026-12-02）核對，原文未讀，請以原文確認；重症定義、AmB 替代劑型與總療程未核對。
 IDSA 2026 摘要
 IDSA AMR 2024
 IDSA AMR 2026
@@ -159162,24 +158981,19 @@ IDSA PJI 2013
 IDSA SSTI 2014
 IDSA cIAI 2024（Part 1）
 IDSA cUTI 2025
-IDSA cUTI 2025 只處理經驗性用藥（未針對 Enterococcus、S. aureus、S. saprophyticus 給建議），IDSA AMR 2026 只涵蓋 G(−) 抗藥菌，IDSA MRSA 2011 未涵蓋泌尿道感染。此選項依同一行其他出處（原始研究、綜論、教科書）與仿單。
 IDSA 脊椎骨髓炎 2015
 IDSA 腦膜炎 2004
 IDSA 院內腦膜炎 2017
 IDSA/ATS HAP/VAP 2016
 IDSA/ESCMID 2010
-IDSA/ESCMID 2026 Guidance: Staphylococcus aureus Bacteremia — Risk Stratification, Diagnostic Evaluation, and Management of Adults and Children。依 Guideline Central 摘要核對：48 小時抽 ≥2 套追蹤血培養、之後每 24–48 小時至轉陰；所有成人 TTE；有增加風險特徵者 TEE；增加風險且病灶不明做全身影像；評估後無深部病灶 14 天。口服降階、用藥選擇部分未核對。
 IDSA/ESCMID SAB 2026
 IDSA/SHEA CDI 2021
 IWGDF/IDSA 2023
-Imipenem and Cilastatin for Injection, US prescribing information, Table 3（依 CrCl 劑量）。
 Imipenem 仿單
 Imipenem-cilastatin
 Imipenem-cilastatin
 Imipenem-cilastatin
 Imipenem-relebactam 仿單
-Infectious Diseases Society of America. 2025 Guideline on Management and Treatment of Complicated Urinary Tract Infections. Clin Infect Dis, published July 17, 2025.
-Invanz US prescribing information：CrCl ≤30 500 mg q24h；透析前 6 小時內給藥者，透析後補 150 mg。
 Isavuconazole 仿單
 Itraconazole
 Itraconazole
@@ -159189,37 +159003,19 @@ Itraconazole 對 Fusarium 多無效
 Itraconazole 為麴菌症替代藥
 Itraconazole 為麴菌症替代藥
 Itraconazole 為麴菌症替代藥
-Iversen K, et al. Partial Oral versus Intravenous Antibiotic Treatment of Endocarditis. N Engl J Med 2019;380:415-24.
-Johnson S, et al. Clinical Practice Guideline by IDSA and SHEA: 2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults. Clin Infect Dis 2021;73:e1029-44.
-Jones BE, et al. Diagnosis and Management of Community-acquired Pneumonia. An Official ATS Clinical Practice Guideline. Am J Respir Crit Care Med 2025（IDSA 未背書此更新）.
-Kaasch AJ, et al. Efficacy and safety of an early oral switch in low-risk Staphylococcus aureus bloodstream infection (SABATO). Lancet Infect Dis 2024 (PMID 38244557).
-Kalil AC, et al. Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines by IDSA and ATS. Clin Infect Dis 2016;63:e61-111.
-Kaye KS, et al. Efficacy and safety of sulbactam–durlobactam versus colistin for the treatment of patients with serious infections caused by Acinetobacter baumannii–calcoaceticus complex (ATTACK): a multicentre, randomised, active-controlled, phase 3, non-inferiority clinical trial. Lancet Infect Dis 2023;23:1072-84。CRAB 28 天死亡率 19%（12/63）vs colistin 32%（20/62）；腎毒性 13% vs 38%（兩組皆合併 imipenem）。
-Keflex（cephalexin）US prescribing information, Table 1：CrCl ≥60 不調整；30–59 每日上限 1 g；15–29 250 mg q8–12h；5–14 250 mg q24h；1–4 250 mg q48–60h；透析資料不足。
-Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol 2022;150:1333-93.
-Klebsiella meningitis in Taiwan: an overview. Epidemiol Infect（Cambridge）。
-Klompas M, et al. Infectious Diseases Society of America (IDSA) Position Statement: Why IDSA Did Not Endorse the Community-Acquired Pneumonia Guidelines 2025 Update. Clin Infect Dis 2025（online 2025-12-04；doi 10.1093/cid/ciaf625）。IDSA 同意 10 項建議中的 8 項；不背書的原因是呼吸道病毒檢驗陽性時仍建議給抗生素的部分，認為缺乏證據。
-Kullberg BJ, et al. Isavuconazole versus caspofungin in the treatment of candidemia and other invasive Candida infections: the ACTIVE trial. Clin Infect Dis 2019;68:1981–9。主要終點（IV 結束時整體反應）isavuconazole 60.3% vs caspofungin 71.1%，未達不劣性。
-Levaquin US prescribing information：CrCl ≥50 不調整；750 mg 方案 20–49 q48h、10–19 與 HD／CAPD 首劑 750 mg 後 500 mg q48h；500 mg 方案 20–49 首劑後 250 mg q24h、10–19 與 HD／CAPD 250 mg q48h。
 Levofloxacin
 Levofloxacin
 Levofloxacin
 Levofloxacin 750 mg 為呼吸道 FQ
 Levofloxacin 仿單
-Li HK, et al. Oral versus Intravenous Antibiotics for Bone and Joint Infection. N Engl J Med 2019;380:425-36.
-Liu C, et al. Clinical Practice Guidelines by IDSA for the Treatment of MRSA Infections. Clin Infect Dis 2011;52:e18-55.
-Liu CY, et al. Increasing trends in antimicrobial resistance among clinically important anaerobes and Bacteroides fragilis isolates causing nosocomial infections: emerging resistance to carbapenems. Antimicrob Agents Chemother 2008;52:3161-8（台大醫院）。2006 年菌血症 B. fragilis：imipenem／meropenem 不感受 7%／12%，moxifloxacin 感受 90%；ampicillin-sulbactam、cefmetazole、clindamycin 感受率逐年下降。
 MERINO 2018
-MINOCIN（minocycline）US Prescribing Information：肝毒性（肝功能不全者謹慎）；交互作用：抗凝血劑、penicillin、含 Al／Ca／Mg 制酸劑與鐵劑、isotretinoin（假性腦瘤）、口服避孕藥、ergot；懷孕可能傷害胎兒。
 MRSA
 MRSA 只作合併用藥（IV 劑型）；口服劑型僅用於膀胱炎
-MSD Manual Professional, Monobactams（2024）。Aztreonam 與其他 β-lactam 交叉過敏少見，但與 ceftazidime、cefiderocol 的 R1 側鏈相似。
 MSD Manual：Monobactam
 MSSA
 MSSA
 MSSA
 MSSA
-Macrobid（nitrofurantoin monohydrate／macrocrystals）US prescribing information：無尿、少尿或明顯腎功能不全（CrCl
 Mandell 9th
 Mandell 9th
 Mandell 9th
@@ -159236,36 +159032,25 @@ Mandell 9th
 Mandell 9th
 Mandell 9th
 Mason 2023
-Mason CY, Sobti A, Goodman AL. Staphylococcus aureus bacteriuria: implications and management. JAC Antimicrob Resist 2023（doi 10.1093/jacamr/dlac123）。無症狀者不治療（孕婦、泌尿道器械前例外）；全身不適（發燒、發炎指數上升、急性入院）時抽血液培養，閾值宜低；用藥依藥敏。
 Matzke 1984
-Matzke GR, et al. Pharmacokinetics of vancomycin in patients with various degrees of renal function. Antimicrob Agents Chemother 1984;25:433-7.
 Melioidosis NEJM
-Merck 於 2025 年初將 bezlotoxumab（ZINPLAVA）自全球市場撤出。
-Mermel LA, et al. Clinical Practice Guidelines for the Diagnosis and Management of Intravascular Catheter-Related Infection: 2009 Update by IDSA. Clin Infect Dis 2009;49:1-45.
 Meropenem
 Meropenem
-Meropenem US prescribing information, Table 1：CrCl >50 q8h；26–50 原劑量 q12h；10–25 半量 q12h；
 Meropenem 仿單
 Meropenem-vaborbactam 仿單
-Metlay JP, et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia. Am J Respir Crit Care Med 2019;200:e45-67.
-Metronidazole Tablets USP US label（2021，FDA）：Child-Pugh A、B 不需調整但監測不良反應；Child-Pugh C 劑量減 50%。IV 劑型仿單未另行核對。
 Metronidazole 仿單
 Micafungin
-Micafungin for injection US label 8.6：中度（Child-Pugh 7–9）、重度（10–12）肝功能不全不需調整。
 Micafungin 仿單
 Minocycline 仿單
 Molton 2020
-Molton JS, et al. Oral vs Intravenous Antibiotics for Patients With Klebsiella pneumoniae Liver Abscess: A Randomized, Controlled Noninferiority Study. Clin Infect Dis 2020;71:952-9.
 Moxifloxacin
 Moxifloxacin
 Moxifloxacin
 Moxifloxacin
 Moxifloxacin
 Nicolau 1995
-Nicolau DP, et al. Experience with a once-daily aminoglycoside program administered to 2,184 adult patients. Antimicrob Agents Chemother 1995;39:650-5.
 Nitrofurantoin 仿單
 OVIVA 2019
-Osmon DR, et al. Diagnosis and Management of Prosthetic Joint Infection: Clinical Practice Guidelines by IDSA. Clin Infect Dis 2013;56:e1-25.
 P. aeruginosa
 P. aeruginosa
 P. aeruginosa
@@ -159273,30 +159058,17 @@ P. aeruginosa
 PALACE 2023
 PEN-FAST 2020
 POET 2019
-Pappas PG, et al. Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by IDSA. Clin Infect Dis 2016;62:e1-50.
 Parente 2018
-Parente DM, et al. The Clinical Utility of MRSA Nasal Screening to Rule Out MRSA Pneumonia: A Diagnostic Meta-analysis. Clin Infect Dis 2018;67:1-7.
-Patterson TF, et al. Practice Guidelines for the Diagnosis and Management of Aspergillosis: 2016 Update by IDSA. Clin Infect Dis 2016;63:e1-60.
-Paul M, et al. ESCMID guidelines for the treatment of infections caused by multidrug-resistant Gram-negative bacilli (endorsed by ESICM). Clin Microbiol Infect 2022;28:521-47。2025 年起改版中（查證時尚未發表），本 app 依 2022 版。3GCephRE：菌血症重症用 carbapenem（Strong／moderate）；無休克可用 ertapenem（Conditional／moderate）；低風險非重症可用 piperacillin-tazobactam、amoxicillin-clavulanate、quinolone（Conditional／moderate）；cUTI 無休克用 aminoglycoside（Conditional／moderate）或 IV fosfomycin（Strong／high）；不建議 tigecycline（Strong against）、cephamycin 與 cefepime（Conditional against）。CRE：重症用 ceftazidime-avibactam 或 meropenem-vaborbactam（Conditional；MEV moderate、CZA low）；MBL 或對新藥抗藥用 cefiderocol（Conditional／low）或 aztreonam ＋ ceftazidime-avibactam（Conditional／moderate）；imipenem-relebactam 無建議；新藥感受時不建議合併治療（Strong against）。CRPA：重症用 ceftolozane-tazobactam（Conditional／very low）。CRAB：sulbactam 感受的 HAP／VAP 用 ampicillin-sulbactam（Conditional／low）；不建議 cefiderocol（Conditional against／low）；不建議 polymyxin ＋ meropenem 或 ＋ rifampin（Strong against）；重症用兩個體外有效藥（Conditional／very low）。
 Penicillin G
 Penicillin G
 Penicillin G 仿單
-Perfect JR, et al. Clinical Practice Guidelines for the Management of Cryptococcal Disease: 2010 Update by IDSA. Clin Infect Dis 2010;50:291-322.
-Perioperative and Peri-Interventional Antibiotic Prophylaxis in Urology: Key Recommendations from the German AWMF S3 Guideline, compared with EAU 2025. Urol Int 2025 (doi:10.1159/000550029).
-Pfizerpen（penicillin G potassium）US prescribing information：只有重度腎功能不全需調整；尿毒症 CrCl >10：足量負荷後半量 q4–5h；CrCl
 Piperacillin-tazobactam
 Piperacillin-tazobactam
 Piperacillin-tazobactam
 Piperacillin-tazobactam 仿單
 Polymyxin 共識 2019
-Posaconazole delayed-release tablets US label：Child-Pugh A、B、C 不需調整（未專門研究）；口服懸液劑無肝功能劑量建議。
 Posaconazole 仿單
-Prescott HC, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026. Crit Care Med 2026（2026-03-23；doi 10.1097/CCM.0000000000007089）。依 Executive Summary 摘要核對：休克 1 小時內給藥；可能 sepsis 無休克在 3 小時內（與 2021 相同）；負荷劑量後延長輸注 β-lactam 升為 Strong；有微生物結果後降階升為 Strong；無危險因子不常規涵蓋厭氧菌；不建議常規經驗性抗黴菌。
 Pugh 1973
-Pugh RN, et al. Transection of the oesophagus for bleeding oesophageal varices. Br J Surg 1973;60:646-9（Child-Pugh 分級：bilirubin、albumin、INR／PT、腹水、肝腦病變各 1–3 分；5–6 A、7–9 B、10–15 C）。
-RECARBRIO US Prescribing Information。CrCl ≥90：1.25 g q6h（輸注 30 min）；60–89：1 g；30–59：0.75 g；15–29 或 HD：0.5 g q6h（透析後）；
-Resistance rates of non-albicans Candida infections in Taiwan after the revision of 2012 CLSI breakpoints. Infect Drug Resist 2019;12:235-40（5 家醫學中心，2011–2014）。C. tropicalis 占 42.4%，fluconazole 不感受 36.3%；C. glabrata fluconazole SDD 94.4%、R 5.6%；echinocandin 中 micafungin、anidulafungin 感受率仍高。
-Rybak MJ, et al. Therapeutic monitoring of vancomycin for serious MRSA infections: revised consensus guideline (ASHP/IDSA/PIDS/SIDP). Am J Health Syst Pharm 2020;77:835-64.
 S. aureus 只作合併用藥（IV 劑型）；口服劑型僅用於膀胱炎
 SABATO 2024
 SIR 2018
@@ -159305,14 +159077,8 @@ SIS/IDSA cIAI 2010
 SSC 2021
 SSC 2026
 STOP-IT 2015
-Sawyer RG, et al. Trial of Short-Course Antimicrobial Therapy for Intraabdominal Infection. N Engl J Med 2015;372:1996-2005.
-Senneville É, et al. IWGDF/IDSA Guidelines on the Diagnosis and Treatment of Diabetes-related Foot Infections (IWGDF/IDSA 2023). Clin Infect Dis 2023.
 Siu 2012
-Siu LK, et al. Klebsiella pneumoniae liver abscess: a new invasive syndrome. Lancet Infect Dis 2012;12:881-7.
-Solomkin JS, et al. Diagnosis and Management of Complicated Intra-abdominal Infection in Adults and Children: Guidelines by SIS and IDSA. Clin Infect Dis 2010;50:133-64.
 Stanford AG 2021
-Stanford Health Care Aminoglycoside Dosing Guideline（rev. 06/2021）。院內規範，請以原文確認：Hartford 7 mg/kg、Urban-Craig 5 mg/kg（amikacin 15 mg/kg）；兩點濃度藥動公式；協同劑量；HD／CRRT 劑量。
-Stevens DL, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update. Clin Infect Dis 2014;59:e10-52.
 Strep
 Strep
 Strep
@@ -159320,7 +159086,6 @@ Strep
 Strep
 Sulbactam-durlobactam 仿單
 Sulbactam/cefoperazone 仿單
-Sulbactam/cefoperazone（Pfizer）仿單：成人劑量、sulbactam 每日上限 4 g、腎功能調整。
 TMP-SMX 仿單
 TSAR CRE 2020–2022
 TSAR 國衛院
@@ -159332,51 +159097,19 @@ TSAR 國衛院
 TSAR 國衛院
 TSAR 國衛院
 TSAR 菌血症 2002–2020
-Taiwan Surveillance of Antimicrobial Resistance (TSAR). Antimicrobial Non-Susceptibility of E. coli from Outpatients and ER Patients in Taiwan. PLoS One 2015;10:e0144103.
 Talan 2016
-Talan DA, et al. Trimethoprim-Sulfamethoxazole versus Placebo for Uncomplicated Skin Abscess. N Engl J Med 2016;374:823-32.
-Tamma PD, Bonomo RA, Heil EL, Justo JA, Satlin MJ, Mathers AJ. IDSA 2026 Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections. Clin Infect Dis 2026（2026-07-30 上線；doi 10.1093/cid/ciag481），取代 2024 版。ESBL、AmpC、CRE 泌尿道感染依原文核對；DTR P. aeruginosa、CRAB、S. maltophilia 因網頁全文截斷，依 IDSA 與 Guideline Central 更新摘要核對，請以原文確認。
-Tamma PD, et al. Infectious Diseases Society of America 2024 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections. Clin Infect Dis 2024（已由 2026 版取代，僅用於標示舊版說法）。
-Taplitz RA, et al. Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: ASCO and IDSA Clinical Practice Guideline Update. J Clin Oncol 2018;36:1443-53.
-Targocid (teicoplanin) Summary of Product Characteristics（EMA Article 30 統一仿單；UK eMC）。
 Teicoplanin 仿單
-Teng LJ, et al. High Incidence of Cefoxitin and Clindamycin Resistance among Anaerobes in Taiwan. Antimicrob Agents Chemother 2002;46:2908-13。B. fragilis clindamycin 抗藥 33%；非 fragilis 的 B. fragilis group clindamycin 50–70%、cefoxitin 31–65%；meropenem 抗藥
-The Surgical Infection Society Guidelines on the Management of Intra-Abdominal Infection: 2024 Update. Surg Infect 2024（doi 10.1089/sur.2024.137）。全文未能取得，抗生素建議內容請確認。
-Tigecycline US prescribing information：Child-Pugh A、B 不需調整；Child-Pugh C 首劑 100 mg，之後 25 mg q12h，謹慎使用並監測療效。
 Tigecycline 仿單
 Tokyo Guidelines 2018
-Torres A, et al. International ERS/ESICM/ESCMID/ALAT guidelines for the management of HAP and VAP. Eur Respir J 2017;50:1700582.
-Trubiano JA, et al. Development and Validation of a Penicillin Allergy Clinical Decision Rule. JAMA Intern Med 2020（PMID 32176248）。F：≤5 年 2 分；A/S：過敏性休克／血管性水腫或 SCAR 2 分；T：需要治療 1 分。
-Tsai YT, et al. The first invasive Candida auris infection in Taiwan. Emerg Microbes Infect 2022;11:1867-75。2018 年首例（傷口）、2022 年首例念珠菌血症（越南住院後），皆 South Asian clade，對 fluconazole、amphotericin B、echinocandin 感受。
-Tsuji BT, et al. International Consensus Guidelines for the Optimal Use of the Polymyxins. Pharmacotherapy 2019;39:10-39.
-Tunkel AR, et al. 2017 IDSA Clinical Practice Guidelines for Healthcare-Associated Ventriculitis and Meningitis. Clin Infect Dis 2017;64:e34-65.
-Tunkel AR, et al. Practice Guidelines for the Management of Bacterial Meningitis. Clin Infect Dis 2004;39:1267-84.
 UCSF IDMP
-UCSF Infectious Diseases Management Program: Adult Antimicrobial Dosing（aminoglycoside）。院內規範，請以原文確認：傳統分次 1.6 mg/kg q8h（CrCl >60）、peak 5–8、trough
-Ullmann AJ, et al. Diagnosis and management of Aspergillus diseases: executive summary of the 2017 ESCMID-ECMM-ERS guideline. Clin Microbiol Infect 2018;24 Suppl 1:e1–e38。肺部侵襲性麴菌症第一線：isavuconazole、voriconazole 為首選，liposomal AmB 為中度支持。
-Unasyn US prescribing information, Table 3：CrCl ≥30 1.5–3 g q6–8h；15–29 q12h；5–14 q24h。
 Utebzi 核准 2026
-VABOMERE US Prescribing Information（2024-12 修訂）。eGFR ≥50：4 g（2 g/2 g）q8h（輸注 3 h）；30–49：2 g q8h；15–29：2 g q12h；
-VFEND（voriconazole）SmPC：Child-Pugh A、B 負荷劑量不變、維持劑量減半；Child-Pugh C 未研究，效益大於風險才用並監測毒性。
 Vancomycin 共識 2020
 Voriconazole
 Voriconazole 仿單
 Voriconazole 為 Fusarium 首選之一
-Wheat LJ, et al. Clinical Practice Guidelines for the Management of Patients with Histoplasmosis: 2007 Update by IDSA. Clin Infect Dis 2007;45:807-25.
-Wiersinga WJ, Currie BJ, Peacock SJ. Melioidosis. N Engl J Med 2012;367:1035-44.
 Wingler 2021
-Wingler MJ, et al. Linezolid for the Treatment of Urinary Tract Infections Caused by Vancomycin-Resistant Enterococci. Pharmacy (Basel) 2021;9:175。單中心 45 例（linezolid 33 例，皆 ampicillin 抗藥 E. faecium）：微生物清除 100%，臨床治癒與其他藥物無顯著差異；樣本小。
-Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep 2021;70(4).
-XACDURO US Prescribing Information（2023）。每劑 sulbactam 1 g ＋ durlobactam 1 g，輸注 3 h：CrCl ≥130 q4h；45–129 q6h；30–44 q8h；15–29 q12h；
 Yahav 2019
-Yahav D, et al. Seven Versus 14 Days of Antibiotic Therapy for Uncomplicated Gram-negative Bacteremia. Clin Infect Dis 2019;69:1091-8.
-ZERBAXA US Prescribing Information：HABP／VABP CrCl >50：3 g q8h（輸注 1 h）；30–50：1.5 g q8h；15–29：750 mg q8h；ESRD 接受 HD：首劑 2.25 g，之後 450 mg q8h（透析日於透析後盡早給）。
 Zaynich 核准 2026
-Zerbaxa US prescribing information, Table 3：cIAI／cUTI CrCl 30–50 750 mg、15–29 375 mg、HD 750 mg 首劑後 150 mg（皆 q8h）；HABP／VABP 加倍；CrCl
-Zevtera (ceftobiprole medocaril) SmPC, UK eMC.
-Zinacef SmPC（UK eMC）：CrCl >20 不減量；10–20 750 mg bid；
-Zosyn US prescribing information, Table 1：院內肺炎 CrCl >40 4.5 g q6h；20–40 3.375 g q6h；
-van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacterial meningitis. Clin Microbiol Infect 2016;22 Suppl 3:S37-62.
 ± → +
 ± → +
 ± → +
@@ -159395,6 +159128,11 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 ± → −
 ± → −
 ± → −
+→ CLSI M100 2026
+→ ECIL-10 2025
+→ IDSA AMR 2026
+→ IDSA Histoplasma 2025／2026
+→ SSC 2026
 − → +
 − → ±
 − → ±
@@ -159404,11 +159142,12 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 主要 anti-pseudomonal 藥物
 主要 anti-pseudomonal 藥物
 仿單
+仿單
 使用說明
 健保 10.3.8
 健保 10.5.4
-全民健康保險藥品給付規定 10.3.8 Cefiderocol（如 Fetroja），115/8/1 生效：限 18 歲以上、對 cefiderocol 具感受性之多重抗藥性革蘭氏陰性菌所致 (1) 複雜性泌尿道感染（含腎盂腎炎）、(2) HABP／VABP、(3) 其他高度懷疑或證實為多重抗藥性革蘭氏陰性菌感染。需經感染科專科醫師會診確認後使用，申報檢附會診紀錄；每使用滿 7 天需再會診，療程原則不超過 14 天，延長需感染科再次會診認可。
-全民健康保險藥品給付規定 10.5.4 Imipenem＋cilastatin＋relebactam（如 Recarbrio），114/1/1 生效：治療 18 歲以上成人，對 carbapenem 抗藥且對 imipenem/cilastatin/relebactam 感受之致病菌引起的 (1) 複雜性腹腔內感染、(2) 複雜性泌尿道感染、(3) 院內感染型肺炎。需經會診感染科醫師同意後使用，申報時檢附會診紀錄及相關病歷。
+健保給付規定
+劑量、TDM、過敏與特殊族群
 劑量以仿單與文中所列文獻為主；Sanford Guide 為訂閱制，未逐筆比對，請以院內藥劑部或 Sanford 核對。CRRT 劑量依常見 effluent 25–35 mL/kg/h 假設，實際請會診藥師。
 原圖 → 校正
 厭氧菌
@@ -159429,12 +159168,10 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 台灣厭氧菌 2002
 台灣厭氧菌 2008
 台灣感染症醫學會
-台灣感染症醫學會（IDST）：成人肺炎抗生素治療指引，第二版。
 台灣抗藥資料為全國或文獻層級，與單一醫院可能不同；有院內 antibiogram 時以院內為準。
+台灣與院內流行病學
 台灣非 albicans 念珠菌血症
 台灣首例侵襲性 C. auris
-各藥仿單與 Mandell 9th ed. 之口服生體可用率；數值為約略值，受進食與劑型影響。
-各藥品仿單（FDA label／DailyMed、台灣仿單）。v1.0 已將主要腎調整藥物改為各藥仿單出處；仍標「仿單」者多為不需腎調整的藥（ceftriaxone、moxifloxacin、doxycycline、linezolid、metronidazole、oxacillin、fusidic acid、rifampin、itraconazole）或仿單未列分段（ampicillin、amoxicillin）。Sanford Guide 為訂閱制，未逐筆比對。
 呼吸道 FQ
 單用易產生抗藥
 填入範例病人數值
@@ -159445,12 +159182,25 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 對 ampicillin 感受 E. faecalis 有活性
 抗菌譜原圖與目前指引或台灣抗藥資料不一致之處已直接改正，列表如下（點抗菌譜的圓點也會顯示）。
 抗菌譜校正紀錄
+指引・CNS 與心內膜炎
+指引・嗜中性球低下與 C. difficile
+指引・手術預防
+指引・抗藥菌
+指引・敗血症與菌血症
+指引・泌尿道與 STI
+指引・皮膚軟組織與骨關節
+指引・肺炎
+指引・腹腔感染
+指引・黴菌
 收藏只存在這次開啟的頁面（部位、嚴重度、危險因子），重新整理即清空；不存病人資料。
+教科書與其他
+新藥核准與下市
 會被 ESBL 水解
 欄位
 涵蓋 ESBL
 涵蓋 ESBL，為 ESBL 首選之一
 無指引直接建議
+版本紀錄
 理由
 生體可用率
 畫底線的縮寫可點開看全稱；每張卡片只標第一次出現的位置。
@@ -159460,15 +159210,39 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 肺炎鏈球菌活性差，不屬呼吸道 FQ
 肺炎鏈球菌（含 penicillin 不感受株，非腦膜炎）首選
 腎功能：Cockcroft-Gault，體重自動選擇（低於 IBW 用實際體重、≤120% IBW 用 IBW、>120% 用 AdjBW）；未填身高時用實際體重。eGFR（mL/min/1.73m²）在極端體型下與 CrCl 差異大，仿單劑量多以 CrCl 為準。
+臨床試驗與文獻
+舊版：
+舊版：
+舊版：
+舊版：
+舊版：
+藥敏判讀標準
 藥物
-衛生福利部疾病管制署科技研究計畫成果報告（國衛院 TSAR XII，2020 年 25 家醫院）：carbapenem 抗藥 K. pneumoniae 盛行率仍高，carbapenemase 基因仍以 blaKPC 與 blaOXA-48 為主；carbapenem 抗藥 E. coli 比例上升；mcr（colistin 抗藥基因）在 E. coli 持續上升；A. baumannii 以 class D carbapenemase 為主要抗藥機轉。
-衛生福利部雙和醫院（委託臺北醫學大學興建經營）全院常見菌種抗生素敏感試驗表，115 年第一季（2026-01～03），革蘭氏陰性菌與革蘭氏陽性菌兩表。依 CLSI M100-Ed35（2025）判讀；以病人數計；全院累積，未分檢體與病房。Colistin 只報 %I。E. coli、K. pneumoniae 的 cefotaxime 與 levofloxacin 原表為 0% 與 100%，與其他腸道菌不一致（自動藥敏套組無 cefotaxime），app 未採用，請向檢驗科確認。Staphylococcus 的 cefazolin、cephalexin 依 oxacillin，amoxicillin 依 ampicillin，doxycycline 未測時依 tetracycline，azithromycin 依 erythromycin（革蘭氏陽性菌），依 CLSI M100 的替代藥原則。
 資料來源
-資料查證日：2026-12-13（v1.8・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
+資料查證日：2026-12-13（v1.8.1・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
+較早版本（10）
 院內 antibiogram 115Q1
-院內泌尿手術預防用藥規範（使用者提供，2026-10-25）：cefazolin 體重
 院內規範
 點藥名可顯示台灣常見商品名，僅供辨識；同成分可能有多家廠牌，院內品項以處方系統為準。
+（10）
+（11）
+（12）
+（162 筆，點出處看完整引用）
+（24）
+（2）
+（41）
+（4）
+（4）
+（5）
+（5）
+（5）
+（5）
+（5）
+（5）
+（6）
+（6）
+（6）
+（6）
 （72 歲男性、60 kg、165 cm、SCr 1.6）
 ## ref hd
 + → ++
@@ -159512,8 +159286,8 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 2026-11-15 v1.5：查藥組新增「抗藥」分頁（ESBL、AmpC、CRE、DTR P. aeruginosa、CRAB、S. maltophilia、MRSA、VRE、PRSP、厭氧菌、念珠菌、天生抗藥）：好發菌、台灣與院內盛行率、藥敏報告判讀、無效或不可靠的藥、改用方案（與標靶治療共用資料）。新增 cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam 劑量（依仿單）與台灣供應狀態；CRE、DTR P. aeruginosa、CRAB、S. maltophilia 標靶治療依 IDSA AMR 2026 改寫並並列 ESCMID 2022。「目前用藥調整」與「口服降階」合併為一頁（輸入只填一次）；抗菌譜的「MDR 速查」併入「抗藥」（打開即速查清單，點標題展開完整內容），「校正紀錄」移到出處頁。
 2026-11-24 v1.6：抗菌譜補齊：抗細菌矩陣新增 amoxicillin、amoxicillin-clavulanate、cephalexin、aztreonam、nitrofurantoin、minocycline 與 5 個新型 β-lactam（cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam），逐欄附依據，並加入比較表（含 ESBL、CRE 列）；抗黴菌矩陣新增 isavuconazole。Nitrofurantoin 只限膀胱炎，不列入多欄組合。DTR-PA、CRAB 欄位說明改依 IDSA 2026。Cefiderocol 健保 10.3.8（115/8/1）納入出處。口服 vancomycin、fidaxomicin 只作用於腸道（C. difficile），不放入矩陣。測試：靜態檢查、抗菌譜與比較組合模擬、文字快照比對、瀏覽器快速模式＋抗菌譜分頁完整點擊。
 2026-11-24 v1.7：新加入抗菌譜的藥補齊其他功能。修正：用藥調整把 CRE 的新型 β-lactam 判為無效（現在 ceftazidime-avibactam、cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam 不判無效，且「需更換」不首推台灣查無許可證的藥）；cefiderocol、aztreonam-avibactam 對 G(+)／厭氧菌、sulbactam-durlobactam 對 A. baumannii 以外的菌判無效；aztreonam 對 H. influenzae 原誤判無效（仿單適應菌）；aztreonam 遇 ESBL 判無效、amoxicillin-clavulanate 遇 ESBL 警示；meropenem／imipenem 升階方向改依 carbapenemase 型別。新增：交互作用（valproic acid 補 imipenem-relebactam、meropenem-vaborbactam；ganciclovir、warfarin、methotrexate、allopurinol、probenecid、metformin、制酸劑、isotretinoin、β-lactamase 誘導劑、尿液試紙）、11 個藥的肝功能（依仿單）、5 個新型 β-lactam 的懷孕說明、升階方向、cephalosporin 過敏時 aztreonam 的側鏈警示、PK/PD 表、藥物頁「標靶治療」出處（可跳抗藥卡）、MDR 危險因子「過去培養出 CRAB」、經驗性治療的 CRE／DTR-PA／CRAB 史依型別列方案（取自標靶治療）。測試：靜態、全模組組合模擬（新增 v17 不變式並做突變測試）、快照比對、瀏覽器。
+2026-12-13 v1.8.1：出處頁整理——資料來源依類別分組收合（點出處看完整引用）、已有新版的出處標「舊版」放在各組最後、加篩選框；使用說明收成一張條列卡，抗菌譜校正紀錄與較早版本紀錄改為收合。臨床內容未變。測試：靜態檢查、快照文字比對（內容相同，只多分組標題）、e2e 快速模式與出處頁。
 2026-12-13 v1.8（每季指引檢查）：發燒性嗜中性球低下高風險依 ECIL-10（2025）改寫——carbapenem 起始限敗血症／休克、ESBL 移生或感染史（無風險者 piperacillin-tazobactam 或 cefepime 首選，meropenem 列替代並並列 IDSA 2010 說法）；aminoglycoside 改為敗血症或休克時「可考慮」；glycopeptide 加藥條件與 IDSA 2010 並列；新增持續發燒、72–96 小時降階、停藥條件（IV ≥72 小時＋退燒 ≥48 小時，不論 ANC）、確定感染與 G(−) 菌血症療程；CRE／CRAB 史改列依型別方案。Histoplasma 重症依 IDSA 2026 共識。健保 10.5.4（imipenem-relebactam）、CLSI M100 2026（aztreonam-avibactam 判讀標準、Acinetobacter aminoglycoside 與 minocycline 推定）、FDA 新核准 tebipenem pivoxil、cefepime-zidebactam、淋病 zoliflodacin、gepotidacin 加註；ATS CAP 2025 加 IDSA 不背書聲明出處。測試：靜態檢查、全部組合模擬（新增 fn 模組 72 組，突變測試確認抓得到舊版）、快照差異逐條確認、情境審查 14 例、e2e 完整模式。
-80 kg 2 g、>120 kg 3 g IV。邊界值（80、120 kg）app 分別歸為 2 g。
 A. baumannii
 A. baumannii
 A. baumannii
@@ -159523,7 +159297,6 @@ A. baumannii
 AAAAI/ACAAI 2022
 AASLD 2021
 ACOG 717
-ACOG Committee Opinion No. 717: Sulfonamides, Nitrofurantoin, and Risk of Birth Defects. Obstet Gynecol 2017;130:e150-2.
 ACTIVE 2019
 AGA CDI 2026
 AGS Beers 2023
@@ -159539,14 +159312,8 @@ ATTACK 2023
 AUA BPS 2019
 AUA 輸精管結紮 2026
 AWMF S3 2025
-Aguilar-Guisado M, et al. Optimisation of empirical antimicrobial therapy in patients with haematological malignancies and febrile neutropenia (How Long study). Lancet Haematol 2017;4:e573-83.
-American Gastroenterological Association. Management of Clostridioides difficile Infection in Adults（2026-06-30）。依 Guideline Central 摘要核對：首次非猛爆型 fidaxomicin 優先、vancomycin 可接受；metronidazole 不用於非猛爆型；第一次復發 vancomycin 遞減或 fidaxomicin；第二次復發後糞便微菌叢治療。
-American Geriatrics Society 2023 Updated AGS Beers Criteria：nitrofurantoin 在 CrCl
-American Urological Association. Best Practice Statement: Urologic Procedures and Antimicrobial Prophylaxis (2019 update), Table V（Recommended antimicrobial prophylaxis for urologic procedures）。
-American Urological Association. Vasectomy: AUA Guideline (2026). Statement 7: Clinicians may forego peri-procedural antibiotics for patients undergoing vasectomy unless the patient is at high risk of infection（Expert Opinion）。
 Amikacin
 Amox-clav 仿單
-Amoxicillin capsules US Prescribing Information 第 7 節：probenecid、口服抗凝血劑（INR 上升）、allopurinol（皮疹增加）、口服避孕藥；無肝功能劑量調整。EMA PRAC（amoxicillin PSUSA 2022）：penicillin 可減少 methotrexate 排除、增加毒性。
 Amoxicillin 仿單
 AmpC 穩定
 AmpC 穩定
@@ -159565,38 +159332,21 @@ Ampicillin-sulbactam
 Ampicillin-sulbactam
 Ampicillin-sulbactam 仿單
 Anidulafungin
-Antimicrobial resistance among imipenem-non-susceptible Escherichia coli and Klebsiella pneumoniae isolates, with an emphasis on novel β-lactam/β-lactamase inhibitor combinations and tetracycline derivatives（TSAR 2020–2022）. J Microbiol Immunol Infect 2025。3,260 株 E. coli、1,457 株 K. pneumoniae 中，imipenem 不感受分別 0.9%、9.5%。
 Aspergillus flavus
 Aspergillus fumigatus
 Aspergillus terreus
-Augmentin（amoxicillin／clavulanate）US prescribing information：GFR
-Averbuch D, et al. European guidelines for empirical antibacterial therapy for febrile neutropenic patients in the era of growing resistance (ECIL-4). Haematologica 2013;98:1826-35.
-Avycaz US prescribing information, Table 3：CrCl 31–50 1.25 g q8h；16–30 0.94 g q12h；6–15 0.94 g q24h；≤5 0.94 g q48h；透析日於透析後。
-Aztreonam for Injection US prescribing information（Pfizer）：CrCl 10–30 首劑後減半；
 Aztreonam 仿單
 Aztreonam-avibactam 仿單
 B. fragilis 抗藥上升
 B. fragilis 產 β-lactamase
 BALANCE 2024
-BALANCE Investigators. Antibiotic Treatment for 7 versus 14 Days in Patients with Bloodstream Infections. N Engl J Med 2024 (doi:10.1056/NEJMoa2404991).
-Bactrim DS US prescribing information：CrCl >30 一般劑量；15–30 半量；
-Bennett JE, Dolin R, Blaser MJ. Mandell, Douglas, and Bennett's Principles and Practice of Infectious Diseases, 9th ed. Elsevier 2020.
-Berbari EF, et al. 2015 IDSA Clinical Practice Guidelines for the Diagnosis and Treatment of Native Vertebral Osteomyelitis in Adults. Clin Infect Dis 2015;61:e26-46.
-Bernard L, et al. Antibiotic Therapy for 6 or 12 Weeks for Prosthetic Joint Infection. N Engl J Med 2021;384:1991-2001.
 Bezlotoxumab 下市
-Biggins SW, et al. Diagnosis, Evaluation, and Management of Ascites, SBP and Hepatorenal Syndrome: 2021 Practice Guidance by AASLD. Hepatology 2021;74:1014-48.
-Bodilsen J, et al. ESCMID guidelines on diagnosis and treatment of brain abscess in children and adults. Clin Microbiol Infect 2024;30:66-89.
-Bratzler DW, et al. Clinical practice guidelines for antimicrobial prophylaxis in surgery. Am J Health Syst Pharm 2013;70:195-283.
 Britt 2015
-Britt NS, et al. Comparison of the effectiveness and safety of linezolid and daptomycin in vancomycin-resistant enterococcal bloodstream infection: a national cohort study of Veterans Affairs patients. Clin Infect Dis 2015;61:871-8。Linezolid 治療失敗較多（調整 RR 1.15），依同期社論（McKinnell & Arias, CID 2015;61:879-82）摘要。
 Bugs & Drugs
-Bugs & Drugs（Alberta Health Services），Enterococcus faecalis：ampicillin 感受不一定代表 piperacillin-tazobactam 感受；ampicillin 抗藥則可推定 piperacillin-tazobactam 抗藥。（CLSI M100 原文未讀到，請確認）
 CDC STI 2021
 CDC Vibrio 2024
-CDC. Clinical Overview of Vibriosis（2024 更新）：3rd-gen cephalosporin（如 ceftazidime）＋ doxycycline，並積極清創。
 CLSI 2023：amikacin 對 P. aeruginosa 的判讀標準只適用泌尿道來源
 CLSI 2023：gentamicin 不再是 P. aeruginosa 的治療選項（判讀標準已移除）
-CLSI AST News Update（June 2023）: M100-Ed33 updated aminoglycoside breakpoints for Enterobacterales and P. aeruginosa。Gentamicin 不再列為 P. aeruginosa 的建議治療選項，建議實驗室不報告或報 R。
 CLSI M100
 CLSI M100
 CLSI M100
@@ -159604,21 +159354,15 @@ CLSI M100 2023
 CLSI M100 2023
 CLSI M100 2023
 CLSI M100 2026
-CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing, 36th ed（2026-01）。新增 aztreonam-avibactam 腸道菌判讀標準（MIC S ≤4/4、I 8/4、R ≥16/4 µg/mL，與 FDA 認可值相同）；Acinetobacter：amikacin、gentamicin、tobramycin 判讀標準下修一個稀釋倍數，doxycycline、tetracycline 標準移除，doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受；sulbactam-durlobactam 報告層級移到 carbapenem 之後。依 CLSI 2025-06 會議紀錄、FDA STIC 頁面與二手摘要核對，M100 原文未讀。
-CLSI M100 Performance Standards for Antimicrobial Susceptibility Testing（最新版），Appendix B：Intrinsic Resistance。
 CLSI M39
-CLSI M39 Analysis and Presentation of Cumulative Antimicrobial Susceptibility Test Data（5th ed）：只列入分析期間 ≥30 株的菌種，每位病人每期取第一株。依 Tran C, et al. Estimated Impact of Low Isolate Numbers on the Reliability of Cumulative Antibiogram Data. Microbiol Spectr 2023;11:e03939-22 引述。
 CRAB 多對 FQ 抗藥
 CRAB 多對 FQ 抗藥
 CRAB 多對 FQ 抗藥
-Cancidas（caspofungin）SmPC 4.2（UK eMC）：Child-Pugh 5–6 不需調整；7–9 首日 70 mg，之後 35 mg/day；>9 無臨床經驗。
 Caspofungin
 Caspofungin 仿單
-Cefazolin for Injection USP, US prescribing information, Table 5：CrCl 35–54 每 8 小時以上；11–34 半量 q12h；≤10 半量 q18–24h。透析與 CRRT 未列。
 Cefazolin 仿單
 Cefepime
 Cefepime
-Cefepime US prescribing information, Table 2：CrCl >60 正常；30–60、11–29、
 Cefepime 仿單
 Cefiderocol 仿單
 Ceftazidime
@@ -159637,36 +159381,22 @@ Ceftolozane-tazobactam 仿單（HABP／VABP）
 Ceftriaxone
 Ceftriaxone
 Ceftriaxone
-Ceftriaxone US prescribing information 5.7：單純肝功能不全不需調整；合併肝與明顯腎功能不全時每日不超過 2 g 並密切監測。
 Ceftriaxone 仿單
 Cefuroxime 仿單
 Cephalexin 仿單
-Chang CC, et al. Global guideline for the diagnosis and management of cryptococcosis: an initiative of ECMM and ISHAM in cooperation with ASM. Lancet Infect Dis 2024（2024-02）。高所得地區腦膜炎誘導：liposomal AmB 3–4 mg/kg/day ＋ flucytosine 25 mg/kg q6h。
-Changing epidemiology and antimicrobial resistance of bacteria causing bacteremia in Taiwan: 2002–2020. Microbiol Spectr 2024（TSAR，29 家醫院 14,539 株）。E. coli、K. pneumoniae 的 3rd-gen ceph 與 FQ 不感受明顯上升，carbapenem 不感受上升但幅度較小；MRSA 整體 51.2%；E. faecium vancomycin 抗藥由 2004 年 10.0% 升至 2020 年 47.7%。
-Chehab MA, et al. Adult and Pediatric Antibiotic Prophylaxis during Vascular and IR Procedures: A Society of Interventional Radiology Practice Parameter Update Endorsed by CIRSE and CAIR. J Vasc Interv Radiol 2018;29(11):1483-1501（網站最後更新 2024-01）。泌尿：經皮腎造廔置放與更換（IIb，C-LD／C-EO）。
 Chua 2023
-Chua KYL, et al. Antimicrobial resistance and its detection in Staphylococcus saprophyticus urinary isolates. Pathology 2023;55(7)。302 株尿液分離株：TMP-SMX 感受 98%、nitrofurantoin 100%、ciprofloxacin 100%；mecA 陽性（methicillin 抗藥）5.6%；VITEK2 判讀 methicillin 抗藥特異性差。
-Cipro US prescribing information, Table 4：CrCl 30–50 250–500 mg q12h；5–29 250–500 mg q18h；血液或腹膜透析 250–500 mg q24h（透析後）。
 Ciprofloxacin
 Ciprofloxacin
 Ciprofloxacin
 Ciprofloxacin
 Ciprofloxacin 仿單
 Clindamycin
-Copaescu AM, et al. Efficacy of a Clinical Decision Rule to Enable Direct Oral Challenge in Patients With Low-Risk Penicillin Allergy: The PALACE Randomized Clinical Trial. JAMA Intern Med 2023（PMID 37459086）。門診過敏科成人、PEN-FAST
-Cornely OA, et al. Global guideline for the diagnosis and management of candidiasis: an initiative of ECMM in cooperation with ISHAM and ASM. Lancet Infect Dis 2025.
-Cornely OA, et al. Global guideline for the diagnosis and management of mucormycosis. Lancet Infect Dis 2019;19:e405-21.
-Cresemba（isavuconazole）SmPC 4.2（2025-07）：Child-Pugh A、B 不需調整；Child-Pugh C 未研究，除非效益大於風險否則不建議。
 Cryptococcus neoformans
 Cryptococcus neoformans
 Cryptococcus neoformans
-Cubicin RF US prescribing information：CrCl ≥30 不調整；
 DATIPO 2021
 Daptomycin 仿單
-Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948-4042.
-Diflucan US prescribing information：負荷劑量不減；CrCl >50 100%；≤50（未透析）50%；血液透析每次透析後給 100%。
 Drekonja 2021
-Drekonja DM, et al. Effect of 7 vs 14 Days of Antibiotic Therapy on Resolution of Symptoms Among Afebrile Men With UTI. JAMA 2021;326:324-31.
 E. faecalis
 E. faecalis
 E. faecalis
@@ -159681,7 +159411,6 @@ E. faecium 多對 ampicillin 抗藥
 E. faecium 多對 ampicillin／penicillin 抗藥
 E. faecium 多抗藥
 EAU 2026
-EAU Guidelines on Urological Infections, 2026 edition（2025 版的有限更新：膀胱炎診斷與治療、新增真菌 UTI 章節、攝護腺切片預防、劑量檢視）。本版依 EAU Pocket Guidelines 2026 與 Summary of Changes 核對（uroweb.org）；前列腺炎、副睪炎、阻塞處理章節 2026 未列為修改。Urosepsis 章節更新預計 2027。
 ECIL-10 2025
 ECIL-4
 ECMM Candida 2025
@@ -159694,31 +159423,20 @@ ESCMID MDR-GNB 2022
 ESCMID 腦膜炎 2016
 ESCMID 腦膿瘍 2024
 ESCMID-ECMM-ERS Aspergillus 2017
-EUCAST Expected Resistant Phenotypes v1.2（2023-01-13）。≥90% 菌株抗藥即列為預期抗藥（例如 K. pneumoniae 對 ampicillin），不需測藥敏、可直接報 R。
 EUCAST 預期抗藥表現型 v1.2
 Echinocandin 對 Cryptococcus 無效
 Echinocandin 對 Cryptococcus 無效
 Echinocandin 對 Cryptococcus 無效
-Emblaveo UK SmPC（2026-05-28 更新）。CrCl >50：首劑 2 g/0.67 g，之後 1.5 g/0.5 g q6h（輸注 3 h）；>30–50：首劑 2 g/0.67 g，之後 0.75 g/0.25 g q6h；>15–30：首劑 1.35 g/0.45 g，之後 0.675 g/0.225 g q8h；≤15 且 HD：首劑 1 g/0.33 g，之後 0.675 g/0.225 g q12h（透析後）；≤15 未透析不建議；CRRT 劑量高於 HD。FDA 2025-02 核准（cIAI）。台灣：查無許可證資料，請確認。
-Empirical and targeted antimicrobial therapy in patients with febrile neutropenia and haematological malignancy or after haematopoietic cell transplantation: recommendations from the 10th European Conference on Infections in Leukaemia. Lancet Infect Dis 2025（online 2025-11-26；doi 10.1016/S1473-3099(25)00619-X）。對象：血液惡性腫瘤或造血幹細胞移植病人。本版依 ECIL 官網 bacterial group final recommendations（2024-09 簡報）核對；Lancet 全文未讀，與期刊版若有差異請以原文確認。
 Enterococcus 對 cephalosporin 天生抗藥
 Ertapenem
 Ertapenem
 Ertapenem
 Ertapenem 仿單
-Evans L, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49:e1063-143.
-FDA 2025-12 核准口服 zoliflodacin 與 gepotidacin 治療單純泌尿生殖道淋病（依 NYC DOHMH 2026-04-13 致醫師函）。CDC STI 2021 指引尚未納入。台灣未上市。
-FDA 2026 年中（2026-05-30／06-01 公告）核准 Zaynich（cefepime-zidebactam）IV：成人 cUTI（含腎盂腎炎），菌種 E. coli、K. pneumoniae、P. mirabilis、E. cloacae complex、P. aeruginosa。ENHANCE-1 phase 3：合併臨床與微生物反應 89% vs meropenem 68.4%。台灣未上市。
-FDA 2026-06-17 核准 Utebzi（tebipenem pivoxil）口服錠：成人 cUTI（含腎盂腎炎），限沒有其他口服選擇者；菌種 E. coli、K. pneumoniae、E. cloacae complex、K. oxytoca 等。PIVOT-PO phase 3（1,690 例，對 IV imipenem-cilastatin 不劣）。含 pivalate，不可超過建議療程（carnitine 缺乏）。台灣未上市。
 FDA 淋病新藥 2025
-FETROJA（cefiderocol）US Prescribing Information；EU Fetcroja SmPC。CrCl 60–119：2 g q8h（輸注 3 h）；≥120：2 g q6h；30–59：1.5 g q8h；15–29：1 g q8h；
 Fluconazole 仿單
 Foolad 2018
-Foolad F, Taylor BD, Shelburne SA, Arias CA, Aitken SL. Association of daptomycin dosing regimen and mortality in patients with VRE bacteraemia: a review. J Antimicrob Chemother 2018;73:2277-83。結論：VRE 菌血症以 daptomycin 為優先；≥9 mg/kg 與較低 14 天死亡率相關（Chuang 2017 調整 OR 0.09，回溯性）。
-Fortaz US prescribing information, Table 4：CrCl 31–50 1 g q12h；16–30 1 g q24h；6–15 500 mg q24h；
 Fosfomycin trometamol
 Fosfomycin trometamol
-Freifeld AG, et al. Clinical Practice Guideline for the Use of Antimicrobial Agents in Neutropenic Patients with Cancer: 2010 Update by IDSA. Clin Infect Dis 2011;52:e56-93.
 Fusarium
 Fusarium
 GAS 多感受；台灣肺炎鏈球菌抗藥高
@@ -159735,21 +159453,9 @@ GNB
 GNB
 Gentamicin
 Gjika 2019
-Gjika E, et al. Two weeks versus four weeks of antibiotic therapy after surgical drainage for native joint bacterial arthritis: a prospective, randomised, non-inferiority trial. Ann Rheum Dis 2019;78:1114-21.
-Gomi H, et al. Tokyo Guidelines 2018: antimicrobial therapy for acute cholangitis and cholecystitis. J Hepatobiliary Pancreat Sci 2018;25:3-16.
-Gupta K, et al. International Clinical Practice Guidelines for the Treatment of Acute Uncomplicated Cystitis and Pyelonephritis in Women. Clin Infect Dis 2011;52:e103-20.
 Hamada 2022
-Hamada Y, et al. PK/PD Analysis and Dose Optimization of Cefmetazole and Flomoxef against ESBL-Producing Enterobacterales in Invasive UTI Considering Renal Function. Antibiotics 2022;11:456.
 Hamilton HHS
-Hamilton Health Sciences ID Handbook: Aminoglycoside Dosing（© 2020）。院內規範，請以原文確認：每日一次 5–7 mg/kg（amikacin 15 mg/kg，濃度先 ÷2 再標 Hartford nomogram）；傳統分次劑量與 peak／trough 目標；透析劑量與透析前濃度目標。
-Harris PNA, et al. Effect of Piperacillin-Tazobactam vs Meropenem on 30-Day Mortality for Patients With E coli or Klebsiella pneumoniae Bloodstream Infection and Ceftriaxone Resistance: A Randomized Clinical Trial. JAMA 2018;320:984-94。30 天死亡率 12.3% vs 3.7%。
-Hooton TM, et al. Diagnosis, Prevention, and Treatment of Catheter-Associated UTI in Adults. Clin Infect Dis 2010;50:625-63.
 How Long 2017
-Hsueh PR, et al. High prevalence of macrolide- and β-lactam-resistant S. pneumoniae in Taiwan: SMART program. Antimicrob Agents Chemother 2003;47:2145-51.
-IDSA 2024 Clinical Practice Guideline Update on Complicated Intra-abdominal Infections: Part 1（風險評估、影像、微生物檢查）。Clin Infect Dis 2024;79(Suppl 3)。抗生素選擇部分尚未發布。
-IDSA 2025 Clinical Practice Guideline Update on Histoplasmosis（Part 1：histoplasmoma、輕中度急性肺部感染）。Clin Infect Dis 2025。免疫正常的輕度急性肺部感染不常規治療；中度可治療或觀察；需治療時 itraconazole 首選並監測濃度。重症見 HISTO26（2026 共識）。
-IDSA 2026 Guidance on the Treatment of Gram-Negative Infections: What Is New and What Should Change at the Bedside? Infect Dis Rep 2026;18(6):127；IDSA 網站 Notable Updates；Guideline Central 摘要。用來核對 IDSA AMR 2026 全文讀不到的段落：KPC 以 meropenem-vaborbactam 略優先，其次 ceftazidime-avibactam、imipenem-relebactam（治療中抗藥：CZA 約 10%，另兩者
-IDSA 2026 consensus statement on the initial antifungal treatment of severe histoplasmosis（嚴重急性肺部與瀰漫性）in adults, children, and pregnant people. Clin Infect Dis 2026（doi 10.1093/cid/ciag632；2026-09-16 刊出）。專家共識（非 GRADE，同意 >75%）：liposomal AmB 3 mg/kg/day 首選，CNS 5 mg/kg/day 誘導 4–6 週；非 CNS 誘導期傳統 7–14 天，臨床改善或毒性時可縮短；改 itraconazole（傳統劑型 200 mg tid ×3 天後 q12h；SUBA 130 mg tid ×3 天後 qd–bid），所有病人 1–2 週測隨機濃度，目標 1–4 mg/L；第一孕期避免 azole。本版依二手摘要（Afya 2026-12-02）核對，原文未讀，請以原文確認；重症定義、AmB 替代劑型與總療程未核對。
 IDSA 2026 摘要
 IDSA AMR 2024
 IDSA AMR 2026
@@ -159790,24 +159496,19 @@ IDSA PJI 2013
 IDSA SSTI 2014
 IDSA cIAI 2024（Part 1）
 IDSA cUTI 2025
-IDSA cUTI 2025 只處理經驗性用藥（未針對 Enterococcus、S. aureus、S. saprophyticus 給建議），IDSA AMR 2026 只涵蓋 G(−) 抗藥菌，IDSA MRSA 2011 未涵蓋泌尿道感染。此選項依同一行其他出處（原始研究、綜論、教科書）與仿單。
 IDSA 脊椎骨髓炎 2015
 IDSA 腦膜炎 2004
 IDSA 院內腦膜炎 2017
 IDSA/ATS HAP/VAP 2016
 IDSA/ESCMID 2010
-IDSA/ESCMID 2026 Guidance: Staphylococcus aureus Bacteremia — Risk Stratification, Diagnostic Evaluation, and Management of Adults and Children。依 Guideline Central 摘要核對：48 小時抽 ≥2 套追蹤血培養、之後每 24–48 小時至轉陰；所有成人 TTE；有增加風險特徵者 TEE；增加風險且病灶不明做全身影像；評估後無深部病灶 14 天。口服降階、用藥選擇部分未核對。
 IDSA/ESCMID SAB 2026
 IDSA/SHEA CDI 2021
 IWGDF/IDSA 2023
-Imipenem and Cilastatin for Injection, US prescribing information, Table 3（依 CrCl 劑量）。
 Imipenem 仿單
 Imipenem-cilastatin
 Imipenem-cilastatin
 Imipenem-cilastatin
 Imipenem-relebactam 仿單
-Infectious Diseases Society of America. 2025 Guideline on Management and Treatment of Complicated Urinary Tract Infections. Clin Infect Dis, published July 17, 2025.
-Invanz US prescribing information：CrCl ≤30 500 mg q24h；透析前 6 小時內給藥者，透析後補 150 mg。
 Isavuconazole 仿單
 Itraconazole
 Itraconazole
@@ -159817,37 +159518,19 @@ Itraconazole 對 Fusarium 多無效
 Itraconazole 為麴菌症替代藥
 Itraconazole 為麴菌症替代藥
 Itraconazole 為麴菌症替代藥
-Iversen K, et al. Partial Oral versus Intravenous Antibiotic Treatment of Endocarditis. N Engl J Med 2019;380:415-24.
-Johnson S, et al. Clinical Practice Guideline by IDSA and SHEA: 2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults. Clin Infect Dis 2021;73:e1029-44.
-Jones BE, et al. Diagnosis and Management of Community-acquired Pneumonia. An Official ATS Clinical Practice Guideline. Am J Respir Crit Care Med 2025（IDSA 未背書此更新）.
-Kaasch AJ, et al. Efficacy and safety of an early oral switch in low-risk Staphylococcus aureus bloodstream infection (SABATO). Lancet Infect Dis 2024 (PMID 38244557).
-Kalil AC, et al. Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines by IDSA and ATS. Clin Infect Dis 2016;63:e61-111.
-Kaye KS, et al. Efficacy and safety of sulbactam–durlobactam versus colistin for the treatment of patients with serious infections caused by Acinetobacter baumannii–calcoaceticus complex (ATTACK): a multicentre, randomised, active-controlled, phase 3, non-inferiority clinical trial. Lancet Infect Dis 2023;23:1072-84。CRAB 28 天死亡率 19%（12/63）vs colistin 32%（20/62）；腎毒性 13% vs 38%（兩組皆合併 imipenem）。
-Keflex（cephalexin）US prescribing information, Table 1：CrCl ≥60 不調整；30–59 每日上限 1 g；15–29 250 mg q8–12h；5–14 250 mg q24h；1–4 250 mg q48–60h；透析資料不足。
-Khan DA, et al. Drug allergy: A 2022 practice parameter update. J Allergy Clin Immunol 2022;150:1333-93.
-Klebsiella meningitis in Taiwan: an overview. Epidemiol Infect（Cambridge）。
-Klompas M, et al. Infectious Diseases Society of America (IDSA) Position Statement: Why IDSA Did Not Endorse the Community-Acquired Pneumonia Guidelines 2025 Update. Clin Infect Dis 2025（online 2025-12-04；doi 10.1093/cid/ciaf625）。IDSA 同意 10 項建議中的 8 項；不背書的原因是呼吸道病毒檢驗陽性時仍建議給抗生素的部分，認為缺乏證據。
-Kullberg BJ, et al. Isavuconazole versus caspofungin in the treatment of candidemia and other invasive Candida infections: the ACTIVE trial. Clin Infect Dis 2019;68:1981–9。主要終點（IV 結束時整體反應）isavuconazole 60.3% vs caspofungin 71.1%，未達不劣性。
-Levaquin US prescribing information：CrCl ≥50 不調整；750 mg 方案 20–49 q48h、10–19 與 HD／CAPD 首劑 750 mg 後 500 mg q48h；500 mg 方案 20–49 首劑後 250 mg q24h、10–19 與 HD／CAPD 250 mg q48h。
 Levofloxacin
 Levofloxacin
 Levofloxacin
 Levofloxacin 750 mg 為呼吸道 FQ
 Levofloxacin 仿單
-Li HK, et al. Oral versus Intravenous Antibiotics for Bone and Joint Infection. N Engl J Med 2019;380:425-36.
-Liu C, et al. Clinical Practice Guidelines by IDSA for the Treatment of MRSA Infections. Clin Infect Dis 2011;52:e18-55.
-Liu CY, et al. Increasing trends in antimicrobial resistance among clinically important anaerobes and Bacteroides fragilis isolates causing nosocomial infections: emerging resistance to carbapenems. Antimicrob Agents Chemother 2008;52:3161-8（台大醫院）。2006 年菌血症 B. fragilis：imipenem／meropenem 不感受 7%／12%，moxifloxacin 感受 90%；ampicillin-sulbactam、cefmetazole、clindamycin 感受率逐年下降。
 MERINO 2018
-MINOCIN（minocycline）US Prescribing Information：肝毒性（肝功能不全者謹慎）；交互作用：抗凝血劑、penicillin、含 Al／Ca／Mg 制酸劑與鐵劑、isotretinoin（假性腦瘤）、口服避孕藥、ergot；懷孕可能傷害胎兒。
 MRSA
 MRSA 只作合併用藥（IV 劑型）；口服劑型僅用於膀胱炎
-MSD Manual Professional, Monobactams（2024）。Aztreonam 與其他 β-lactam 交叉過敏少見，但與 ceftazidime、cefiderocol 的 R1 側鏈相似。
 MSD Manual：Monobactam
 MSSA
 MSSA
 MSSA
 MSSA
-Macrobid（nitrofurantoin monohydrate／macrocrystals）US prescribing information：無尿、少尿或明顯腎功能不全（CrCl
 Mandell 9th
 Mandell 9th
 Mandell 9th
@@ -159864,36 +159547,25 @@ Mandell 9th
 Mandell 9th
 Mandell 9th
 Mason 2023
-Mason CY, Sobti A, Goodman AL. Staphylococcus aureus bacteriuria: implications and management. JAC Antimicrob Resist 2023（doi 10.1093/jacamr/dlac123）。無症狀者不治療（孕婦、泌尿道器械前例外）；全身不適（發燒、發炎指數上升、急性入院）時抽血液培養，閾值宜低；用藥依藥敏。
 Matzke 1984
-Matzke GR, et al. Pharmacokinetics of vancomycin in patients with various degrees of renal function. Antimicrob Agents Chemother 1984;25:433-7.
 Melioidosis NEJM
-Merck 於 2025 年初將 bezlotoxumab（ZINPLAVA）自全球市場撤出。
-Mermel LA, et al. Clinical Practice Guidelines for the Diagnosis and Management of Intravascular Catheter-Related Infection: 2009 Update by IDSA. Clin Infect Dis 2009;49:1-45.
 Meropenem
 Meropenem
-Meropenem US prescribing information, Table 1：CrCl >50 q8h；26–50 原劑量 q12h；10–25 半量 q12h；
 Meropenem 仿單
 Meropenem-vaborbactam 仿單
-Metlay JP, et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia. Am J Respir Crit Care Med 2019;200:e45-67.
-Metronidazole Tablets USP US label（2021，FDA）：Child-Pugh A、B 不需調整但監測不良反應；Child-Pugh C 劑量減 50%。IV 劑型仿單未另行核對。
 Metronidazole 仿單
 Micafungin
-Micafungin for injection US label 8.6：中度（Child-Pugh 7–9）、重度（10–12）肝功能不全不需調整。
 Micafungin 仿單
 Minocycline 仿單
 Molton 2020
-Molton JS, et al. Oral vs Intravenous Antibiotics for Patients With Klebsiella pneumoniae Liver Abscess: A Randomized, Controlled Noninferiority Study. Clin Infect Dis 2020;71:952-9.
 Moxifloxacin
 Moxifloxacin
 Moxifloxacin
 Moxifloxacin
 Moxifloxacin
 Nicolau 1995
-Nicolau DP, et al. Experience with a once-daily aminoglycoside program administered to 2,184 adult patients. Antimicrob Agents Chemother 1995;39:650-5.
 Nitrofurantoin 仿單
 OVIVA 2019
-Osmon DR, et al. Diagnosis and Management of Prosthetic Joint Infection: Clinical Practice Guidelines by IDSA. Clin Infect Dis 2013;56:e1-25.
 P. aeruginosa
 P. aeruginosa
 P. aeruginosa
@@ -159901,30 +159573,17 @@ P. aeruginosa
 PALACE 2023
 PEN-FAST 2020
 POET 2019
-Pappas PG, et al. Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by IDSA. Clin Infect Dis 2016;62:e1-50.
 Parente 2018
-Parente DM, et al. The Clinical Utility of MRSA Nasal Screening to Rule Out MRSA Pneumonia: A Diagnostic Meta-analysis. Clin Infect Dis 2018;67:1-7.
-Patterson TF, et al. Practice Guidelines for the Diagnosis and Management of Aspergillosis: 2016 Update by IDSA. Clin Infect Dis 2016;63:e1-60.
-Paul M, et al. ESCMID guidelines for the treatment of infections caused by multidrug-resistant Gram-negative bacilli (endorsed by ESICM). Clin Microbiol Infect 2022;28:521-47。2025 年起改版中（查證時尚未發表），本 app 依 2022 版。3GCephRE：菌血症重症用 carbapenem（Strong／moderate）；無休克可用 ertapenem（Conditional／moderate）；低風險非重症可用 piperacillin-tazobactam、amoxicillin-clavulanate、quinolone（Conditional／moderate）；cUTI 無休克用 aminoglycoside（Conditional／moderate）或 IV fosfomycin（Strong／high）；不建議 tigecycline（Strong against）、cephamycin 與 cefepime（Conditional against）。CRE：重症用 ceftazidime-avibactam 或 meropenem-vaborbactam（Conditional；MEV moderate、CZA low）；MBL 或對新藥抗藥用 cefiderocol（Conditional／low）或 aztreonam ＋ ceftazidime-avibactam（Conditional／moderate）；imipenem-relebactam 無建議；新藥感受時不建議合併治療（Strong against）。CRPA：重症用 ceftolozane-tazobactam（Conditional／very low）。CRAB：sulbactam 感受的 HAP／VAP 用 ampicillin-sulbactam（Conditional／low）；不建議 cefiderocol（Conditional against／low）；不建議 polymyxin ＋ meropenem 或 ＋ rifampin（Strong against）；重症用兩個體外有效藥（Conditional／very low）。
 Penicillin G
 Penicillin G
 Penicillin G 仿單
-Perfect JR, et al. Clinical Practice Guidelines for the Management of Cryptococcal Disease: 2010 Update by IDSA. Clin Infect Dis 2010;50:291-322.
-Perioperative and Peri-Interventional Antibiotic Prophylaxis in Urology: Key Recommendations from the German AWMF S3 Guideline, compared with EAU 2025. Urol Int 2025 (doi:10.1159/000550029).
-Pfizerpen（penicillin G potassium）US prescribing information：只有重度腎功能不全需調整；尿毒症 CrCl >10：足量負荷後半量 q4–5h；CrCl
 Piperacillin-tazobactam
 Piperacillin-tazobactam
 Piperacillin-tazobactam
 Piperacillin-tazobactam 仿單
 Polymyxin 共識 2019
-Posaconazole delayed-release tablets US label：Child-Pugh A、B、C 不需調整（未專門研究）；口服懸液劑無肝功能劑量建議。
 Posaconazole 仿單
-Prescott HC, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026. Crit Care Med 2026（2026-03-23；doi 10.1097/CCM.0000000000007089）。依 Executive Summary 摘要核對：休克 1 小時內給藥；可能 sepsis 無休克在 3 小時內（與 2021 相同）；負荷劑量後延長輸注 β-lactam 升為 Strong；有微生物結果後降階升為 Strong；無危險因子不常規涵蓋厭氧菌；不建議常規經驗性抗黴菌。
 Pugh 1973
-Pugh RN, et al. Transection of the oesophagus for bleeding oesophageal varices. Br J Surg 1973;60:646-9（Child-Pugh 分級：bilirubin、albumin、INR／PT、腹水、肝腦病變各 1–3 分；5–6 A、7–9 B、10–15 C）。
-RECARBRIO US Prescribing Information。CrCl ≥90：1.25 g q6h（輸注 30 min）；60–89：1 g；30–59：0.75 g；15–29 或 HD：0.5 g q6h（透析後）；
-Resistance rates of non-albicans Candida infections in Taiwan after the revision of 2012 CLSI breakpoints. Infect Drug Resist 2019;12:235-40（5 家醫學中心，2011–2014）。C. tropicalis 占 42.4%，fluconazole 不感受 36.3%；C. glabrata fluconazole SDD 94.4%、R 5.6%；echinocandin 中 micafungin、anidulafungin 感受率仍高。
-Rybak MJ, et al. Therapeutic monitoring of vancomycin for serious MRSA infections: revised consensus guideline (ASHP/IDSA/PIDS/SIDP). Am J Health Syst Pharm 2020;77:835-64.
 S. aureus 只作合併用藥（IV 劑型）；口服劑型僅用於膀胱炎
 SABATO 2024
 SIR 2018
@@ -159933,14 +159592,8 @@ SIS/IDSA cIAI 2010
 SSC 2021
 SSC 2026
 STOP-IT 2015
-Sawyer RG, et al. Trial of Short-Course Antimicrobial Therapy for Intraabdominal Infection. N Engl J Med 2015;372:1996-2005.
-Senneville É, et al. IWGDF/IDSA Guidelines on the Diagnosis and Treatment of Diabetes-related Foot Infections (IWGDF/IDSA 2023). Clin Infect Dis 2023.
 Siu 2012
-Siu LK, et al. Klebsiella pneumoniae liver abscess: a new invasive syndrome. Lancet Infect Dis 2012;12:881-7.
-Solomkin JS, et al. Diagnosis and Management of Complicated Intra-abdominal Infection in Adults and Children: Guidelines by SIS and IDSA. Clin Infect Dis 2010;50:133-64.
 Stanford AG 2021
-Stanford Health Care Aminoglycoside Dosing Guideline（rev. 06/2021）。院內規範，請以原文確認：Hartford 7 mg/kg、Urban-Craig 5 mg/kg（amikacin 15 mg/kg）；兩點濃度藥動公式；協同劑量；HD／CRRT 劑量。
-Stevens DL, et al. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update. Clin Infect Dis 2014;59:e10-52.
 Strep
 Strep
 Strep
@@ -159948,7 +159601,6 @@ Strep
 Strep
 Sulbactam-durlobactam 仿單
 Sulbactam/cefoperazone 仿單
-Sulbactam/cefoperazone（Pfizer）仿單：成人劑量、sulbactam 每日上限 4 g、腎功能調整。
 TMP-SMX 仿單
 TSAR CRE 2020–2022
 TSAR 國衛院
@@ -159960,51 +159612,19 @@ TSAR 國衛院
 TSAR 國衛院
 TSAR 國衛院
 TSAR 菌血症 2002–2020
-Taiwan Surveillance of Antimicrobial Resistance (TSAR). Antimicrobial Non-Susceptibility of E. coli from Outpatients and ER Patients in Taiwan. PLoS One 2015;10:e0144103.
 Talan 2016
-Talan DA, et al. Trimethoprim-Sulfamethoxazole versus Placebo for Uncomplicated Skin Abscess. N Engl J Med 2016;374:823-32.
-Tamma PD, Bonomo RA, Heil EL, Justo JA, Satlin MJ, Mathers AJ. IDSA 2026 Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections. Clin Infect Dis 2026（2026-07-30 上線；doi 10.1093/cid/ciag481），取代 2024 版。ESBL、AmpC、CRE 泌尿道感染依原文核對；DTR P. aeruginosa、CRAB、S. maltophilia 因網頁全文截斷，依 IDSA 與 Guideline Central 更新摘要核對，請以原文確認。
-Tamma PD, et al. Infectious Diseases Society of America 2024 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections. Clin Infect Dis 2024（已由 2026 版取代，僅用於標示舊版說法）。
-Taplitz RA, et al. Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: ASCO and IDSA Clinical Practice Guideline Update. J Clin Oncol 2018;36:1443-53.
-Targocid (teicoplanin) Summary of Product Characteristics（EMA Article 30 統一仿單；UK eMC）。
 Teicoplanin 仿單
-Teng LJ, et al. High Incidence of Cefoxitin and Clindamycin Resistance among Anaerobes in Taiwan. Antimicrob Agents Chemother 2002;46:2908-13。B. fragilis clindamycin 抗藥 33%；非 fragilis 的 B. fragilis group clindamycin 50–70%、cefoxitin 31–65%；meropenem 抗藥
-The Surgical Infection Society Guidelines on the Management of Intra-Abdominal Infection: 2024 Update. Surg Infect 2024（doi 10.1089/sur.2024.137）。全文未能取得，抗生素建議內容請確認。
-Tigecycline US prescribing information：Child-Pugh A、B 不需調整；Child-Pugh C 首劑 100 mg，之後 25 mg q12h，謹慎使用並監測療效。
 Tigecycline 仿單
 Tokyo Guidelines 2018
-Torres A, et al. International ERS/ESICM/ESCMID/ALAT guidelines for the management of HAP and VAP. Eur Respir J 2017;50:1700582.
-Trubiano JA, et al. Development and Validation of a Penicillin Allergy Clinical Decision Rule. JAMA Intern Med 2020（PMID 32176248）。F：≤5 年 2 分；A/S：過敏性休克／血管性水腫或 SCAR 2 分；T：需要治療 1 分。
-Tsai YT, et al. The first invasive Candida auris infection in Taiwan. Emerg Microbes Infect 2022;11:1867-75。2018 年首例（傷口）、2022 年首例念珠菌血症（越南住院後），皆 South Asian clade，對 fluconazole、amphotericin B、echinocandin 感受。
-Tsuji BT, et al. International Consensus Guidelines for the Optimal Use of the Polymyxins. Pharmacotherapy 2019;39:10-39.
-Tunkel AR, et al. 2017 IDSA Clinical Practice Guidelines for Healthcare-Associated Ventriculitis and Meningitis. Clin Infect Dis 2017;64:e34-65.
-Tunkel AR, et al. Practice Guidelines for the Management of Bacterial Meningitis. Clin Infect Dis 2004;39:1267-84.
 UCSF IDMP
-UCSF Infectious Diseases Management Program: Adult Antimicrobial Dosing（aminoglycoside）。院內規範，請以原文確認：傳統分次 1.6 mg/kg q8h（CrCl >60）、peak 5–8、trough
-Ullmann AJ, et al. Diagnosis and management of Aspergillus diseases: executive summary of the 2017 ESCMID-ECMM-ERS guideline. Clin Microbiol Infect 2018;24 Suppl 1:e1–e38。肺部侵襲性麴菌症第一線：isavuconazole、voriconazole 為首選，liposomal AmB 為中度支持。
-Unasyn US prescribing information, Table 3：CrCl ≥30 1.5–3 g q6–8h；15–29 q12h；5–14 q24h。
 Utebzi 核准 2026
-VABOMERE US Prescribing Information（2024-12 修訂）。eGFR ≥50：4 g（2 g/2 g）q8h（輸注 3 h）；30–49：2 g q8h；15–29：2 g q12h；
-VFEND（voriconazole）SmPC：Child-Pugh A、B 負荷劑量不變、維持劑量減半；Child-Pugh C 未研究，效益大於風險才用並監測毒性。
 Vancomycin 共識 2020
 Voriconazole
 Voriconazole 仿單
 Voriconazole 為 Fusarium 首選之一
-Wheat LJ, et al. Clinical Practice Guidelines for the Management of Patients with Histoplasmosis: 2007 Update by IDSA. Clin Infect Dis 2007;45:807-25.
-Wiersinga WJ, Currie BJ, Peacock SJ. Melioidosis. N Engl J Med 2012;367:1035-44.
 Wingler 2021
-Wingler MJ, et al. Linezolid for the Treatment of Urinary Tract Infections Caused by Vancomycin-Resistant Enterococci. Pharmacy (Basel) 2021;9:175。單中心 45 例（linezolid 33 例，皆 ampicillin 抗藥 E. faecium）：微生物清除 100%，臨床治癒與其他藥物無顯著差異；樣本小。
-Workowski KA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep 2021;70(4).
-XACDURO US Prescribing Information（2023）。每劑 sulbactam 1 g ＋ durlobactam 1 g，輸注 3 h：CrCl ≥130 q4h；45–129 q6h；30–44 q8h；15–29 q12h；
 Yahav 2019
-Yahav D, et al. Seven Versus 14 Days of Antibiotic Therapy for Uncomplicated Gram-negative Bacteremia. Clin Infect Dis 2019;69:1091-8.
-ZERBAXA US Prescribing Information：HABP／VABP CrCl >50：3 g q8h（輸注 1 h）；30–50：1.5 g q8h；15–29：750 mg q8h；ESRD 接受 HD：首劑 2.25 g，之後 450 mg q8h（透析日於透析後盡早給）。
 Zaynich 核准 2026
-Zerbaxa US prescribing information, Table 3：cIAI／cUTI CrCl 30–50 750 mg、15–29 375 mg、HD 750 mg 首劑後 150 mg（皆 q8h）；HABP／VABP 加倍；CrCl
-Zevtera (ceftobiprole medocaril) SmPC, UK eMC.
-Zinacef SmPC（UK eMC）：CrCl >20 不減量；10–20 750 mg bid；
-Zosyn US prescribing information, Table 1：院內肺炎 CrCl >40 4.5 g q6h；20–40 3.375 g q6h；
-van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacterial meningitis. Clin Microbiol Infect 2016;22 Suppl 3:S37-62.
 ± → +
 ± → +
 ± → +
@@ -160023,6 +159643,11 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 ± → −
 ± → −
 ± → −
+→ CLSI M100 2026
+→ ECIL-10 2025
+→ IDSA AMR 2026
+→ IDSA Histoplasma 2025／2026
+→ SSC 2026
 − → +
 − → ±
 − → ±
@@ -160032,11 +159657,12 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 主要 anti-pseudomonal 藥物
 主要 anti-pseudomonal 藥物
 仿單
+仿單
 使用說明
 健保 10.3.8
 健保 10.5.4
-全民健康保險藥品給付規定 10.3.8 Cefiderocol（如 Fetroja），115/8/1 生效：限 18 歲以上、對 cefiderocol 具感受性之多重抗藥性革蘭氏陰性菌所致 (1) 複雜性泌尿道感染（含腎盂腎炎）、(2) HABP／VABP、(3) 其他高度懷疑或證實為多重抗藥性革蘭氏陰性菌感染。需經感染科專科醫師會診確認後使用，申報檢附會診紀錄；每使用滿 7 天需再會診，療程原則不超過 14 天，延長需感染科再次會診認可。
-全民健康保險藥品給付規定 10.5.4 Imipenem＋cilastatin＋relebactam（如 Recarbrio），114/1/1 生效：治療 18 歲以上成人，對 carbapenem 抗藥且對 imipenem/cilastatin/relebactam 感受之致病菌引起的 (1) 複雜性腹腔內感染、(2) 複雜性泌尿道感染、(3) 院內感染型肺炎。需經會診感染科醫師同意後使用，申報時檢附會診紀錄及相關病歷。
+健保給付規定
+劑量、TDM、過敏與特殊族群
 劑量以仿單與文中所列文獻為主；Sanford Guide 為訂閱制，未逐筆比對，請以院內藥劑部或 Sanford 核對。CRRT 劑量依常見 effluent 25–35 mL/kg/h 假設，實際請會診藥師。
 原圖 → 校正
 厭氧菌
@@ -160057,12 +159683,10 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 台灣厭氧菌 2002
 台灣厭氧菌 2008
 台灣感染症醫學會
-台灣感染症醫學會（IDST）：成人肺炎抗生素治療指引，第二版。
 台灣抗藥資料為全國或文獻層級，與單一醫院可能不同；有院內 antibiogram 時以院內為準。
+台灣與院內流行病學
 台灣非 albicans 念珠菌血症
 台灣首例侵襲性 C. auris
-各藥仿單與 Mandell 9th ed. 之口服生體可用率；數值為約略值，受進食與劑型影響。
-各藥品仿單（FDA label／DailyMed、台灣仿單）。v1.0 已將主要腎調整藥物改為各藥仿單出處；仍標「仿單」者多為不需腎調整的藥（ceftriaxone、moxifloxacin、doxycycline、linezolid、metronidazole、oxacillin、fusidic acid、rifampin、itraconazole）或仿單未列分段（ampicillin、amoxicillin）。Sanford Guide 為訂閱制，未逐筆比對。
 呼吸道 FQ
 單用易產生抗藥
 填入範例病人數值
@@ -160073,12 +159697,25 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 對 ampicillin 感受 E. faecalis 有活性
 抗菌譜原圖與目前指引或台灣抗藥資料不一致之處已直接改正，列表如下（點抗菌譜的圓點也會顯示）。
 抗菌譜校正紀錄
+指引・CNS 與心內膜炎
+指引・嗜中性球低下與 C. difficile
+指引・手術預防
+指引・抗藥菌
+指引・敗血症與菌血症
+指引・泌尿道與 STI
+指引・皮膚軟組織與骨關節
+指引・肺炎
+指引・腹腔感染
+指引・黴菌
 收藏只存在這次開啟的頁面（部位、嚴重度、危險因子），重新整理即清空；不存病人資料。
+教科書與其他
+新藥核准與下市
 會被 ESBL 水解
 欄位
 涵蓋 ESBL
 涵蓋 ESBL，為 ESBL 首選之一
 無指引直接建議
+版本紀錄
 理由
 生體可用率
 畫底線的縮寫可點開看全稱；每張卡片只標第一次出現的位置。
@@ -160088,15 +159725,39 @@ van de Beek D, et al. ESCMID guideline: diagnosis and treatment of acute bacteri
 肺炎鏈球菌活性差，不屬呼吸道 FQ
 肺炎鏈球菌（含 penicillin 不感受株，非腦膜炎）首選
 腎功能：Cockcroft-Gault，體重自動選擇（低於 IBW 用實際體重、≤120% IBW 用 IBW、>120% 用 AdjBW）；未填身高時用實際體重。eGFR（mL/min/1.73m²）在極端體型下與 CrCl 差異大，仿單劑量多以 CrCl 為準。
+臨床試驗與文獻
+舊版：
+舊版：
+舊版：
+舊版：
+舊版：
+藥敏判讀標準
 藥物
-衛生福利部疾病管制署科技研究計畫成果報告（國衛院 TSAR XII，2020 年 25 家醫院）：carbapenem 抗藥 K. pneumoniae 盛行率仍高，carbapenemase 基因仍以 blaKPC 與 blaOXA-48 為主；carbapenem 抗藥 E. coli 比例上升；mcr（colistin 抗藥基因）在 E. coli 持續上升；A. baumannii 以 class D carbapenemase 為主要抗藥機轉。
-衛生福利部雙和醫院（委託臺北醫學大學興建經營）全院常見菌種抗生素敏感試驗表，115 年第一季（2026-01～03），革蘭氏陰性菌與革蘭氏陽性菌兩表。依 CLSI M100-Ed35（2025）判讀；以病人數計；全院累積，未分檢體與病房。Colistin 只報 %I。E. coli、K. pneumoniae 的 cefotaxime 與 levofloxacin 原表為 0% 與 100%，與其他腸道菌不一致（自動藥敏套組無 cefotaxime），app 未採用，請向檢驗科確認。Staphylococcus 的 cefazolin、cephalexin 依 oxacillin，amoxicillin 依 ampicillin，doxycycline 未測時依 tetracycline，azithromycin 依 erythromycin（革蘭氏陽性菌），依 CLSI M100 的替代藥原則。
 資料來源
-資料查證日：2026-12-13（v1.8・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
+資料查證日：2026-12-13（v1.8.1・12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉）。標示「更新」者為 2024–2026 新指引與舊版不同之處。
+較早版本（10）
 院內 antibiogram 115Q1
-院內泌尿手術預防用藥規範（使用者提供，2026-10-25）：cefazolin 體重
 院內規範
 點藥名可顯示台灣常見商品名，僅供辨識；同成分可能有多家廠牌，院內品項以處方系統為準。
+（10）
+（11）
+（12）
+（162 筆，點出處看完整引用）
+（24）
+（2）
+（41）
+（4）
+（4）
+（5）
+（5）
+（5）
+（5）
+（5）
+（5）
+（6）
+（6）
+（6）
+（6）
 （72 歲男性、60 kg、165 cm、SCr 1.6）
 ## drug amoxicillin
 ++

@@ -175,6 +175,7 @@ th{font-size:.76rem;color:var(--muted);font-weight:600;letter-spacing:.04em}
 .kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:.92rem}
 .kv dt{color:var(--muted)}
 .kv dd{margin:0;font-family:var(--f-mono);font-weight:600}
+.refgrp{margin-top:8px}.refgrp>summary{font-weight:600}.refold{align-items:center}.refold .muted{font-size:.78rem}
 .reflist{font-size:.86rem;padding-left:18px}
 .reflist li{margin-bottom:6px}
 .reflist b{font-family:var(--f-mono);font-size:.78rem}
@@ -422,7 +423,7 @@ details.pf>summary{font-size:.86rem}
 <script>
 "use strict";
 const VERIFIED = "2026-12-13";
-const VERSION = "v1.8";
+const VERSION = "v1.8.1";
 const SCOPE = "12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉";
 
 /* ---------------- 出處 ---------------- */
@@ -838,7 +839,7 @@ const S = {
 };
 let R = null;
 /* 介面狀態（只影響顯示，不影響建議內容） */
-const UI = {edit:"sys", pt:null, mMore:false, last:{}, curSite:false, dpick:false, pxpick:true, cmpPick:true};
+const UI = {refq:"", edit:"sys", pt:null, mMore:false, last:{}, curSite:false, dpick:false, pxpick:true, cmpPick:true};
 
 /* ---------------- 計算 ---------------- */
 const num = v=>{const n=parseFloat(v);return Number.isFinite(n)?n:null};
@@ -3206,15 +3207,61 @@ function corrTable(){
       ${FCORR.map(([r,c,to,why,src])=>`<tr><td>${FCOLS[c][1]}</td><td><i>${FROWS[r][0]}</i></td><td>${SYM[+FROWS[r][1][c]]} → ${SYM[to]}</td><td>${why}${srcTags(src)}</td></tr>`).join("")}
     </tbody></table></div><div class="hint">另外：移除 cefpirome、doripenem；藥名改為學名，點藥名可看台灣常見商品名；拼字更正（C. glabrata、Cryptococcus neoformans）。</div>`;
 }
+// v1.8.1 出處頁：依類別分組（每個 REF 鍵只屬於一組；fuzz 檢查）
+const REF_GRP = [
+  ["指引・泌尿道與 STI",["IDSA_cUTI25","EAU_UI26","IDSA_cys10","IDSA_CAUTI09","CDC_STI21"]],
+  ["指引・抗藥菌",["IDSA_AMR24","IDSA26_REV","ESCMID_MDR22","IDSA_MRSA11","POLY19","IDSA_AMR24V"]],
+  ["指引・肺炎",["ATS25","IDSA_CAP25","ATS19","IDST_CAP","IDSA_HAP16","ERS_HAP17"]],
+  ["指引・敗血症與菌血症",["SSC26","SAB26","IDSA_CRBSI09","SSC21"]],
+  ["指引・腹腔感染",["IDSA_IAI24","SIS24","IDSA_IAI10","TG18","AASLD21"]],
+  ["指引・皮膚軟組織與骨關節",["IDSA_SSTI14","IWGDF23","CDC_VIB","IDSA_VO15","IDSA_PJI13"]],
+  ["指引・CNS 與心內膜炎",["ESCMID_MEN16","IDSA_MEN04","IDSA_VENT17","ESCMID_BA24","ESC_IE23"]],
+  ["指引・嗜中性球低下與 C. difficile",["ECIL10","IDSA_FN10","ASCO18","AGA_CDI26","IDSA_CDI21","ECIL4"]],
+  ["指引・黴菌",["ECMM_CAND25","IDSA_CAND16","IDSA_ASP16","ESCMID_ASP17","CRYPTO24","IDSA_CRYPTO10","HISTO26","HISTO25","MUCOR19","IDSA_HISTO07"]],
+  ["指引・手術預防",["HOSP_PX","AUA_PX19","AUA_VAS26","AWMF25","ASHP13","SIR18"]],
+  ["劑量、TDM、過敏與特殊族群",["VANCO20","STAN_AG","HHS_AG","UCSF_AG","MATZKE84","NICOLAU95","ALLERGY22","PENFAST20","PALACE23","BEERS23","ACOG717","PUGH73"]],
+  ["仿單",["LABEL","AMX_LABEL","AMC_LABEL","SAM_LABEL","PENG_LABEL","TZP_LABEL","CZ_LABEL","LEX_LABEL","CXM_LABEL","CRO_LABEL","CAZ_LABEL","FEP_LABEL","CPS_LABEL","BPR_LABEL","ETP_LABEL","MEM_LABEL","IPM_LABEL","AZT_LABEL","CZA_LABEL","CTZ_LABEL","CTZ_HAP","FDC_LABEL","IRE_LABEL","MEV_LABEL","AZA_SPC","SUD_LABEL","CIP_LABEL","LVX_LABEL","SXT_LABEL","NITRO_LABEL","MINO_LABEL","TIGE_LABEL","METRO_LABEL","DAP_LABEL","TEICO_SPC","FLU_LABEL","VORI_SPC","POSA_LABEL","ISAVU_SPC","CASPO_SPC","MICA_LABEL"]],
+  ["新藥核准與下市",["UTEBZI","ZAYNICH","GC_FDA25","BEZLO"]],
+  ["健保給付規定",["NHI_1038","NHI_1054"]],
+  ["台灣與院內流行病學",["ABG_SH","TSAR_BSI24","TSAR_CR25","CDC_TSAR20","TSAR","TW_SPN","TW_KPMEN","TW_ANA08","TW_ANA02","TW_CAND19","TW_CAUR22"]],
+  ["藥敏判讀標準",["CLSI26","CLSI","EUCAST_ERP","M39","CLSI23"]],
+  ["臨床試驗與文獻",["MERINO18","ATTACK23","ACTIVE19","BALANCE","SABATO","POET19","OVIVA19","DATIPO21","GJIKA19","STOPIT","HOWLONG","HAMADA22","DREKONJA21","YAHAV19","PARENTE18","FOOLAD18","BRITT15","WINGLER21","CHUA23","MASON23","SIU12","MOLTON20","TALAN16","MELIO"]],
+  ["教科書與其他",["MANDELL","BUGSDRUGS","MSD_MONO","BIO","NOGL"]]
+];
+// 已有新版：仍保留（app 並列新舊版說法時引用），標「舊版」並排在各組最後
+const REF_OLD = {IDSA_AMR24V:"IDSA AMR 2026",SSC21:"SSC 2026",ECIL4:"ECIL-10 2025",IDSA_HISTO07:"IDSA Histoplasma 2025／2026",CLSI23:"CLSI M100 2026"};
+const refHit=(k,q)=>{ if(!q) return true; const r=REF[k], t=(r.s+" "+r.f+" "+k).toLowerCase(); return q.toLowerCase().split(/\s+/).filter(Boolean).every(w=>t.includes(w)); };
+function refGroupsHTML(q){
+  let n=0;
+  const h=REF_GRP.map(([g,ks])=>{
+    const hit=ks.filter(k=>REF[k]&&refHit(k,q)); if(!hit.length) return ""; n+=hit.length;
+    const cur=hit.filter(k=>!REF_OLD[k]), old=hit.filter(k=>REF_OLD[k]);
+    const btn=k=>`<button type="button" class="src" data-ref="${k}">${REF[k].s}</button>`;
+    return `<details class="more refgrp"${q?" open":""}><summary>${g}<span class="muted">（${hit.length}）</span></summary><div class="srcs">${cur.map(btn).join("")}</div>${old.length?`<div class="srcs refold"><span class="muted">舊版：</span>${old.map(k=>`${btn(k)}<span class="muted">→ ${REF_OLD[k]}</span>`).join("")}</div>`:""}</details>`;
+  }).join("");
+  return n?h:`<div class="note">沒有符合「${q.replace(/[<>&"]/g,"")}」的出處。</div>`;
+}
 function renderRef(){
-  return `<div class="step"><h3>資料來源</h3><ol class="reflist">${Object.values(REF).map(r=>`<li><b>${r.s}</b>　${r.f}</li>`).join("")}</ol></div>
-  <div class="step"><h3>抗菌譜校正紀錄</h3>${corrTable()}</div>
-  <div class="step"><h3>使用說明</h3><div class="notes">
-    <div class="note">資料查證日：${VERIFIED}（${VERSION}・${SCOPE}）。標示「更新」者為 2024–2026 新指引與舊版不同之處。</div>
-    <div class="note">腎功能：Cockcroft-Gault，體重自動選擇（低於 IBW 用實際體重、≤120% IBW 用 IBW、>120% 用 AdjBW）；未填身高時用實際體重。eGFR（mL/min/1.73m²）在極端體型下與 CrCl 差異大，仿單劑量多以 CrCl 為準。</div>
-    <div class="note">劑量以仿單與文中所列文獻為主；Sanford Guide 為訂閱制，未逐筆比對，請以院內藥劑部或 Sanford 核對。CRRT 劑量依常見 effluent 25–35 mL/kg/h 假設，實際請會診藥師。</div>
-    <div class="note">台灣抗藥資料為全國或文獻層級，與單一醫院可能不同；有院內 antibiogram 時以院內為準。</div>
-    <div class="note">點藥名可顯示台灣常見商品名，僅供辨識；同成分可能有多家廠牌，院內品項以處方系統為準。</div>
+  const q=UI.refq||"";
+  return `<div class="step"><h3>使用說明</h3><div class="notes"><div class="note"><ul class="ixl" style="margin:0">
+    <li>資料查證日：${VERIFIED}（${VERSION}・${SCOPE}）。標示「更新」者為 2024–2026 新指引與舊版不同之處。</li>
+    <li>腎功能：Cockcroft-Gault，體重自動選擇（低於 IBW 用實際體重、≤120% IBW 用 IBW、>120% 用 AdjBW）；未填身高時用實際體重。eGFR（mL/min/1.73m²）在極端體型下與 CrCl 差異大，仿單劑量多以 CrCl 為準。</li>
+    <li>劑量以仿單與文中所列文獻為主；Sanford Guide 為訂閱制，未逐筆比對，請以院內藥劑部或 Sanford 核對。CRRT 劑量依常見 effluent 25–35 mL/kg/h 假設，實際請會診藥師。</li>
+    <li>台灣抗藥資料為全國或文獻層級，與單一醫院可能不同；有院內 antibiogram 時以院內為準。</li>
+    <li>點藥名可顯示台灣常見商品名，僅供辨識；同成分可能有多家廠牌，院內品項以處方系統為準。</li>
+    <li>畫底線的縮寫可點開看全稱；每張卡片只標第一次出現的位置。</li>
+    <li>肝功能：病人卡可算 Child-Pugh；只有仿單明確說明的藥（tigecycline、caspofungin、voriconazole、metronidazole、ceftriaxone、isavuconazole、posaconazole、micafungin）在藥物頁列出各分級劑量，其他藥標「app 未收錄」。經驗性方案卡不依肝功能改劑量。</li>
+    <li>「清除全部」清空病人卡、PEN-FAST、肝功能、TDM 濃度與用藥調整的輸入，不改目前分頁與經驗性治療情境。</li>
+    <li>收藏只存在這次開啟的頁面（部位、嚴重度、危險因子），重新整理即清空；不存病人資料。</li>
+    <li>示範：<button class="linkbtn" type="button" data-act="demo">填入範例病人數值</button>（72 歲男性、60 kg、165 cm、SCr 1.6）</li>
+  </ul></div></div></div>
+  <div class="step"><h3>資料來源<span class="muted">（${Object.keys(REF).length} 筆，點出處看完整引用）</span></h3>
+    <div class="srch"><input type="search" data-act="ref-q" value="${q.replace(/"/g,"&quot;")}" placeholder="篩選出處：IDSA、2026、藥名…" autocomplete="off" aria-label="篩選出處"></div>
+    <div id="refGroups">${refGroupsHTML(q)}</div></div>
+  <div class="step"><details class="more"><summary>抗菌譜校正紀錄</summary>${corrTable()}</details></div>
+  <div class="step"><h3>版本紀錄</h3><div class="notes">
+    <div class="note">2026-12-13 v1.8.1：出處頁整理——資料來源依類別分組收合（點出處看完整引用）、已有新版的出處標「舊版」放在各組最後、加篩選框；使用說明收成一張條列卡，抗菌譜校正紀錄與較早版本紀錄改為收合。臨床內容未變。測試：靜態檢查、快照文字比對（內容相同，只多分組標題）、e2e 快速模式與出處頁。</div>
+  </div><details class="more"><summary>較早版本（${10}）</summary><div class="notes">
     <div class="note">2026-12-13 v1.8（每季指引檢查）：發燒性嗜中性球低下高風險依 ECIL-10（2025）改寫——carbapenem 起始限敗血症／休克、ESBL 移生或感染史（無風險者 piperacillin-tazobactam 或 cefepime 首選，meropenem 列替代並並列 IDSA 2010 說法）；aminoglycoside 改為敗血症或休克時「可考慮」；glycopeptide 加藥條件與 IDSA 2010 並列；新增持續發燒、72–96 小時降階、停藥條件（IV ≥72 小時＋退燒 ≥48 小時，不論 ANC）、確定感染與 G(−) 菌血症療程；CRE／CRAB 史改列依型別方案。Histoplasma 重症依 IDSA 2026 共識。健保 10.5.4（imipenem-relebactam）、CLSI M100 2026（aztreonam-avibactam 判讀標準、Acinetobacter aminoglycoside 與 minocycline 推定）、FDA 新核准 tebipenem pivoxil、cefepime-zidebactam、淋病 zoliflodacin、gepotidacin 加註；ATS CAP 2025 加 IDSA 不背書聲明出處。測試：靜態檢查、全部組合模擬（新增 fn 模組 72 組，突變測試確認抓得到舊版）、快照差異逐條確認、情境審查 14 例、e2e 完整模式。</div>
     <div class="note">2026-11-24 v1.7：新加入抗菌譜的藥補齊其他功能。修正：用藥調整把 CRE 的新型 β-lactam 判為無效（現在 ceftazidime-avibactam、cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam 不判無效，且「需更換」不首推台灣查無許可證的藥）；cefiderocol、aztreonam-avibactam 對 G(+)／厭氧菌、sulbactam-durlobactam 對 A. baumannii 以外的菌判無效；aztreonam 對 H. influenzae 原誤判無效（仿單適應菌）；aztreonam 遇 ESBL 判無效、amoxicillin-clavulanate 遇 ESBL 警示；meropenem／imipenem 升階方向改依 carbapenemase 型別。新增：交互作用（valproic acid 補 imipenem-relebactam、meropenem-vaborbactam；ganciclovir、warfarin、methotrexate、allopurinol、probenecid、metformin、制酸劑、isotretinoin、β-lactamase 誘導劑、尿液試紙）、11 個藥的肝功能（依仿單）、5 個新型 β-lactam 的懷孕說明、升階方向、cephalosporin 過敏時 aztreonam 的側鏈警示、PK/PD 表、藥物頁「標靶治療」出處（可跳抗藥卡）、MDR 危險因子「過去培養出 CRAB」、經驗性治療的 CRE／DTR-PA／CRAB 史依型別列方案（取自標靶治療）。測試：靜態、全模組組合模擬（新增 v17 不變式並做突變測試）、快照比對、瀏覽器。</div>
     <div class="note">2026-11-24 v1.6：抗菌譜補齊：抗細菌矩陣新增 amoxicillin、amoxicillin-clavulanate、cephalexin、aztreonam、nitrofurantoin、minocycline 與 5 個新型 β-lactam（cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam），逐欄附依據，並加入比較表（含 ESBL、CRE 列）；抗黴菌矩陣新增 isavuconazole。Nitrofurantoin 只限膀胱炎，不列入多欄組合。DTR-PA、CRAB 欄位說明改依 IDSA 2026。Cefiderocol 健保 10.3.8（115/8/1）納入出處。口服 vancomycin、fidaxomicin 只作用於腸道（C. difficile），不放入矩陣。測試：靜態檢查、抗菌譜與比較組合模擬、文字快照比對、瀏覽器快速模式＋抗菌譜分頁完整點擊。</div>
@@ -3225,12 +3272,7 @@ function renderRef(){
     <div class="note">2026-10-27 v1.1：抗菌譜與比較表加入 ceftazidime-avibactam、ceftolozane-tazobactam（逐欄依據見點藥名後的「逐欄依據」，依 IDSA AMR 2026 Q1.7、Q2.6 與仿單）；抗菌譜與比較表的藥名可看商品名；Enterococcus、S. saprophyticus、S. aureus 泌尿道與 VRE 標靶方案補出處（無指引直接建議者標「無指引直接建議」）。</div>
     <div class="note">2026-10-25 全面查證：逐一確認出處有無新版；已改用 IDSA AMR 2026、SSC 2026、EAU 2026、IDSA/ESCMID SAB 2026、AGA CDI 2026、ECMM 隱球菌 2024、IDSA Histoplasma 2025，並列出 IDSA cIAI 2024 Part 1 與 SIS 2024（全文未核對）。其餘指引查無更新版本。</div>
     <div class="note">2026-10-24 新增並查證：藥物查詢與搜尋、TDM（aminoglycoside 每日一次與兩點濃度藥動計算）、PEN-FAST、泌尿手術預防（EAU 2026、AUA Table V、AWMF、SIR 2018、AUA 輸精管結紮 2026）。Aminoglycoside 劑量細節目前只找到院內規範（Stanford、Hamilton、UCSF）與 Nicolau 1995，已標「請以原文確認」；app 不內建 Hartford nomogram 曲線。</div>
-    <div class="note">畫底線的縮寫可點開看全稱；每張卡片只標第一次出現的位置。</div>
-    <div class="note">肝功能：病人卡可算 Child-Pugh；只有仿單明確說明的藥（tigecycline、caspofungin、voriconazole、metronidazole、ceftriaxone、isavuconazole、posaconazole、micafungin）在藥物頁列出各分級劑量，其他藥標「app 未收錄」。經驗性方案卡不依肝功能改劑量。</div>
-    <div class="note">「清除全部」清空病人卡、PEN-FAST、肝功能、TDM 濃度與用藥調整的輸入，不改目前分頁與經驗性治療情境。</div>
-    <div class="note">收藏只存在這次開啟的頁面（部位、嚴重度、危險因子），重新整理即清空；不存病人資料。</div>
-    <div class="note">示範：<button class="linkbtn" type="button" data-act="demo">填入範例病人數值</button>（72 歲男性、60 kg、165 cm、SCr 1.6）</div>
-  </div></div>`;
+  </div></details></div>`;
 }
 
 /* ================= v0.9 查詢：縮寫、搜尋、藥物頁 ================= */
@@ -4150,6 +4192,7 @@ if(typeof document!=="undefined"){
   addEventListener("resize",()=>{ const n=narrow(); if(n!==wasNarrow){ wasNarrow=n; renderPt(); } });
   // TDM 濃度欄位：輸入時更新結果區，不重繪整頁
   $("main").addEventListener("input",e=>{
+    if(e.target.dataset.act==="ref-q"){ UI.refq=e.target.value; const el=$("refGroups"); if(el) el.innerHTML=refGroupsHTML(UI.refq.trim()); return; }   // v1.8.1
     if(e.target.dataset.act!=="ag-f") return;
     const f=e.target.dataset.v, x=num(e.target.value);
     S.ag[f]=x!==null&&x>0?x:(f==="ti"?0.5:null);
@@ -4163,7 +4206,7 @@ if(typeof document!=="undefined"){
     else if(a==="cur-flag"){ S.cur[e.target.dataset.v]=e.target.checked; renderMain(); }
     else if(a==="vauc"){ S.vauc=Math.min(600,Math.max(400,num(e.target.value)||500)); renderMain(); }
     else if(a==="vld"){ S.vld=Math.min(35,Math.max(15,num(e.target.value)||25)); renderMain(); }
-    else if(a==="ag-f") return;   // 由 input 事件處理
+    else if(a==="ag-f"||a==="ref-q") return;   // 由 input 事件處理
   });
   const NAV_JUMP=new Set(["go","go-drug","go-tdm","go-sub","spec-go","cmp-go","cmp-set","abg-go","res-go"]);
   const histSync=()=>{ try{ const t=NAV[NAV.length-1]; return !!(t&&history.state&&history.state.nav===t.id); }catch(e){ return false; } };
