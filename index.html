@@ -423,13 +423,13 @@ details.pf>summary{font-size:.86rem}
 <script>
 "use strict";
 const VERIFIED = "2026-12-13";
-const VERSION = "v1.8.1";
+const VERSION = "v1.9";
 const SCOPE = "12 個感染系統＋口服降階＋藥物查詢（含肝功能）＋TDM＋PEN-FAST＋泌尿手術預防＋抗菌譜比較＋院內 antibiogram＋抗藥機轉";
 
 /* ---------------- 出處 ---------------- */
 const REF = {
   IDSA_cUTI25:{s:"IDSA cUTI 2025",f:"Infectious Diseases Society of America. 2025 Guideline on Management and Treatment of Complicated Urinary Tract Infections. Clin Infect Dis, published July 17, 2025."},
-  IDSA_AMR24:{s:"IDSA AMR 2026",f:"Tamma PD, Bonomo RA, Heil EL, Justo JA, Satlin MJ, Mathers AJ. IDSA 2026 Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections. Clin Infect Dis 2026（2026-07-30 上線；doi 10.1093/cid/ciag481），取代 2024 版。ESBL、AmpC、CRE 泌尿道感染依原文核對；DTR P. aeruginosa、CRAB、S. maltophilia 因網頁全文截斷，依 IDSA 與 Guideline Central 更新摘要核對，請以原文確認。"},
+  IDSA_AMR24:{s:"IDSA AMR 2026",f:"Tamma PD, Bonomo RA, Heil EL, Justo JA, Satlin MJ, Mathers AJ. IDSA 2026 Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections. Clin Infect Dis 2026（2026-07-28 接受、2026-08-08 線上刊出；doi 10.1093/cid/ciag481；內容截至 2026-03-01），取代 2024 版。v1.9 起全部章節（ESBL、AmpC、CRE、DTR P. aeruginosa、CRAB、S. maltophilia）、Table 1 劑量與 Supplementary Material 依 CID 全文 PDF 核對。建議為專家 panel 意見（guidance，無 GRADE 強度）。"},
   IDSA_AMR24V:{s:"IDSA AMR 2024",f:"Tamma PD, et al. Infectious Diseases Society of America 2024 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections. Clin Infect Dis 2024（已由 2026 版取代，僅用於標示舊版說法）。"},
   IDSA_cys10:{s:"IDSA/ESCMID 2010",f:"Gupta K, et al. International Clinical Practice Guidelines for the Treatment of Acute Uncomplicated Cystitis and Pyelonephritis in Women. Clin Infect Dis 2011;52:e103-20."},
   IDSA_CAUTI09:{s:"IDSA CAUTI 2009",f:"Hooton TM, et al. Diagnosis, Prevention, and Treatment of Catheter-Associated UTI in Adults. Clin Infect Dis 2010;50:625-63."},
@@ -538,14 +538,14 @@ const REG = {
   samIV:{d:"ampsulb",r:"IV",b:[[30,"3 g IV q6h"],[15,"3 g IV q12h"],[0,"3 g IV q24h"]],...DIAL("3 g IV q24h（透析日於透析後）","3 g IV q24h","3 g IV q8–12h"),note:"仿單 CrCl ≥30 為 1.5–3 g q6–8h；&lt;5 仿單無資料",src:["SAM_LABEL"]},
   penG:{d:"penG",r:"IV",b:[[50.01,"4 MU IV q4h"],[10.01,"首劑 4 MU，之後 2 MU IV q4–5h"],[0,"首劑 4 MU，之後 2 MU IV q8–10h"]],...DIAL("首劑 4 MU，之後 2 MU IV q8–10h（透析日於透析後；仿單未列透析）","首劑 4 MU，之後 2 MU IV q8–10h（仿單未列透析）","4 MU IV q6h（仿單未列，會診藥師）"),note:"仿單：尿毒症 CrCl >10 給足量負荷後每 4–5 小時給半量；CrCl ≤10 每 8–10 小時給半量。app 將 CrCl 10–50 視為需調整",src:["PENG_LABEL"]},
   tzp:{d:"piptazo",r:"IV",b:[[40.01,"4.5 g IV q6h（或 4.5 g q8h 延長輸注 4 h）"],[20,"3.375 g IV q6h"],[0,"2.25 g IV q6h"]],...DIAL("2.25 g IV q8h，每次透析後加 0.75 g","2.25 g IV q8h","4.5 g IV q8h 延長輸注（或 3.375 g q6h）"),note:"採仿單院內肺炎（較高）劑量欄，適用重症／PsA",src:["TZP_LABEL"]},
-  fep2q8:{d:"cefepime",r:"IV",b:[[60.01,"2 g IV q8h"],[30,"2 g IV q12h"],[11,"2 g IV q24h"],[0,"1 g IV q24h"]],...DIAL("1 g IV q24h（透析日於透析後）","2 g IV q48h","2 g IV q12h"),note:"腎功能差未減量易致神經毒性（意識改變、NCSE）",src:["FEP_LABEL"]},
+  fep2q8:{d:"cefepime",r:"IV",b:[[60.01,"2 g IV q8h"],[30,"2 g IV q12h"],[11,"2 g IV q24h"],[0,"1 g IV q24h"]],...DIAL("1 g IV q24h（透析日於透析後）","2 g IV q48h","2 g IV q12h"),note:"腎功能差未減量易致神經毒性（意識改變、NCSE）。IDSA AMR 2026（抗藥菌）：首劑 2 g 後 2 g q8h 延長輸注 3 h",src:["FEP_LABEL"]},
   fep2q12:{d:"cefepime",r:"IV",b:[[60.01,"2 g IV q12h"],[30,"2 g IV q24h"],[11,"1 g IV q24h"],[0,"500 mg IV q24h"]],...DIAL("首日 1 g，之後 500 mg IV q24h（透析後）","2 g IV q48h","2 g IV q12h"),note:"非 PsA 劑量；懷疑 PsA 改 q8h",src:["FEP_LABEL"]},
-  etp:{d:"ertapenem",r:"IV",b:[[30.01,"1 g IV q24h"],[0,"500 mg IV q24h"]],...DIAL("500 mg IV q24h；若透析前 6 小時內給藥，透析後補 150 mg","500 mg IV q24h","1 g IV q24h（資料有限）"),note:"不涵蓋 P. aeruginosa、Acinetobacter、Enterococcus",src:["ETP_LABEL"]},
-  mem:{d:"meropenem",r:"IV",b:[[50.01,"1 g IV q8h"],[26,"1 g IV q12h"],[10,"500 mg IV q12h"],[0,"500 mg IV q24h"]],...DIAL("500 mg IV q24h（透析日於透析後）","500 mg IV q24h","1 g IV q8–12h"),note:"透析與 CRRT 劑量仿單未列，為常用做法",src:["MEM_LABEL"]},
+  etp:{d:"ertapenem",r:"IV",b:[[30.01,"1 g IV q24h"],[0,"500 mg IV q24h"]],...DIAL("500 mg IV q24h；若透析前 6 小時內給藥，透析後補 150 mg","500 mg IV q24h","1 g IV q24h（資料有限）"),note:"不涵蓋 P. aeruginosa、Acinetobacter、Enterococcus。IDSA AMR 2026：肥胖或重症低白蛋白血症可考慮 1.5 g 或 q12h（資料有限）",src:["ETP_LABEL"]},
+  mem:{d:"meropenem",r:"IV",b:[[50.01,"1 g IV q8h"],[26,"1 g IV q12h"],[10,"500 mg IV q12h"],[0,"500 mg IV q24h"]],...DIAL("500 mg IV q24h（透析日於透析後）","500 mg IV q24h","1 g IV q8–12h"),note:"透析與 CRRT 劑量仿單未列，為常用做法。IDSA AMR 2026（抗藥菌，膀胱炎以外）：1–2 g q8h 延長輸注 3 h；肥胖、CNS、ECMO、CrCl ≥130 用 2 g",src:["MEM_LABEL"]},
   flomoxef:{d:"flomoxef",r:"IV",b:[[50.01,"1 g IV q6h"],[10,"1 g IV q8–12h"],[0,"1 g IV q24h"]],...DIAL("1 g IV q24h（透析日於透析後；資料有限）","1 g IV q24h（資料有限）","資料有限，請會診藥師"),note:"ESBL UTI 之 PK/PD 建議劑量（較台灣仿單常用 1–2 g/day 密集）",src:["HAMADA22"]},
   cmz:{d:"cefmetazole",r:"IV",b:[[60,"1 g IV q6h"],[30.01,"1 g IV q8h"],[0,"1 g IV q12h"]],...DIAL("1 g IV q24h（資料有限）","1 g IV q24h（資料有限）","資料有限，請會診藥師"),note:"ESBL UTI 之 PK/PD 建議劑量",src:["HAMADA22"]},
-  cza:{d:"cza",r:"IV",b:[[50.01,"2.5 g IV q8h"],[30.01,"1.25 g IV q8h"],[15.01,"0.94 g IV q12h"],[5.01,"0.94 g IV q24h"],[0,"0.94 g IV q48h"]],...DIAL("0.94 g IV q48h（透析日於透析後）","0.94 g IV q48h","1.25 g IV q8h（資料有限，會診藥師）"),note:"KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam",src:["CZA_LABEL","IDSA_AMR24"]},
-  ctz:{d:"ctz",r:"IV",b:[[50.01,"1.5 g IV q8h"],[30,"750 mg IV q8h"],[15,"375 mg IV q8h"],[0,"未透析：仿單未建立劑量（會診藥師）"]],...DIAL("750 mg 首劑，之後 150 mg IV q8h（透析日於透析後盡早給）","仿單無資料，請會診藥師","資料有限，請會診藥師"),note:"cIAI／cUTI 劑量；HABP／VABP 劑量加倍（3 g q8h；HD 2.25 g 首劑後 450 mg q8h）",src:["CTZ_LABEL","IDSA_AMR24"]},
+  cza:{d:"cza",r:"IV",b:[[50.01,"2.5 g IV q8h"],[30.01,"1.25 g IV q8h"],[15.01,"0.94 g IV q12h"],[5.01,"0.94 g IV q24h"],[0,"0.94 g IV q48h"]],...DIAL("0.94 g IV q48h（透析日於透析後）","0.94 g IV q48h","1.25 g IV q8h（資料有限，會診藥師）"),note:"KPC／OXA-48 CRE、DTR-PA；NDM 等 MBL 需合併 aztreonam。IDSA AMR 2026：輸注 3 h",src:["CZA_LABEL","IDSA_AMR24"]},
+  ctz:{d:"ctz",r:"IV",b:[[50.01,"1.5 g IV q8h"],[30,"750 mg IV q8h"],[15,"375 mg IV q8h"],[0,"未透析：仿單未建立劑量（會診藥師）"]],...DIAL("750 mg 首劑，之後 150 mg IV q8h（透析日於透析後盡早給）","仿單無資料，請會診藥師","資料有限，請會診藥師"),note:"cIAI／cUTI 劑量；HABP／VABP 劑量加倍（3 g q8h；HD 2.25 g 首劑後 450 mg q8h）。IDSA AMR 2026（DTR P. aeruginosa）：膀胱炎以外 3 g q8h 輸注 3 h，高於本列仿單 cIAI／cUTI 劑量",src:["CTZ_LABEL","IDSA_AMR24"]},
   azt:{d:"aztreonam",r:"IV",b:[[30.01,"2 g IV q8h"],[10,"2 g 首劑，之後 1 g IV q8h"],[0,"2 g 首劑，之後 500 mg IV q8h"]],...DIAL("2 g 首劑，之後 500 mg IV q8h，每次透析後加 250 mg","2 g 首劑，之後 500 mg IV q8h","2 g 首劑，之後 1 g IV q8h"),note:"與 ceftazidime（及 cefiderocol）側鏈相似，其餘 β-lactam 過敏者可用",src:["AZT_LABEL","ALLERGY22","MSD_MONO"]},
   tmpsmx:{d:"tmpsmx",r:"PO",b:[[30.01,"1 DS 錠（160/800 mg）PO q12h"],[15,"1 DS 錠 PO q24h（減半）"],[0,"不建議（CrCl <15）"]],...DIAL("不建議；必要時會診藥師","不建議；必要時會診藥師","不建議；必要時會診藥師"),note:"高血鉀；Cr 可假性上升（抑制腎小管分泌）",src:["SXT_LABEL"]},
   nitro:{d:"nitrofurantoin",r:"PO",b:[[60,"100 mg PO q12h（macrocrystal）"],[30,"100 mg PO q12h（來源不一致：仿單 CrCl &lt;60 禁用；AGS Beers 2023 只在 CrCl &lt;30 避免）"],[0,"避免使用（CrCl &lt;30）"]],...DIAL("避免使用","避免使用","避免使用"),note:"只用於膀胱炎；不用於腎盂腎炎、前列腺炎、菌血症",src:["NITRO_LABEL","BEERS23","IDSA_cys10"]},
@@ -558,7 +558,7 @@ const REG = {
   doxy:{d:"doxy",r:"PO",b:[[0,"100 mg PO q12h"]],...DIAL("100 mg PO q12h","100 mg PO q12h","100 mg PO q12h"),note:"無需腎調整",src:["LABEL"]},
   azi:{d:"azithro",r:"PO/IV",b:[[0,"500 mg PO/IV q24h"]],...DIAL("500 mg PO/IV q24h","500 mg PO/IV q24h","500 mg PO/IV q24h"),note:"門診 CAP 可首日 500 mg、之後 250 mg ×4 天",src:["ATS19"]},
   azi1g:{d:"azithro",r:"PO",b:[[0,"1 g PO 單次"]],...DIAL("1 g PO 單次","1 g PO 單次","1 g PO 單次"),src:["CDC_STI21"]},
-  gentQ24:{d:"gent",r:"IV",b:[[60,"5 mg/kg IV q24h{AG:5}"],[40,"5 mg/kg IV q36h{AG:5}"],[20,"5 mg/kg IV q48h{AG:5}"],[0,"避免；必要時單次給藥並依血中濃度"]],...DIAL("1.5–2 mg/kg 每次透析後，依透析前濃度{AG:2}","依濃度給藥（會診藥師）","首劑 5 mg/kg，之後依濃度{AG:5}"),note:"給藥體重：IBW（肥胖用 AdjBW）；監測濃度，避免 >7 天",src:["NICOLAU95","IDSA_cUTI25"]},
+  gentQ24:{d:"gent",r:"IV",b:[[60,"5 mg/kg IV q24h{AG:5}"],[40,"5 mg/kg IV q36h{AG:5}"],[20,"5 mg/kg IV q48h{AG:5}"],[0,"避免；必要時單次給藥並依血中濃度"]],...DIAL("1.5–2 mg/kg 每次透析後，依透析前濃度{AG:2}","依濃度給藥（會診藥師）","首劑 5 mg/kg，之後依濃度{AG:5}"),note:"給藥體重：IBW（肥胖用 AdjBW）；監測濃度，避免 >7 天。IDSA AMR 2026（抗藥菌 cUTI）：首劑 7 mg/kg 後依 PK 決定劑量與間隔，目標 AUC 80–120（或峰值 ≥10、谷值 <1 mg/L）；≥125% IBW 用 AdjBW",src:["NICOLAU95","IDSA_cUTI25"]},
   gentSingle:{d:"gent",r:"IV",b:[[0,"5 mg/kg IV 單次{AG:5}"]],...DIAL("5 mg/kg IV 單次{AG:5}","5 mg/kg IV 單次{AG:5}","5 mg/kg IV 單次{AG:5}"),note:"單次劑量腎毒性低",src:["IDSA_AMR24"]},
   gentGC:{d:"gent",r:"IM",b:[[0,"240 mg IM 單次"]],...DIAL("240 mg IM 單次","240 mg IM 單次","240 mg IM 單次"),note:"淋病・cephalosporin 過敏時，合併 azithromycin 2 g PO",src:["CDC_STI21"]},
   gentUTI:{d:"gent",r:"IV",b:[[60,"6–7 mg/kg IV q24h{AGR:6-7}"],[0,"EAU 未列腎功能調整：依血中濃度給藥（見 TDM 頁）"]],...DIAL("依濃度給藥（會診藥師）","依濃度給藥（會診藥師）","依濃度給藥（會診藥師）"),note:"EAU 2026 腎盂腎炎劑量；給藥體重同 app 規則；監測濃度，避免 >7 天",src:["EAU_UI26"]},
@@ -630,12 +630,12 @@ const TGT = {
       resp:[O("IV 首選",["cro1"],{src:["ATS19"]}),O("口服降階",["amcPO","levo750"],{cond:"感受時",src:["ATS19"]})]
     },
     ESBL:{
-      cys:[O("首選",["nitro","tmpsmx","gentSingle"],{cond:"TMP-SMX 需感受",note:"IDSA 2026 另列 gepotidacin、pivmecillinam、sulopenem（台灣上市狀況請確認）",upd:"ESBLC26",src:["IDSA_AMR24"]}),O("替代",["fos"],{note:"僅限 E. coli",src:["IDSA_AMR24"]})],
-      sys:[O("首選（感受時）",["tmpsmx","ciproPO","levo750"],{note:"Pyelo／cUTI：若感受，優先 TMP-SMX 或 FQ",src:["IDSA_AMR24"]}),O("IV",["etp","mem"],{note:"重症或上列抗藥；穩定後可改 ertapenem 或口服",src:["IDSA_AMR24"]}),O("替代（cUTI、非重症、無菌血症）",["tzp"],{note:"泌尿道外感染不建議",upd:"PTZ26",src:["IDSA_AMR24"]}),O("台灣常用替代",["flomoxef","cmz"],{note:"Carbapenem-sparing，觀察性與 PK/PD 資料，限非重症 UTI；IDSA AMR 2026 仍不建議 cephamycin（待 cefoxitin／cefotetan 臨床資料；cefmetazole 美國未上市）",src:["HAMADA22","IDSA_AMR24"]}),O("替代",["gentQ24"],{note:"cUTI 可用，宜短期",src:["IDSA_cUTI25"]})],
+      cys:[O("首選",["nitro","tmpsmx","gentSingle"],{cond:"TMP-SMX 需感受",note:"IDSA 2026 另列 gepotidacin、pivmecillinam、sulopenem（台灣上市狀況請確認）。首選與 fosfomycin 都不能用時：FQ、cefepime-enmetazobactam 或 carbapenem",upd:"ESBLC26",src:["IDSA_AMR24"]}),O("替代",["fos"],{note:"僅限 E. coli",src:["IDSA_AMR24"]})],
+      sys:[O("首選（感受時）",["tmpsmx","ciproPO750","levo750"],{note:"Pyelo／cUTI：若感受，優先 TMP-SMX 或 FQ（IDSA 2026 Table 1：ciprofloxacin 膀胱炎以外 750 mg PO q12h）",src:["IDSA_AMR24"]}),O("IV",["etp","mem"],{note:"TMP-SMX、FQ 抗藥或不能用時亦為首選（另一首選 cefepime-enmetazobactam，app 未收錄）；重症或低白蛋白血症用 meropenem；穩定後可改 ertapenem 或口服",src:["IDSA_AMR24"]}),O("替代（cUTI、非重症、無菌血症）",["tzp"],{note:"泌尿道外感染不建議",upd:"PTZ26",src:["IDSA_AMR24"]}),O("台灣常用替代",["flomoxef","cmz"],{note:"Carbapenem-sparing，觀察性與 PK/PD 資料，限非重症 UTI；IDSA AMR 2026 仍不建議 cephamycin（待 cefoxitin／cefotetan 臨床資料；cefmetazole 美國未上市）",src:["HAMADA22","IDSA_AMR24"]}),O("替代",["gentQ24"],{note:"cUTI 可用，宜短期",src:["IDSA_cUTI25"]})],
       resp:[O("首選",["mem","etp"],{note:"泌尿道外 ESBL 感染以 carbapenem 為首選；重症或低白蛋白血症以 meropenem（或 imipenem）起始，不用 ertapenem；IDSA 2026 替代為 cefepime-enmetazobactam（台灣上市狀況請確認，app 未收錄）；穩定且感受時可改口服 FQ／TMP-SMX",upd:"ESBLO26",src:["IDSA_AMR24"]})]
     },
     CRE:{
-      cys:[O("首選（感受時）",["ciproPO","levo750","tmpsmx","nitro","gentSingle"],{upd:"CREC26",src:["IDSA_AMR24"]}),O("替代",["fos","col"],{note:"Fosfomycin 限 E. coli",src:["IDSA_AMR24"]})],
+      cys:[O("首選（感受時）",["ciproPO","levo750","tmpsmx","nitro","gentSingle"],{upd:"CREC26",src:["IDSA_AMR24"]}),O("替代",["fos","col"],{note:"Fosfomycin 限 E. coli。IDSA 2026 另列 gepotidacin、pivmecillinam（KPC 機率低時；台灣未上市）",src:["IDSA_AMR24"]})],
       sys:[O("首選",["cza"],{note:"先確認 carbapenemase 型別並會診感染科。NDM 等 MBL：aztreonam-avibactam（IDSA 2026 略優先，台灣上市狀況請確認）或 ceftazidime-avibactam ＋ aztreonam；cefiderocol 為另一選項",upd:"CRE26",src:["IDSA_AMR24"]}),O("口服（感受時）",["tmpsmx","ciproPO"],{cond:"Pyelo／cUTI 且感受",src:["IDSA_AMR24"]})],
       resp:[O("首選",["cza"],{note:"會診感染科",src:["IDSA_AMR24"]})]
     }
@@ -1029,7 +1029,7 @@ function histOpts(c,site,extra){
 }
 function genUp(c){
   const o=[], n=[], sev=c.sev;
-  if(c.fx.has("cre")||c.fx.has("crab")){ o.push(...histOpts(c,"sys")); if(c.fx.has("cre")) n.push(N("CRE／DTR-PA 史：會診感染科，請檢驗科確認 carbapenemase 型別；過去菌株若對 aminoglycoside、FQ、TMP-SMX 感受，UTI 也可依藥敏使用。",["IDSA_AMR24","IDSA26_REV"])); }
+  if(c.fx.has("cre")||c.fx.has("crab")){ o.push(...histOpts(c,"sys")); if(c.fx.has("cre")) n.push(N("CRE／DTR-PA 史：會診感染科，請檢驗科確認 carbapenemase 型別；過去菌株若對 aminoglycoside、FQ、TMP-SMX 感受，UTI 也可依藥敏使用。",["IDSA_AMR24"])); }
   if(c.fx.has("cre")){ /* 有 CRE 史時不再列一般經驗用藥，避免混淆 */ }
   else if(sev==="shock"){
     o.push(O("首選",["mem"],{note:"Septic shock：台灣腸道菌對 3rd-gen ceph 不感受比例多高於 10%，經驗性以 carbapenem 為宜。若院內 antibiogram 顯示 ceftriaxone 抗藥 <10% 且無 ESBL 風險，可用 ceftriaxone 或 cefepime。",src:["IDSA_cUTI25","TSAR"]}));
@@ -1243,7 +1243,7 @@ const UPDN = {
   PTZ26:"IDSA AMR 2026：piperacillin-tazobactam 由「不作 ESBL cUTI 首選」改為 cUTI 替代（非重症、無菌血症）；泌尿道外仍不建議。",
   ESBLO26:"IDSA AMR 2026：泌尿道外 ESBL 感染，重症或低白蛋白血症以 meropenem 或 imipenem 起始，不用 ertapenem。",
   CREC26:"IDSA AMR 2026：CRE 膀胱炎單劑 aminoglycoside 改列首選；fosfomycin（限 E. coli）、colistin 列替代。",
-  CRE26:"IDSA AMR 2026：NDM 新增 aztreonam-avibactam，略優先於 ceftazidime-avibactam＋aztreonam。",
+  CRE26:"IDSA AMR 2026：NDM 改以 aztreonam-avibactam 與 cefiderocol 並列首選；ceftazidime-avibactam ＋ aztreonam 降為替代（沒有 aztreonam-avibactam 時）。",
   AMPC26:"IDSA AMR 2026：AmpC 菌 cefepime 適用範圍由 MIC ≤2 放寬到 ≤8（S 或 SDD，未檢出 ESBL）；非重症已用 ceftriaxone 且改善、來源已控制者可完成療程；Hafnia alvei 列為中風險。",
   DTR26:"IDSA AMR 2026：DTR P. aeruginosa 肺炎依比較性資料優先 ceftolozane-tazobactam。",
   CRAB26:"IDSA AMR 2026：CRAB 侵襲性感染以 sulbactam-durlobactam＋carbapenem 為優先，其他方案改為取得前的過渡。",
@@ -1683,7 +1683,7 @@ Object.assign(REF,{
   DAP_LABEL:{s:"Daptomycin 仿單",f:"Cubicin RF US prescribing information：CrCl ≥30 不調整；<30（含 HD、CAPD）每 48 小時；透析日盡量於透析後給。"},
   FLU_LABEL:{s:"Fluconazole 仿單",f:"Diflucan US prescribing information：負荷劑量不減；CrCl >50 100%；≤50（未透析）50%；血液透析每次透析後給 100%。"},
   IPM_LABEL:{s:"Imipenem 仿單",f:"Imipenem and Cilastatin for Injection, US prescribing information, Table 3（依 CrCl 劑量）。"},
-  SAB26:{s:"IDSA/ESCMID SAB 2026",f:"IDSA/ESCMID 2026 Guidance: Staphylococcus aureus Bacteremia — Risk Stratification, Diagnostic Evaluation, and Management of Adults and Children。依 Guideline Central 摘要核對：48 小時抽 ≥2 套追蹤血培養、之後每 24–48 小時至轉陰；所有成人 TTE；有增加風險特徵者 TEE；增加風險且病灶不明做全身影像；評估後無深部病灶 14 天。口服降階、用藥選擇部分未核對。"},
+  SAB26:{s:"IDSA/ESCMID SAB 2026",f:"IDSA/ESCMID 2026 Guidance: Staphylococcus aureus Bacteremia — Risk Stratification, Diagnostic Evaluation, and Management of Adults and Children。依 IDSA 網站摘要版（2026-09-09，7 項共識聲明，無 GRADE 強度）核對：48 小時抽 ≥2 套追蹤血培養、之後每 24–48 小時 1–2 套至轉陰（症狀持續、心內膜炎或血管內病灶、48 小時後仍陽性時每 24 小時 2 套，直到連續兩天陰性）；療程自轉陰日起算；所有成人 TTE；有增加風險特徵者 TEE；增加風險且病灶不明做全身 FDG-PET/CT 或針對性影像；低風險或增加風險但無病灶且症狀緩解：14 天；不再使用 complicated／uncomplicated 分類。抗生素選擇、口服降階、4–6 週療程此版未涵蓋（將另行發表）。"},
   NOGL:{s:"無指引直接建議",f:"IDSA cUTI 2025 只處理經驗性用藥（未針對 Enterococcus、S. aureus、S. saprophyticus 給建議），IDSA AMR 2026 只涵蓋 G(−) 抗藥菌，IDSA MRSA 2011 未涵蓋泌尿道感染。此選項依同一行其他出處（原始研究、綜論、教科書）與仿單。"},
   POET19:{s:"POET 2019",f:"Iversen K, et al. Partial Oral versus Intravenous Antibiotic Treatment of Endocarditis. N Engl J Med 2019;380:415-24。左側心內膜炎（含 E. faecalis）IV ≥10 天、穩定後改口服（E. faecalis 用 amoxicillin 合併第二種口服藥），療效不劣於全程 IV。ESC 2023 IE 依此將部分口服治療列入建議（建議等級請以原文確認）。"},
   FOOLAD18:{s:"Foolad 2018",f:"Foolad F, Taylor BD, Shelburne SA, Arias CA, Aitken SL. Association of daptomycin dosing regimen and mortality in patients with VRE bacteraemia: a review. J Antimicrob Chemother 2018;73:2277-83。結論：VRE 菌血症以 daptomycin 為優先；≥9 mg/kg 與較低 14 天死亡率相關（Chuang 2017 調整 OR 0.09，回溯性）。"},
@@ -1731,7 +1731,7 @@ Object.assign(REG,{
   caz:{d:"caz",r:"IV",b:[[50.01,"2 g IV q8h"],[30.01,"1 g IV q12h"],[15.01,"1 g IV q24h"],[5.01,"500 mg IV q24h"],[0,"500 mg IV q48h"]],...DIAL("首劑 1 g，之後每次透析後 1 g","500 mg IV q24h","2 g IV q12h"),note:"仿單：重症可增加 50%；G(+) 活性差",src:["CAZ_LABEL"]},
   cps:{d:"cps",r:"IV",b:[[30,"2 g（1:1）IV q12h；重症可至 4 g q12h"],[15,"2 g（1:1）IV q12h（sulbactam 上限 2 g/day）"],[0,"1 g（1:1）IV q12h（sulbactam 上限 1 g/day）"]],...DIAL("1 g（1:1）IV q12h，透析日於透析後","1 g（1:1）IV q12h","2 g（1:1）IV q12h（資料有限）"),note:"Sulbactam 每日上限 4 g；重症需更多 cefoperazone 時另外加；監測 PT（vitamin K 缺乏）",src:["CPS_LABEL"]},
   bpr:{d:"bpr",r:"IV",b:[[50,"500 mg IV q8h（輸注 2 h）"],[30,"500 mg IV q12h"],[10,"250 mg IV q12h"],[0,"250 mg IV q24h"]],...DIAL("250 mg IV q24h（透析日於透析後）","250 mg IV q24h","資料有限，請會診藥師"),note:"仿單適應症：CAP、HAP（非 VAP）；CrCl >150 延長輸注至 4 h",src:["BPR_LABEL"]},
-  ipm:{d:"imipenem",r:"IV",b:[[90,"500 mg IV q6h（或 1 g q8h）"],[60,"400 mg IV q6h（或 500 mg q6h）"],[30,"300 mg IV q6h（或 500 mg q8h）"],[15,"200 mg IV q6h（或 500 mg q12h）"],[0,"不建議，除非 48 小時內開始透析"]],...DIAL("依 CrCl 15–29 劑量（200 mg q6h），透析後給","資料有限，請會診藥師","500 mg IV q6–8h（資料有限）"),note:"括號為 1 g q8h 方案（PsA 等）；癲癇風險較高",src:["IPM_LABEL"]},
+  ipm:{d:"imipenem",r:"IV",b:[[90,"500 mg IV q6h（或 1 g q8h）"],[60,"400 mg IV q6h（或 500 mg q6h）"],[30,"300 mg IV q6h（或 500 mg q8h）"],[15,"200 mg IV q6h（或 500 mg q12h）"],[0,"不建議，除非 48 小時內開始透析"]],...DIAL("依 CrCl 15–29 劑量（200 mg q6h），透析後給","資料有限，請會診藥師","500 mg IV q6–8h（資料有限）"),note:"括號為 1 g q8h 方案（PsA 等）；癲癇風險較高。IDSA AMR 2026（抗藥菌，膀胱炎以外）：500 mg q6h 延長輸注 3 h（可行時）或 1 g q8h；CrCl ≥90：1 g q6h",src:["IPM_LABEL"]},
   dap6:{d:"dapto",r:"IV",b:[[30,"6 mg/kg IV q24h{KG:6}"],[0,"6 mg/kg IV q48h{KG:6}"]],...DIAL("6 mg/kg IV q48h（透析後）{KG:6}","6 mg/kg IV q48h{KG:6}","資料有限：常用 8 mg/kg q48h，請會診藥師{KG:8}"),note:"菌血症／心內膜炎常用 8–10 mg/kg，VRE 8–12 mg/kg；不可用於肺炎；每週驗 CK",src:["DAP_LABEL","IDSA_MRSA11"]},
   tgc:{d:"tige",r:"IV",...SAME("首劑 100 mg IV，之後 50 mg IV q12h"),note:"無需腎調整；Child-Pugh C 維持 25 mg q12h；不用於菌血症、UTI",src:["TIGE_LABEL"]},
   fus:{d:"fusidic",r:"PO",...SAME("500 mg PO q8h"),note:"無需腎調整；需合併用藥避免抗藥；肝毒性",src:["LABEL"]},
@@ -1835,7 +1835,7 @@ Object.assign(CELLN,{
   amx:{0:["高劑量 amoxicillin（1 g q8h）為門診 CAP（無共病）首選",["ATS19"]],1:["多數 S. aureus 產 penicillinase",["MANDELL"]],2:CN_MRSA,3:["E. faecalis 多對 ampicillin／amoxicillin 感受；口服首選",["MANDELL"]],4:["E. faecium 多對 ampicillin 抗藥",["MANDELL"]],
     5:["台灣 E. coli 對 ampicillin 抗藥比例高、Klebsiella 天生抗藥",["TSAR","EUCAST_ERP"]],6:["AmpC 菌（Enterobacter、C. freundii、K. aerogenes）對 amoxicillin 天生抗藥",["EUCAST_ERP"]],7:["P. aeruginosa 天生抗藥",["EUCAST_ERP"]],8:["A. baumannii 天生抗藥",["EUCAST_ERP"]],9:["B. fragilis 產 β-lactamase；口腔厭氧菌多感受",["MANDELL"]],10:CN_ATY},
   amc:{0:["有共病的門診 CAP：amoxicillin-clavulanate ＋ macrolide 或 doxycycline 同時使用",["ATS19"]],1:["Clavulanate 抑制 penicillinase，對 MSSA 有效",["MANDELL"]],2:CN_MRSA,3:["同 amoxicillin",["MANDELL"]],4:["E. faecium 多對 ampicillin 抗藥",["MANDELL"]],
-    5:["台灣 E. coli 抗藥比例高；IDSA cUTI 2025 列為口服替代（依藥敏）；ESBL 即使感受也不建議",["TSAR","IDSA_cUTI25","IDSA_AMR24V"]],6:["AmpC 菌對 amoxicillin-clavulanate 天生抗藥",["EUCAST_ERP"]],7:["P. aeruginosa 天生抗藥",["EUCAST_ERP"]],8:["A. baumannii 天生抗藥",["EUCAST_ERP"]],9:["涵蓋 B. fragilis 與口腔厭氧菌（咬傷、吸入性肺炎口服降階）",["MANDELL"]],10:CN_ATY},
+    5:["台灣 E. coli 抗藥比例高；IDSA cUTI 2025 列為口服替代（依藥敏）；ESBL 即使感受也不建議",["TSAR","IDSA_cUTI25","IDSA_AMR24"]],6:["AmpC 菌對 amoxicillin-clavulanate 天生抗藥",["EUCAST_ERP"]],7:["P. aeruginosa 天生抗藥",["EUCAST_ERP"]],8:["A. baumannii 天生抗藥",["EUCAST_ERP"]],9:["涵蓋 B. fragilis 與口腔厭氧菌（咬傷、吸入性肺炎口服降階）",["MANDELL"]],10:CN_ATY},
   lex:{0:["GAS 皮膚軟組織感染口服；肺炎鏈球菌活性較差",["IDSA_SSTI14","MANDELL"]],1:["MSSA 皮膚軟組織感染口服首選之一",["IDSA_SSTI14"]],2:CN_MRSA,3:CN_ENTC,4:CN_ENTC,
     5:["1st-gen：台灣 E. coli 抗藥比例高，膀胱炎依藥敏",["TSAR","IDSA_cys10"]],6:["AmpC 菌對 1st-gen cephalosporin 天生抗藥",["EUCAST_ERP"]],7:["P. aeruginosa 天生抗藥",["EUCAST_ERP"]],8:["A. baumannii 天生抗藥",["EUCAST_ERP"]],9:["厭氧菌活性差",["MANDELL"]],10:CN_ATY},
   azt:{...cnSame("Aztreonam 只涵蓋 G(−)",["AZT_LABEL"],[0,1,2,3,4]),
@@ -1844,21 +1844,21 @@ Object.assign(CELLN,{
     3:["膀胱炎首選之一（含 VRE）",["MANDELL"]],4:["E. faecium（含 VRE）膀胱炎可用；感受率低於 E. faecalis，需藥敏",["MANDELL"]],
     5:["只限膀胱炎：E. coli 首選（含 ESBL）；Proteus 天生抗藥、Klebsiella 感受率較低",["IDSA_cys10","IDSA_AMR24","EUCAST_ERP"]],6:["只限膀胱炎：Enterobacter、C. freundii 感受率不一，需藥敏",["MANDELL"]],7:["P. aeruginosa 抗藥",["MANDELL"]],8:["A. baumannii 抗藥",["MANDELL"]],9:["只作用於尿液",["NITRO_LABEL"]],10:["只作用於尿液",["NITRO_LABEL"]]},
   mino:{0:["台灣肺炎鏈球菌 tetracycline 抗藥率高",["TW_SPN"]],1:["MSSA 皮膚軟組織感染口服選項",["IDSA_SSTI14"]],2:["MRSA 皮膚軟組織感染口服選項（與 doxycycline 同列）",["IDSA_SSTI14"]],3:["Enterococcus 感受率不一，非標準治療",["MANDELL"]],4:["Enterococcus 感受率不一，非標準治療",["MANDELL"]],
-    5:["不作腸道 G(−) 治療",["MANDELL"]],6:["不作腸道 G(−) 治療",["MANDELL"]],7:["P. aeruginosa 天生抗藥",["EUCAST_ERP"]],8:["CRAB：IDSA 2026 只作高劑量 ampicillin-sulbactam 的合併第二藥（取得 sulbactam-durlobactam 前過渡），不單用",["IDSA_AMR24","IDSA26_REV"]],9:["不作厭氧菌治療",["MANDELL"]],10:["Tetracycline 類涵蓋非典型菌；CAP 證據以 doxycycline 為主",["ATS19"]]},
+    5:["不作腸道 G(−) 治療",["MANDELL"]],6:["不作腸道 G(−) 治療",["MANDELL"]],7:["P. aeruginosa 天生抗藥",["EUCAST_ERP"]],8:["CRAB：IDSA 2026 為替代，須合併至少一個其他藥（高劑量 ampicillin-sulbactam、minocycline 或 polymyxin B），不單用",["IDSA_AMR24"]],9:["不作厭氧菌治療",["MANDELL"]],10:["Tetracycline 類涵蓋非典型菌；CAP 證據以 doxycycline 為主",["ATS19"]]},
   fdc:{...cnSame("仿單：對大多數 G(+) 無臨床意義的體外活性",["FDC_LABEL"],[0,1,2,3,4]),
     5:["體外對 ESBL、KPC、OXA-48、NDM 皆有活性；IDSA 2026 建議保留給 carbapenem 抗藥菌",["FDC_LABEL","IDSA_AMR24"]],6:["不誘導 AmpC（仿單）；同樣保留給 carbapenem 抗藥菌",["FDC_LABEL","IDSA_AMR24"]],
     7:["DTR-PA 替代、MBL 型首選；IDSA 2026 新增 cefiderocol 菌血症隨機試驗資料",["IDSA_AMR24","IDSA26_REV"]],
-    8:["仿單 HABP／VABP 列 A. baumannii complex，但樞紐試驗此菌 Day 28 死亡率 34.6% vs meropenem 24.0%，carbapenem 抗藥菌試驗（CREDIBLE-CR）全死因死亡率也較高。IDSA 2026：只作高劑量 ampicillin-sulbactam 的合併第二藥（過渡），或菌株對 sulbactam-durlobactam 抗藥時 ＋ sulbactam-durlobactam 同時使用",["FDC_LABEL","IDSA_AMR24","IDSA26_REV"]],
+    8:["仿單 HABP／VABP 列 A. baumannii complex，但樞紐試驗此菌 Day 28 死亡率 34.6% vs meropenem 24.0%，carbapenem 抗藥菌試驗（CREDIBLE-CR）全死因死亡率也較高。IDSA 2026 Q5.3：CRAB 替代，須合併至少一個其他藥（高劑量 ampicillin-sulbactam、minocycline 或 polymyxin B）；sulbactam-durlobactam 抗藥或 MBL 型時列入不含 sulbactam 的合併方案",["FDC_LABEL","IDSA_AMR24"]],
     9:["仿單：對厭氧菌無臨床意義的活性",["FDC_LABEL"]],10:CN_ATY},
   ire:{0:["Imipenem 成分涵蓋；relebactam 不增加 G(+) 活性",["MANDELL"]],1:["Imipenem 成分涵蓋 MSSA",["MANDELL"]],2:CN_MRSA,3:["同 imipenem：對 ampicillin 感受 E. faecalis 有些活性",["MANDELL"]],4:["E. faecium 抗藥",["MANDELL"]],
     5:["KPC 首選之一；ESBL 有效但 IDSA 2026 建議保留給 carbapenem 抗藥菌；對 OXA-48、MBL 無效",["IRE_LABEL","IDSA_AMR24"]],6:["Relebactam 抑制 AmpC；保留給 carbapenem 抗藥菌",["IDSA_AMR24"]],
     7:["DTR-PA 首選之一；MBL 型無效",["IDSA_AMR24","IDSA26_REV"]],8:["Relebactam 不抑制 OXA 型 carbapenemase，對 CRAB 沒有比 imipenem 好；IDSA CRAB 選項不含此藥",["IDSA_AMR24"]],9:["Imipenem 成分涵蓋厭氧菌",["IRE_LABEL","MANDELL"]],10:CN_ATY},
   mev:{0:["Meropenem 成分涵蓋；仿單只核准 cUTI",["MEV_LABEL","MANDELL"]],1:["Meropenem 成分涵蓋 MSSA；仿單只核准 cUTI",["MEV_LABEL","MANDELL"]],2:CN_MRSA,3:["同 meropenem：E. faecalis 活性弱",["MANDELL"]],4:["E. faecium 抗藥",["MANDELL"]],
-    5:["KPC 首選（IDSA 2026 略優先）；ESBL 有效但保留給 carbapenem 抗藥菌；對 OXA-48、MBL 無效",["MEV_LABEL","IDSA_AMR24","IDSA26_REV"]],6:["保留給 carbapenem 抗藥菌",["IDSA_AMR24"]],
+    5:["KPC 首選（IDSA 2026 略優先）；ESBL 有效但保留給 carbapenem 抗藥菌；對 OXA-48、MBL 無效",["MEV_LABEL","IDSA_AMR24"]],6:["保留給 carbapenem 抗藥菌",["IDSA_AMR24"]],
     7:["Vaborbactam 不增加對 P. aeruginosa 的活性（同 meropenem）；不是 DTR-PA 選項",["IDSA_AMR24"]],8:["Vaborbactam 不抑制 OXA 型 carbapenemase；不是 CRAB 選項",["IDSA_AMR24"]],9:["Meropenem 成分涵蓋厭氧菌；仿單只核准 cUTI",["MEV_LABEL","MANDELL"]],10:CN_ATY},
   aza:{...cnSame("Aztreonam 只涵蓋 G(−)",["AZA_SPC"],[0,1,2,3,4]),
-    5:["NDM 首選（IDSA 2026 新增）；ESBL、KPC、OXA-48 也有活性，但保留給 carbapenem 抗藥菌",["AZA_SPC","IDSA_AMR24","IDSA26_REV"]],6:["Avibactam 抑制 AmpC；保留給 carbapenem 抗藥菌",["AZA_SPC","IDSA_AMR24"]],
-    7:["活性與 aztreonam 相近；MBL 型 P. aeruginosa 不可靠，不是 DTR-PA 選項",["IDSA26_REV"]],8:["A. baumannii 對 aztreonam 天生抗藥",["EUCAST_ERP"]],9:["不涵蓋厭氧菌：cIAI 須 ＋ metronidazole 同時使用",["AZA_SPC"]],10:CN_ATY},
+    5:["NDM 首選（IDSA 2026 新增）；ESBL、KPC、OXA-48 也有活性，但保留給 carbapenem 抗藥菌",["AZA_SPC","IDSA_AMR24"]],6:["Avibactam 抑制 AmpC；保留給 carbapenem 抗藥菌",["AZA_SPC","IDSA_AMR24"]],
+    7:["活性與 aztreonam 相近；IDSA 2026 不建議用於 MBL 型 P. aeruginosa，不是 DTR-PA 選項",["IDSA_AMR24"]],8:["A. baumannii 對 aztreonam 天生抗藥",["EUCAST_ERP"]],9:["不涵蓋厭氧菌：cIAI 須 ＋ metronidazole 同時使用",["AZA_SPC"]],10:CN_ATY},
   sud:{...cnSame("仿單只核准 A. baumannii-calcoaceticus complex",["SUD_LABEL"],[0,1,2,3,4,5,6,7,9]),
     8:["CRAB 首選：＋ imipenem 或 meropenem 同時使用（IDSA 2026）；ATTACK 試驗 28 天死亡率低於 colistin",["SUD_LABEL","IDSA_AMR24","ATTACK23"]],10:CN_ATY}
 });
@@ -1875,8 +1875,8 @@ const COLNOTE = [
   ["多對 ampicillin 抗藥；VRE 用 linezolid 或高劑量 daptomycin。",["MANDELL"]],
   ["台灣 ESBL 與 FQ 抗藥率高，重症以 carbapenem 為宜；先看院內 antibiogram。",["TSAR","IDSA_AMR24"]],
   ["Enterobacter、C. freundii、K. aerogenes、Serratia：cefepime 首選；3rd-gen ceph 治療中可能失敗。",["IDSA_AMR24"]],
-  ["DTR-PA（IDSA 2026）：ceftolozane-tazobactam、ceftazidime-avibactam、imipenem-relebactam 首選（肺炎優先 ceftolozane-tazobactam），cefiderocol 替代；MBL 型以 cefiderocol 為首選。會診感染科。",["IDSA_AMR24","IDSA26_REV"]],
-  ["CRAB（IDSA 2026）：sulbactam-durlobactam ＋ imipenem 或 meropenem 首選（台灣查無許可證）；取得前以高劑量 ampicillin-sulbactam ＋ cefiderocol、minocycline 或 colistin 過渡。會診感染科。",["IDSA_AMR24","IDSA26_REV"]],
+  ["DTR-PA（IDSA 2026）：ceftolozane-tazobactam、ceftazidime-avibactam、imipenem-relebactam 首選（肺炎優先 ceftolozane-tazobactam），cefiderocol 替代；MBL 型以 cefiderocol 為首選。會診感染科。",["IDSA_AMR24"]],
+  ["CRAB（IDSA 2026）：sulbactam-durlobactam ＋ imipenem 或 meropenem 首選（台灣查無許可證）；取得前以高劑量 ampicillin-sulbactam ＋ cefiderocol、minocycline 或 colistin 過渡；cefiderocol、minocycline、polymyxin 各自合併其他藥為替代。會診感染科。",["IDSA_AMR24"]],
   ["橫膈以下（B. fragilis）：metronidazole、β-lactam/BLI、carbapenem；clindamycin、moxifloxacin、cephamycin 抗藥上升。",["MANDELL"]],
   ["β-lactam 無效；Legionella 首選 levofloxacin 或 azithromycin。",["ATS19"]]
 ];
@@ -2072,10 +2072,10 @@ const XROWS = {
       tzp:[1,"cUTI：替代藥。泌尿道外不建議（MERINO 試驗死亡率較 meropenem 高）",["IDSA_AMR24"],"IDSA 2026 新增：piperacillin-tazobactam 列為 ESBL cUTI 替代藥"],
       cfz:[0,"ESBL 水解 cephalosporin",["MANDELL"]],cxm:[0,"ESBL 水解 cephalosporin",["MANDELL"]],
       cro:[0,"ESBL 水解 3rd-gen cephalosporin；ceftriaxone MIC ≥4 µg/mL 即推定為 ESBL",["IDSA_AMR24"]],caz:[0,"ESBL 水解 3rd-gen cephalosporin",["IDSA_AMR24"]],
-      cmz:[1,"IDSA 2024 不建議 cephamycin（臨床資料不足），2026 版請確認；台灣有用於非重症 UTI 的 PK/PD 與觀察性資料",["IDSA_AMR24V","HAMADA22"]],
-      fmx:[1,"IDSA 2024 不建議 cephamycin（臨床資料不足），2026 版請確認；台灣有用於非重症 UTI 的 PK/PD 與觀察性資料",["IDSA_AMR24V","HAMADA22"]],
+      cmz:[1,"IDSA 2026 Q1.6：臨床結果資料不足前不建議 cephamycin（cefmetazole 對 meropenem 的菌血症試驗進行中）；台灣有用於非重症 UTI 的 PK/PD 與觀察性資料",["IDSA_AMR24","HAMADA22"]],
+      fmx:[1,"IDSA 2026 Q1.6：臨床結果資料不足前不建議 cephamycin（cefmetazole 對 meropenem 的菌血症試驗進行中）；台灣有用於非重症 UTI 的 PK/PD 與觀察性資料",["IDSA_AMR24","HAMADA22"]],
       cps:[1,"IDSA 未列入；依藥敏，請確認",["IDSA_AMR24"]],
-      fep:[0,"IDSA 2024：即使感受也不建議單用 cefepime（cefepime-enmetazobactam 不在此限）",["IDSA_AMR24V"]],
+      fep:[0,"IDSA 2026 Q1.5：cUTI 與泌尿道外感染即使感受也避免 cefepime（cefepime-enmetazobactam 不在此限）；膀胱炎已經驗性使用且改善可不換",["IDSA_AMR24"]],
       bpr:[0,"會被 ESBL 水解",["BPR_LABEL"]],
       cza:[1,"體外有效，但 IDSA 2026 Q1.7 建議保留給 carbapenem 抗藥菌",["IDSA_AMR24","CZA_LABEL"]],
       ctz:[1,"部分 ESBL 菌不感受；IDSA 2026 Q1.7 建議保留，合併 DTR-PA 時可考慮",["IDSA_AMR24","CTZ_LABEL"]],
@@ -2108,7 +2108,7 @@ const BL_KEYS = ["pen","oxa","amp","amx","sam","amc","tzp","cfz","lex","cxm","cm
 // v1.6 新加入抗菌譜的藥：ESBL、CRE 列
 Object.assign(XROWS.ESBL.v,{
   amx:[0,"ESBL 水解 penicillin",["MANDELL"]],
-  amc:[0,"IDSA 2024：臨床資料不足，即使感受也不建議（2026 版請確認）",["IDSA_AMR24V"]],
+  amc:[0,"IDSA 2026 Q1.1：ESBL 膀胱炎不建議（隨機試驗失敗率較 ciprofloxacin 高）",["IDSA_AMR24"]],
   lex:[0,"ESBL 水解 cephalosporin",["MANDELL"]],
   azt:[0,"ESBL 水解 aztreonam",["MANDELL"]],
   nit:[1,"只限膀胱炎：首選（E. coli）",["IDSA_AMR24"]],
@@ -2118,12 +2118,12 @@ Object.assign(XROWS.ESBL.v,{
   aza:[1,"體外有效，但 IDSA 2026 Q1.7 建議保留給 carbapenem 抗藥菌",["IDSA_AMR24","AZA_SPC"]]
 });
 Object.assign(XROWS.CRE.v,{
-  azt:[1,"只對 MBL 穩定；共存的 ESBL、AmpC 會水解，NDM 時需 ＋ ceftazidime-avibactam 同時使用（或改 aztreonam-avibactam）",["IDSA_AMR24","IDSA26_REV"]],
-  nit:[1,"只限膀胱炎：感受時可用（IDSA 2024；2026 版請確認）",["IDSA_AMR24V"]],
-  fdc:[2,"各型 carbapenemase 皆有體外活性。IDSA 2026：OXA-48 替代；NDM 的排序各摘要說法不同（Notable Updates：aztreonam-avibactam 略優先；MDPI 摘要：aztreonam-avibactam 與 cefiderocol 並列首選）；KPC 的角色 2026 版請確認",["IDSA_AMR24","IDSA26_REV","FDC_LABEL"]],
-  ire:[3,"KPC 首選之一（治療中出現抗藥 &lt;3%）；對 OXA-48、MBL 無效",["IDSA_AMR24","IDSA26_REV"]],
-  mev:[3,"KPC 首選（IDSA 2026 略優先）；對 OXA-48、MBL 無效",["IDSA_AMR24","IDSA26_REV"]],
-  aza:[3,"NDM 首選（IDSA 2026 略優先於 ceftazidime-avibactam ＋ aztreonam）；KPC、OXA-48 也有體外活性",["IDSA_AMR24","IDSA26_REV","AZA_SPC"]]
+  azt:[1,"只對 MBL 穩定；共存的 ESBL、AmpC 會水解，NDM 時需 ＋ ceftazidime-avibactam 同時使用（或改 aztreonam-avibactam）",["IDSA_AMR24"]],
+  nit:[1,"只限膀胱炎：IDSA 2026 Q1.1 首選之一",["IDSA_AMR24"]],
+  fdc:[2,"各型 carbapenemase 皆有體外活性。IDSA 2026：NDM 與 aztreonam-avibactam 並列首選；KPC、OXA-48、非 carbapenemase 型（所有 carbapenem 抗藥）為替代（缺 β-lactamase 抑制劑，高量 β-lactamase 時有理論疑慮）",["IDSA_AMR24","FDC_LABEL"]],
+  ire:[3,"KPC 首選之一（治療中出現抗藥 &lt;3%）；對 OXA-48、MBL 無效",["IDSA_AMR24"]],
+  mev:[3,"KPC 首選（IDSA 2026 略優先）；對 OXA-48、MBL 無效",["IDSA_AMR24"]],
+  aza:[3,"NDM 首選（IDSA 2026 略優先於 ceftazidime-avibactam ＋ aztreonam）；KPC、OXA-48 也有體外活性",["IDSA_AMR24","AZA_SPC"]]
 });
 // 比較列：一般 11 欄，ESBL、CRE 插在一般腸道 G(−) 之後
 const CMP_ROWS = [0,1,2,3,4,5,"ESBL","CRE",6,7,8,9,10];
@@ -2541,8 +2541,8 @@ Object.assign(REG,{
   dap10:{d:"dapto",r:"IV",b:[[30,"10 mg/kg IV q24h{KG:10}"],[0,"10 mg/kg IV q48h{KG:10}"]],...DIAL("10 mg/kg IV q48h（透析後）{KG:10}","10 mg/kg IV q48h{KG:10}","資料有限，請會診藥師"),note:"IE、MRSA／VRE 菌血症高劑量；每週驗 CK",src:["ESC_IE23"]},
   gentIE:{d:"gent",r:"IV",b:[[60,"3 mg/kg IV q24h{AG:3}"],[30,"3 mg/kg IV q36–48h，依濃度{AG:3}"],[0,"依濃度給藥（會診藥師）"]],...DIAL("1–1.5 mg/kg 每次透析後，依濃度{AG:1.5}","依濃度給藥（會診藥師）","依濃度給藥（會診藥師）"),note:"協同劑量；目標 trough <1 mg/L；監測腎功能與聽力",src:["ESC_IE23"]},
   rifIE:{d:"rifampin",r:"PO/IV",...SAME("900–1200 mg/day 分 2–3 次（如 300–400 mg q8h）"),note:"僅用於人工瓣膜或異物；血培養轉陰後再加以免抗藥",src:["ESC_IE23"]},
-  samHD:{d:"ampsulb",r:"IV",b:[[50.01,"9 g（sulbactam 3 g）IV q8h，輸注 4 h"],[0,"腎功能不全：依 sulbactam 劑量調整，請會診藥師"]],...DIAL("請會診藥師","請會診藥師","請會診藥師"),note:"CRAB 高劑量 sulbactam 方案，需合併第二個藥",src:["IDSA_AMR24"]},
-  tmpHD:{d:"tmpsmx",r:"IV/PO",b:[[30.01,"TMP 4 mg/kg q8h（8–12 mg/kg/day，以 TMP 計）{KG:4}"],[15,"TMP 4 mg/kg q12h（減半）{KG:4}"],[0,"不建議；必要時會診藥師"]],...DIAL("不建議；必要時會診藥師","不建議；必要時會診藥師","會診藥師"),note:"S. maltophilia、Listeria、Nocardia 高劑量；監測 K、Cr、血球",src:["IDSA_AMR24"]},
+  samHD:{d:"ampsulb",r:"IV",b:[[50.01,"9 g（sulbactam 3 g）IV q8h，輸注 4 h"],[0,"腎功能不全：依 sulbactam 劑量調整，請會診藥師"]],...DIAL("請會診藥師","請會診藥師","請會診藥師"),note:"CRAB 高劑量 sulbactam 方案，需合併第二個藥。IDSA AMR 2026：亦可 27 g（sulbactam 9 g）24 小時持續輸注；依仿單最高濃度配製",src:["IDSA_AMR24"]},
+  tmpHD:{d:"tmpsmx",r:"IV/PO",b:[[30.01,"TMP 4 mg/kg q8h（8–12 mg/kg/day，以 TMP 計）{KG:4}"],[15,"TMP 4 mg/kg q12h（減半）{KG:4}"],[0,"不建議；必要時會診藥師"]],...DIAL("不建議；必要時會診藥師","不建議；必要時會診藥師","會診藥師"),note:"S. maltophilia、Listeria、Nocardia 高劑量；監測 K、Cr、血球。IDSA AMR 2026（S. maltophilia）：8–15 mg/kg/day（以 TMP 計），腎功能不全、透析、肥胖或重症可監測濃度",src:["IDSA_AMR24"]},
   mino:{d:"mino",r:"PO/IV",...SAME("200 mg PO/IV q12h"),note:"無需腎調整；CRAB、S. maltophilia 合併用藥；IV 劑型台灣供應有限。CLSI 2026：A. baumannii 的 doxycycline MIC ≤1 或 tetracycline ≤4 可推定 minocycline 感受（超過時不能推定抗藥，需直接測）",src:["IDSA_AMR24","MINO_LABEL","CLSI26"]},
   lexSSTI:{d:"cephalexin",r:"PO",b:[[60,"500 mg PO q6h"],[30,"500 mg PO q12h（每日上限 1 g）"],[15,"250 mg PO q8–12h"],[5,"250 mg PO q24h"],[0,"250 mg PO q48–60h"]],...DIAL("仿單無透析資料；常用 250 mg PO q24h（透析日於透析後）","仿單無資料；常用 250 mg PO q24h","500 mg PO q12h（仿單無資料）"),src:["LEX_LABEL","IDSA_SSTI14"]},
   clindaPO:{d:"clinda",r:"PO",...SAME("300–450 mg PO q6–8h"),note:"無需腎調整；C. difficile 風險高",src:["IDSA_SSTI14"]},
@@ -2672,7 +2672,7 @@ function genBSI(c){
     o.push(O("經驗性（藥敏前）",["vanco"],{note:"確認 MSSA 後立即改 cefazolin 或 oxacillin",src:["IDSA_MRSA11"]}));
     o.push(O("MSSA",["czTx","oxa"],{src:["IDSA_MRSA11"]}));
     o.push(O("MRSA",["vanco","dap6"],{note:"持續菌血症可用 daptomycin 8–10 mg/kg",src:["IDSA_MRSA11"]}));
-    n.push(N("會診感染科（可降低死亡率）；48 小時抽 ≥2 套追蹤血培養，之後每 24–48 小時至轉陰；所有成人做 TTE；有心內裝置、易感瓣膜（含曾患心內膜炎）、48 小時後血培養仍陽性、栓塞或多處非相鄰病灶時做 TEE（社區型、注射藥物者考慮）；增加風險且找不到病灶時做全身影像（如 FDG-PET/CT）；移除導管或引流病灶。",["SAB26","IDSA_MRSA11"],{lvl:"warn",upd:"IDSA/ESCMID 2026 SAB 共識：所有成人 TTE、明列 TEE 適應症、增加風險且無病灶時做全身影像、評估後無深部病灶 14 天。"}));
+    n.push(N("會診感染科（可降低死亡率）；48 小時抽 ≥2 套追蹤血培養，之後每 24–48 小時至轉陰；所有成人做 TTE；有心內裝置、易感瓣膜（含曾患心內膜炎）、48 小時後血培養仍陽性、栓塞或多處非相鄰病灶時做 TEE（社區型、注射藥物者考慮）；增加風險且找不到病灶時做全身影像（如 FDG-PET/CT）；儘快移除中心靜脈導管或引流病灶。療程自血培養轉陰日起算；症狀持續、心內膜炎或 48 小時後仍陽性時，每 24 小時抽 2 套直到連續兩天陰性。",["SAB26","IDSA_MRSA11"],{lvl:"warn",upd:"IDSA/ESCMID 2026 SAB 共識：所有成人 TTE、明列 TEE 適應症、增加風險且無病灶時做全身影像、評估後無深部病灶 14 天。"}));
     n.push(N("低風險 SAB（無併發症、無不可移除異物、無嚴重共病）：IV 5–7 天後改口服與繼續 IV 效果相當。",["SABATO"],{upd:true}));
     return {o,n,dur:{t:"評估後無深部或轉移性病灶：14 天（IDSA/ESCMID 2026）；複雜型（持續菌血症、心內膜炎、轉移性感染）：4–6 週（IDSA 2011）",days:14,src:["SAB26","IDSA_MRSA11"],upd:true}};
   }
@@ -3260,8 +3260,9 @@ function renderRef(){
     <div id="refGroups">${refGroupsHTML(q)}</div></div>
   <div class="step"><details class="more"><summary>抗菌譜校正紀錄</summary>${corrTable()}</details></div>
   <div class="step"><h3>版本紀錄</h3><div class="notes">
+    <div class="note">2026-12-13 v1.9（IDSA AMR 2026 全文＋補充資料逐題核對）：CRE——NDM 首選改為 aztreonam-avibactam、cefiderocol 並列（原 cefiderocol 為替代），ceftazidime-avibactam ＋ aztreonam 同時使用改為沒有 aztreonam-avibactam 時的替代；KPC 三藥標示專家小組排序（MEV ＞ CZA ＞ IRE，差距小），cefiderocol 列 KPC 替代；新增非 carbapenemase 型（ertapenem 抗藥、meropenem 與 imipenem MIC ≤1）延長輸注 meropenem；OXA-48 列替代藥。ESBL——ciprofloxacin 改 750 mg（Table 1）、cephamycin／cefepime／amoxicillin-clavulanate／nitrofurantoin 說明改依 2026 題號。AmpC——piperacillin-tazobactam 侵襲性感染改為不建議、加列 ceftolozane-tazobactam、ceftriaxone 依中／低風險菌種分開。DTR——治療中抗藥約 24%、ceftolozane-tazobactam 3 g q8h、MBL 型與 KPC 型的選擇、不常規霧化。CRAB——sulbactam-durlobactam 可在藥敏前開始、cefiderocol／minocycline／colistin 列替代（各需合併）、MBL 或 sulbactam-durlobactam 抗藥時改不含 sulbactam 方案、ampicillin-sulbactam 27 g 連續輸注選項。S. maltophilia——TMP-SMX、minocycline、levofloxacin 只作合併、不建議 ceftazidime。Table 1 劑量補入 cefepime、ertapenem、meropenem、imipenem、ceftazidime-avibactam、gentamicin、TMP-SMX。SAB 依 IDSA 2026 摘要版（2026-09-09）補追蹤血培養頻率與療程起算日。測試：靜態檢查、組合模擬 6145 組（新增 5 項不變式，對 v1.8.1 可抓出 7 項差異）、快照文字比對、瀏覽器點擊測試。</div>
+  </div><details class="more"><summary>較早版本（${11}）</summary><div class="notes">
     <div class="note">2026-12-13 v1.8.1：出處頁整理——資料來源依類別分組收合（點出處看完整引用）、已有新版的出處標「舊版」放在各組最後、加篩選框；使用說明收成一張條列卡，抗菌譜校正紀錄與較早版本紀錄改為收合。臨床內容未變。測試：靜態檢查、快照文字比對（內容相同，只多分組標題）、e2e 快速模式與出處頁。</div>
-  </div><details class="more"><summary>較早版本（${10}）</summary><div class="notes">
     <div class="note">2026-12-13 v1.8（每季指引檢查）：發燒性嗜中性球低下高風險依 ECIL-10（2025）改寫——carbapenem 起始限敗血症／休克、ESBL 移生或感染史（無風險者 piperacillin-tazobactam 或 cefepime 首選，meropenem 列替代並並列 IDSA 2010 說法）；aminoglycoside 改為敗血症或休克時「可考慮」；glycopeptide 加藥條件與 IDSA 2010 並列；新增持續發燒、72–96 小時降階、停藥條件（IV ≥72 小時＋退燒 ≥48 小時，不論 ANC）、確定感染與 G(−) 菌血症療程；CRE／CRAB 史改列依型別方案。Histoplasma 重症依 IDSA 2026 共識。健保 10.5.4（imipenem-relebactam）、CLSI M100 2026（aztreonam-avibactam 判讀標準、Acinetobacter aminoglycoside 與 minocycline 推定）、FDA 新核准 tebipenem pivoxil、cefepime-zidebactam、淋病 zoliflodacin、gepotidacin 加註；ATS CAP 2025 加 IDSA 不背書聲明出處。測試：靜態檢查、全部組合模擬（新增 fn 模組 72 組，突變測試確認抓得到舊版）、快照差異逐條確認、情境審查 14 例、e2e 完整模式。</div>
     <div class="note">2026-11-24 v1.7：新加入抗菌譜的藥補齊其他功能。修正：用藥調整把 CRE 的新型 β-lactam 判為無效（現在 ceftazidime-avibactam、cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam 不判無效，且「需更換」不首推台灣查無許可證的藥）；cefiderocol、aztreonam-avibactam 對 G(+)／厭氧菌、sulbactam-durlobactam 對 A. baumannii 以外的菌判無效；aztreonam 對 H. influenzae 原誤判無效（仿單適應菌）；aztreonam 遇 ESBL 判無效、amoxicillin-clavulanate 遇 ESBL 警示；meropenem／imipenem 升階方向改依 carbapenemase 型別。新增：交互作用（valproic acid 補 imipenem-relebactam、meropenem-vaborbactam；ganciclovir、warfarin、methotrexate、allopurinol、probenecid、metformin、制酸劑、isotretinoin、β-lactamase 誘導劑、尿液試紙）、11 個藥的肝功能（依仿單）、5 個新型 β-lactam 的懷孕說明、升階方向、cephalosporin 過敏時 aztreonam 的側鏈警示、PK/PD 表、藥物頁「標靶治療」出處（可跳抗藥卡）、MDR 危險因子「過去培養出 CRAB」、經驗性治療的 CRE／DTR-PA／CRAB 史依型別列方案（取自標靶治療）。測試：靜態、全模組組合模擬（新增 v17 不變式並做突變測試）、快照比對、瀏覽器。</div>
     <div class="note">2026-11-24 v1.6：抗菌譜補齊：抗細菌矩陣新增 amoxicillin、amoxicillin-clavulanate、cephalexin、aztreonam、nitrofurantoin、minocycline 與 5 個新型 β-lactam（cefiderocol、imipenem-relebactam、meropenem-vaborbactam、aztreonam-avibactam、sulbactam-durlobactam），逐欄附依據，並加入比較表（含 ESBL、CRE 列）；抗黴菌矩陣新增 isavuconazole。Nitrofurantoin 只限膀胱炎，不列入多欄組合。DTR-PA、CRAB 欄位說明改依 IDSA 2026。Cefiderocol 健保 10.3.8（115/8/1）納入出處。口服 vancomycin、fidaxomicin 只作用於腸道（C. difficile），不放入矩陣。測試：靜態檢查、抗菌譜與比較組合模擬、文字快照比對、瀏覽器快速模式＋抗菌譜分頁完整點擊。</div>
@@ -3755,7 +3756,7 @@ function renderCp(){
 /* ================= v1.5 抗藥機轉（查藥組「抗藥」分頁）＋新型 β-lactam ================= */
 Object.assign(REF,{
   ESCMID_MDR22:{s:"ESCMID MDR-GNB 2022",f:"Paul M, et al. ESCMID guidelines for the treatment of infections caused by multidrug-resistant Gram-negative bacilli (endorsed by ESICM). Clin Microbiol Infect 2022;28:521-47。2025 年起改版中（查證時尚未發表），本 app 依 2022 版。3GCephRE：菌血症重症用 carbapenem（Strong／moderate）；無休克可用 ertapenem（Conditional／moderate）；低風險非重症可用 piperacillin-tazobactam、amoxicillin-clavulanate、quinolone（Conditional／moderate）；cUTI 無休克用 aminoglycoside（Conditional／moderate）或 IV fosfomycin（Strong／high）；不建議 tigecycline（Strong against）、cephamycin 與 cefepime（Conditional against）。CRE：重症用 ceftazidime-avibactam 或 meropenem-vaborbactam（Conditional；MEV moderate、CZA low）；MBL 或對新藥抗藥用 cefiderocol（Conditional／low）或 aztreonam ＋ ceftazidime-avibactam（Conditional／moderate）；imipenem-relebactam 無建議；新藥感受時不建議合併治療（Strong against）。CRPA：重症用 ceftolozane-tazobactam（Conditional／very low）。CRAB：sulbactam 感受的 HAP／VAP 用 ampicillin-sulbactam（Conditional／low）；不建議 cefiderocol（Conditional against／low）；不建議 polymyxin ＋ meropenem 或 ＋ rifampin（Strong against）；重症用兩個體外有效藥（Conditional／very low）。"},
-  IDSA26_REV:{s:"IDSA 2026 摘要",f:"IDSA 2026 Guidance on the Treatment of Gram-Negative Infections: What Is New and What Should Change at the Bedside? Infect Dis Rep 2026;18(6):127；IDSA 網站 Notable Updates；Guideline Central 摘要。用來核對 IDSA AMR 2026 全文讀不到的段落：KPC 以 meropenem-vaborbactam 略優先，其次 ceftazidime-avibactam、imipenem-relebactam（治療中抗藥：CZA 約 10%，另兩者 <3%）；NDM：aztreonam-avibactam 或 ceftazidime-avibactam ＋ aztreonam（略優先前者），cefiderocol 亦列；OXA-48：ceftazidime-avibactam；DTR P. aeruginosa：泌尿道外用 ceftolozane-tazobactam、ceftazidime-avibactam、imipenem-relebactam，cefiderocol 為替代，MBL 型首選 cefiderocol，肺炎優先 ceftolozane-tazobactam；CRAB：sulbactam-durlobactam ＋ imipenem 或 meropenem，取得前以高劑量 ampicillin-sulbactam（sulbactam 9 g/day）＋ 第二藥過渡；S. maltophilia：侵襲性感染 cefiderocol 單用為首選，aztreonam-avibactam、levofloxacin、minocycline、TMP-SMX 為替代（多合併）；ESBL 推定：E. coli、K. pneumoniae、K. oxytoca ceftriaxone MIC ≥4 µg/mL。二手摘要，請以原文確認。"},
+  IDSA26_REV:{s:"IDSA 2026 摘要",f:"（v1.9 起 IDSA AMR 2026 已依全文核對，本摘要只保留在原文未見的作者意見處。）IDSA 2026 Guidance on the Treatment of Gram-Negative Infections: What Is New and What Should Change at the Bedside? Infect Dis Rep 2026;18(6):127；IDSA 網站 Notable Updates；Guideline Central 摘要。用來核對 IDSA AMR 2026 全文讀不到的段落：KPC 以 meropenem-vaborbactam 略優先，其次 ceftazidime-avibactam、imipenem-relebactam（治療中抗藥：CZA 約 10%，另兩者 <3%）；NDM：aztreonam-avibactam 或 ceftazidime-avibactam ＋ aztreonam（略優先前者），cefiderocol 亦列；OXA-48：ceftazidime-avibactam；DTR P. aeruginosa：泌尿道外用 ceftolozane-tazobactam、ceftazidime-avibactam、imipenem-relebactam，cefiderocol 為替代，MBL 型首選 cefiderocol，肺炎優先 ceftolozane-tazobactam；CRAB：sulbactam-durlobactam ＋ imipenem 或 meropenem，取得前以高劑量 ampicillin-sulbactam（sulbactam 9 g/day）＋ 第二藥過渡；S. maltophilia：侵襲性感染 cefiderocol 單用為首選，aztreonam-avibactam、levofloxacin、minocycline、TMP-SMX 為替代（多合併）；ESBL 推定：E. coli、K. pneumoniae、K. oxytoca ceftriaxone MIC ≥4 µg/mL。二手摘要，請以原文確認。"},
   MERINO18:{s:"MERINO 2018",f:"Harris PNA, et al. Effect of Piperacillin-Tazobactam vs Meropenem on 30-Day Mortality for Patients With E coli or Klebsiella pneumoniae Bloodstream Infection and Ceftriaxone Resistance: A Randomized Clinical Trial. JAMA 2018;320:984-94。30 天死亡率 12.3% vs 3.7%。"},
   ATTACK23:{s:"ATTACK 2023",f:"Kaye KS, et al. Efficacy and safety of sulbactam–durlobactam versus colistin for the treatment of patients with serious infections caused by Acinetobacter baumannii–calcoaceticus complex (ATTACK): a multicentre, randomised, active-controlled, phase 3, non-inferiority clinical trial. Lancet Infect Dis 2023;23:1072-84。CRAB 28 天死亡率 19%（12/63）vs colistin 32%（20/62）；腎毒性 13% vs 38%（兩組皆合併 imipenem）。"},
   FDC_LABEL:{s:"Cefiderocol 仿單",f:"FETROJA（cefiderocol）US Prescribing Information；EU Fetcroja SmPC。CrCl 60–119：2 g q8h（輸注 3 h）；≥120：2 g q6h；30–59：1.5 g q8h；15–29：1 g q8h；<15（含 HD）：0.75 g q12h，透析日於透析後；CRRT 依 effluent 流速。台灣：TFDA 2024-02 核准（cUTI、HABP／VABP），2024-05-27 上市（伏驖佳注射劑 1 公克，台灣塩野義）；健保 115/8/1 收載（BC28637209），給付規定 10.3.8。US PI 2026-07 修訂版已核對：劑量表不變；G(+)、厭氧菌無臨床意義活性；HABP／VABP 適應菌含 A. baumannii complex（Day 28 死亡率 34.6% vs meropenem 24.0%）；S. maltophilia 只有體外資料。"},
@@ -3778,7 +3779,7 @@ Object.assign(REF,{
   EUCAST_ERP:{s:"EUCAST 預期抗藥表現型 v1.2",f:"EUCAST Expected Resistant Phenotypes v1.2（2023-01-13）。≥90% 菌株抗藥即列為預期抗藥（例如 K. pneumoniae 對 ampicillin），不需測藥敏、可直接報 R。"}
 });
 Object.assign(UPDN,{
-  CRE26T:"IDSA AMR 2026：CRE 改依 carbapenemase 型別選藥。KPC：meropenem-vaborbactam 略優先，其次 ceftazidime-avibactam、imipenem-relebactam；OXA-48：ceftazidime-avibactam；NDM：aztreonam-avibactam 或 ceftazidime-avibactam ＋ aztreonam。",
+  CRE26T:"IDSA AMR 2026：CRE 改依 carbapenemase 型別選藥。KPC：meropenem-vaborbactam 略優先，其次 ceftazidime-avibactam、imipenem-relebactam；OXA-48：ceftazidime-avibactam；NDM：aztreonam-avibactam 或 cefiderocol（沒有 aztreonam-avibactam 時 ceftazidime-avibactam ＋ aztreonam）；非 carbapenemase 型：ertapenem 抗藥但 meropenem／imipenem MIC ≤1 用延長輸注 carbapenem。",
   DTR26N:"IDSA AMR 2026：DTR P. aeruginosa 泌尿道外首選 ceftolozane-tazobactam、ceftazidime-avibactam、imipenem-relebactam，cefiderocol 為替代；MBL 型首選 cefiderocol；肺炎優先 ceftolozane-tazobactam。"
 });
 Object.assign(D,{
@@ -3800,33 +3801,35 @@ Object.assign(REG,{
 
 /* 標靶治療依 IDSA AMR 2026 改寫（與「抗藥」卡共用同一份資料） */
 TGT.ent.CRE.sys=[
-  O("首選（KPC）",["mev","cza","ire"],{note:"三者皆為首選，meropenem-vaborbactam 略優先（觀察性資料結果較好、治療中抗藥較少：ceftazidime-avibactam 約 10%，另兩者 <3%）。ESCMID 2022：ceftazidime-avibactam 或 meropenem-vaborbactam（Conditional），imipenem-relebactam 無建議",upd:"CRE26T",src:["IDSA_AMR24","IDSA26_REV","ESCMID_MDR22"]}),
-  O("首選（OXA-48-like）",["cza"],{note:"Meropenem-vaborbactam、imipenem-relebactam 即使報感受也不依此選藥；cefiderocol 為替代",src:["IDSA_AMR24","IDSA26_REV"]}),
-  O("首選（NDM 等 MBL）",["aza"],{note:"IDSA 2026：aztreonam-avibactam 與 ceftazidime-avibactam ＋ aztreonam 皆可，略優先前者；cefiderocol 亦列（排序依二手摘要，請以原文確認）。ESCMID 2022：aztreonam ＋ ceftazidime-avibactam（Conditional／moderate）或 cefiderocol（Conditional／low）",upd:"CRE26",src:["IDSA_AMR24","IDSA26_REV","ESCMID_MDR22"]}),
-  O("NDM：台灣可行（合併）",["cza"],{add:[{regs:["azt"],alt:false}],note:"兩藥同時輸注（各 3 h）；aztreonam 需 avibactam 保護才能對抗共存的 ESBL 或 AmpC",src:["IDSA_AMR24","ESCMID_MDR22"]}),
-  O("NDM：替代",["fdc"],{src:["IDSA_AMR24","IDSA26_REV","ESCMID_MDR22"]}),
-  O("型別未知時",["cza"],{note:"先請檢驗科驗 carbapenemase 型別（台灣以 KPC、OXA-48 為主）。等待期間：近期在 MBL 盛行國家就醫或曾培養出 MBL 菌，改用 ceftazidime-avibactam ＋ aztreonam 或 cefiderocol（IDSA 2024 做法；2026 版此段未能核對）。會診感染科",src:["IDSA_AMR24V","CDC_TSAR20"]}),
-  O("口服（感受時）",["tmpsmx","ciproPO"],{cond:"Pyelo／cUTI 且感受",src:["IDSA_AMR24"]})
+  O("首選（KPC）",["mev","cza","ire"],{note:"三者皆為首選，panel 略偏好 meropenem-vaborbactam，其次 ceftazidime-avibactam、imipenem-relebactam（治療中出現抗藥：ceftazidime-avibactam 約 10%，另兩者 <3%）。ESCMID 2022：ceftazidime-avibactam 或 meropenem-vaborbactam（Conditional），imipenem-relebactam 無建議",upd:"CRE26T",src:["IDSA_AMR24","ESCMID_MDR22"]}),
+  O("KPC：替代",["fdc"],{note:"Aztreonam-avibactam 亦列替代（台灣查無許可證）；eravacycline、tigecycline 只用於非血流、非泌尿道感染",src:["IDSA_AMR24"]}),
+  O("首選（OXA-48-like）",["cza"],{note:"Meropenem-vaborbactam、imipenem-relebactam 即使報感受也不依此選藥。替代：aztreonam-avibactam、cefiderocol；eravacycline、tigecycline 只用於非血流、非泌尿道感染",src:["IDSA_AMR24"]}),
+  O("首選（NDM 等 MBL）",["aza","fdc"],{note:"IDSA 2026 Q3.5：aztreonam-avibactam 與 cefiderocol 並列首選；台灣查無 aztreonam-avibactam 許可證，實務上以 cefiderocol 或下列合併方案。ESCMID 2022：aztreonam ＋ ceftazidime-avibactam（Conditional／moderate）或 cefiderocol（Conditional／low）",upd:"CRE26",src:["IDSA_AMR24","ESCMID_MDR22"]}),
+  O("NDM：替代（沒有 aztreonam-avibactam 時）",["cza"],{add:[{regs:["azt"],alt:false}],note:"兩藥同時經 Y-site 輸注（ceftazidime-avibactam 2.5 g q8h ＋ aztreonam 2 g q8h，各 3 h）；腎廓清增加可用 aztreonam 2 g q6h 並每週驗肝功能；避免 aztreonam 每日 8 g 持續輸注（肝酵素上升）",src:["IDSA_AMR24","ESCMID_MDR22"]}),
+  O("非 carbapenemase 型（ertapenem 抗藥）",["mem"],{cond:"Meropenem 與 imipenem MIC ≤1",note:"IDSA 2026 Q3.3：延長輸注（3 h）meropenem 或 imipenem，密切追蹤。只對其中一個 carbapenem 感受：非重症且來源已控制才考慮。所有 carbapenem 都抗藥：aztreonam-avibactam、ceftazidime-avibactam、imipenem-relebactam、meropenem-vaborbactam 首選（略偏好前兩個 avibactam／relebactam 組合中的 ceftazidime-avibactam、imipenem-relebactam），cefiderocol 替代",src:["IDSA_AMR24"]}),
+  O("型別未知時",["cza"],{note:"先請檢驗科驗 carbapenemase 型別（台灣以 KPC、OXA-48 為主）。等待期間：近期在 MBL 盛行國家就醫或曾培養出 MBL 菌，改用 cefiderocol 或 ceftazidime-avibactam ＋ aztreonam。IDSA 2026 依型別給建議，未另立「型別未知」情境，此段沿用 IDSA 2024 做法。會診感染科",src:["IDSA_AMR24","IDSA_AMR24V","CDC_TSAR20"]}),
+  O("口服（感受時）",["tmpsmx","ciproPO750"],{cond:"Pyelo／cUTI 且感受",src:["IDSA_AMR24"]})
 ];
 TGT.ent.CRE.resp=TGT.ent.CRE.sys.filter(o=>!/口服/.test(o.tier));
-TGT.psa.DTR.cys=[O("首選",["ctz","cza","ire","fdc"],{note:"四者皆可（依感受）",upd:"DTR26N",src:["IDSA_AMR24","IDSA26_REV"]})].concat(TGT.psa.DTR.cys.filter(o=>o.tier!=="首選"));
+TGT.psa.DTR.cys=[O("首選",["ctz","cza","ire","fdc"],{note:"四者皆可（依感受，未排序）",upd:"DTR26N",src:["IDSA_AMR24"]})].concat(TGT.psa.DTR.cys.filter(o=>o.tier!=="首選"));
 TGT.psa.DTR.sys=[
-  O("首選",["ctz","cza","ire"],{note:"會診感染科。四個新藥（含 cefiderocol）都要請實驗室測；治療中出現抗藥約 20%，復發要重測。ESCMID 2022：重症 CRPA 用 ceftolozane-tazobactam（Conditional／very low）",upd:"DTR26N",src:["IDSA_AMR24","IDSA26_REV","ESCMID_MDR22"]}),
-  O("替代",["fdc"],{note:"Pyelo／cUTI 為首選之一；泌尿道外為替代",src:["IDSA_AMR24","IDSA26_REV"]}),
-  O("MBL（VIM、IMP、NDM）型",["fdc"],{note:"首選 cefiderocol；無法使用時 ceftazidime-avibactam ＋ aztreonam 作救援。Aztreonam-avibactam 對 MBL 型 P. aeruginosa 不可靠",src:["IDSA26_REV"]})
+  O("首選",["ctz","cza","ire"],{note:"會診感染科。四個新藥（含 cefiderocol）都要請實驗室測；ceftazidime-avibactam、ceftolozane-tazobactam 治療中約 24% 出現不感受，復發要重測。藥敏確認後不需合併第二個藥。IDSA 2026 Table 1：ceftolozane-tazobactam 膀胱炎以外 3 g q8h（輸注 3 h），高於仿單 cIAI／cUTI 劑量。ESCMID 2022：重症 CRPA 用 ceftolozane-tazobactam（Conditional／very low）",upd:"DTR26N",src:["IDSA_AMR24","CTZ_LABEL","ESCMID_MDR22"]}),
+  O("替代",["fdc"],{note:"Pyelo／cUTI 為首選之一；泌尿道外為替代",src:["IDSA_AMR24"]}),
+  O("MBL（VIM、IMP、NDM）型",["fdc"],{note:"首選 cefiderocol；cefiderocol 抗藥時才用 ceftazidime-avibactam ＋ aztreonam（只有小型病例系列）。IDSA 2026 不建議 aztreonam-avibactam 用於 MBL 型 P. aeruginosa。KPC 型 P. aeruginosa：cefiderocol、ceftazidime-avibactam、imipenem-relebactam 依藥敏選",src:["IDSA_AMR24"]})
 ];
 TGT.psa.DTR.resp=[
-  O("首選",["ctzHAP"],{note:"肺炎依比較性觀察資料優先 ceftolozane-tazobactam（HABP／VABP 劑量）",upd:"DTR26",src:["IDSA_AMR24","IDSA26_REV","CTZ_HAP"]}),
-  O("替代",["cza","ire","fdc"],{src:["IDSA_AMR24","IDSA26_REV"]})
+  O("首選",["ctzHAP"],{note:"肺炎依比較性觀察資料優先 ceftolozane-tazobactam（HABP／VABP 劑量）；不常規加霧化抗生素",upd:"DTR26",src:["IDSA_AMR24","CTZ_HAP"]}),
+  O("替代",["cza","ire","fdc"],{note:"Ceftazidime-avibactam、imipenem-relebactam 仍屬泌尿道外首選，只是肺炎 panel 較偏好 ceftolozane-tazobactam；cefiderocol 為替代",src:["IDSA_AMR24"]})
 ];
 TGT.ab.CR.sys=[
-  O("首選（IDSA 2026）",["sud"],{add:[{regs:["ipm","mem"],alt:true}],note:"只治療侵襲性感染（痰、傷口常為移生）。ATTACK：28 天死亡率 19% vs colistin 32%、腎毒性 13% vs 38%。Durlobactam 不抑制 MBL（NDM 型 CRAB 無效）",upd:"CRAB26",src:["IDSA_AMR24","IDSA26_REV","ATTACK23"]}),
-  O("過渡／台灣可行（合併）",["samHD"],{add:[{regs:["fdc","mino","col"],alt:true}],note:"高劑量 ampicillin-sulbactam（sulbactam 9 g/day）＋ 第二個有效藥；IDSA 2026 只作取得 sulbactam-durlobactam 前的過渡，第二藥列 cefiderocol、minocycline、polymyxin（台灣多用 colistin）。ESCMID 2022：sulbactam 感受的 HAP／VAP 用 ampicillin-sulbactam（Conditional／low）；重症用兩個體外有效藥（Conditional／very low）；不建議 cefiderocol（Conditional against／low）；不建議 polymyxin ＋ meropenem（Strong against）",src:["IDSA_AMR24","IDSA26_REV","ESCMID_MDR22","POLY19"]})
+  O("首選（IDSA 2026）",["sud"],{add:[{regs:["ipm","mem"],alt:true}],note:"只治療侵襲性感染（痰、傷口常為移生）。ATTACK：28 天死亡率 19% vs colistin 32%、腎毒性 13% vs 38%。可在藥敏結果出來前先開始。需長療程（如骨髓炎）者持續改善後可停 carbapenem。Sulbactam-durlobactam 抗藥（MIC ≥16/4）或檢出 NDM 等 MBL：改用不含 sulbactam 的合併方案（cefiderocol、minocycline、polymyxin B、tigecycline）",upd:"CRAB26",src:["IDSA_AMR24","ATTACK23"]}),
+  O("過渡／台灣可行（合併）",["samHD"],{add:[{regs:["fdc","mino","col"],alt:true}],note:"高劑量 ampicillin-sulbactam（sulbactam 9 g/day：9 g q8h 輸注 4 h，或 27 g 24 小時持續輸注）＋ 至少一個其他藥；IDSA 2026 只作取得 sulbactam-durlobactam 前的過渡，第二藥列 cefiderocol、minocycline、polymyxin B（台灣多用 colistin）。ESCMID 2022：sulbactam 感受的 HAP／VAP 用 ampicillin-sulbactam（Conditional／low）；重症用兩個體外有效藥（Conditional／very low）；不建議 cefiderocol（Conditional against／low）；不建議 polymyxin ＋ meropenem（Strong against）",src:["IDSA_AMR24","ESCMID_MDR22","POLY19"]}),
+  O("替代（各需合併至少一個其他藥）",["fdc","mino","col"],{note:"IDSA 2026 Q5.3–5.5：cefiderocol、minocycline、polymyxin B 各為替代，須合併高劑量 ampicillin-sulbactam 或彼此；台灣以 colistin 代替 polymyxin B。不常規加霧化抗生素",src:["IDSA_AMR24","POLY19"]})
 ].concat(TGT.ab.CR.sys.filter(o=>o.tier==="替代"));
 TGT.smalt.any.sys=[
-  O("首選（IDSA 2026）",["fdc"],{note:"侵襲性感染 cefiderocol 單用；主要依體外與動物模式資料，臨床資料有限。病情穩定、對已用的感受藥物改善中，不一定要換藥（摘要作者意見）",upd:"SMALT26",src:["IDSA_AMR24","IDSA26_REV"]}),
-  O("替代（多為兩藥合併）",["tmpHD"],{add:[{regs:["mino","levo750"],alt:true}],note:"IDSA 2024 以 TMP-SMX ＋ minocycline 為首選合併、臨床改善後可單用；IDSA 2026 改列為替代",src:["IDSA_AMR24","IDSA_AMR24V","IDSA26_REV"]}),
-  O("替代",["aza"],{note:"宜合併第二個有效藥。台灣可用 ceftazidime-avibactam ＋ aztreonam 模擬（IDSA 2024 列為重症選項）",src:["IDSA26_REV","IDSA_AMR24V"]})
+  O("首選（IDSA 2026）",["fdc"],{note:"侵襲性感染 cefiderocol 單用；主要依體外與動物模式資料，臨床資料有限。病情穩定、對已用的感受藥物改善中，不一定要換藥（二手摘要作者意見，原文未見）",upd:"SMALT26",src:["IDSA_AMR24","IDSA26_REV"]}),
+  O("替代（多為兩藥合併）",["tmpHD"],{add:[{regs:["mino","levo750"],alt:true}],note:"IDSA 2026 Q6.3–6.6：TMP-SMX、minocycline、levofloxacin 都只作合併療法的一部分（替代）；TMP-SMX 8–15 mg/kg/day（以 TMP 計），高風險者可監測濃度。Ceftazidime 不建議。IDSA 2024 曾以 TMP-SMX ＋ minocycline 為首選合併",src:["IDSA_AMR24","IDSA_AMR24V"]}),
+  O("替代",["aza"],{note:"IDSA 2026 Q6.2：宜合併第二個有效藥。台灣可用 ceftazidime-avibactam ＋ aztreonam 模擬（IDSA 2024 列為重症選項）",src:["IDSA_AMR24","IDSA_AMR24V"]})
 ];
 
 /* 抗藥機轉卡片：好發、台灣盛行率、判讀線索、不可靠的藥、改用（直接取用標靶治療 TGT） */
@@ -3841,7 +3844,7 @@ const RES = [
    orgs:"E. coli、K. pneumoniae、K. oxytoca、P. mirabilis；台灣以 CTX-M 型為主。",
    risk:"過去 6–12 個月培養出 ESBL、90 天內用過 3rd-gen ceph 或 FQ、90 天內住院、住長照機構、長期導尿管。",
    tw:()=>{ const e=abgPct("Escherichia coli","CRO"), k=abgPct("Klebsiella pneumoniae","CRO"); return [e!=null&&k!=null?`${abgTag()}：ceftriaxone 不感受 E. coli ${abgFmt(100-e)}%、K. pneumoniae ${abgFmt(100-k)}%（含 ESBL、AmpC、CRE）`+srcBtns(["ABG_SH"]):"", "台灣菌血症（TSAR 2002–2020）：E. coli、K. pneumoniae 的 3rd-gen ceph 不感受逐年上升"+srcBtns(["TSAR_BSI24"])]; },
-   clue:[["Ceftriaxone R（IDSA 2026：E. coli、K. pneumoniae、K. oxytoca ceftriaxone MIC ≥4 µg/mL 即推定 ESBL）；有快速分子檢測時直接看 CTX-M",["IDSA_AMR24","IDSA26_REV"]],["Cefoxitin S、carbapenem S（cefoxitin 也 R 較像 AmpC）",["CLSI"]],["Cefepime 可能報 S 或 SDD，仍不可靠",["IDSA_AMR24"]]],
+   clue:[["Ceftriaxone R（IDSA 2026：E. coli、K. pneumoniae、K. oxytoca ceftriaxone MIC ≥4 µg/mL 即推定 ESBL）；有快速分子檢測時直接看 CTX-M",["IDSA_AMR24"]],["Cefoxitin S、carbapenem S（cefoxitin 也 R 較像 AmpC）",["CLSI"]],["Cefepime 可能報 S 或 SDD，仍不可靠",["IDSA_AMR24"]]],
    bad:[["Ceftriaxone、cefazolin、cefuroxime、ampicillin","被水解，無效",["IDSA_AMR24"],["ceftriaxone","cefazolin","cefuroxime","ampicillin"]],
         ["Cefepime","Pyelo／cUTI 與泌尿道外避免，即使報 S（IDSA 2026）；ESCMID 2022 亦建議不用（Conditional against）",["IDSA_AMR24","ESCMID_MDR22"],["cefepime"]],
         ["Piperacillin-tazobactam","泌尿道外不建議（MERINO：菌血症 30 天死亡率 12.3% vs meropenem 3.7%）。IDSA 2026 列為 cUTI 替代（非重症、無菌血症）；ESCMID 2022：低風險、非重症可用（Conditional／moderate）",["IDSA_AMR24","MERINO18","ESCMID_MDR22"]],
@@ -3856,19 +3859,19 @@ const RES = [
    risk:"由菌種決定，不靠病人危險因子；3rd-gen ceph 治療中染色體 AmpC 去抑制，菌株轉為抗藥。",
    tw:()=>{ const n=abgN("Enterobacter cloacae"), c=abgPct("Enterobacter cloacae","CRO"), f=abgPct("Enterobacter cloacae","FEP"); return [n?`${abgTag()}：E. cloacae ${n} 株（<30 株，數字不穩定），ceftriaxone %S ${abgFmt(c)}、cefepime %S ${abgFmt(f)}`+srcBtns(["ABG_SH","M39"]):""]; },
    clue:[["初次藥敏 ceftriaxone S，治療中可能轉 R（去抑制）",["IDSA_AMR24"]],["Ampicillin、amoxicillin-clavulanate、cefazolin、cefoxitin R 是預期表現型",["EUCAST_ERP"]],["Cefepime MIC ≤2 為 S、4–8 為 SDD（需高劑量）",["IDSA_AMR24"]],["質體型 AmpC（E. coli、K. pneumoniae）：cefoxitin R、ceftriaxone R、cefepime S，常規藥敏難與 ESBL 區分",["IDSA_AMR24"]]],
-   bad:[["Ceftriaxone、cefotaxime、ceftazidime","侵襲性感染避免（即使報 S）；IDSA 2026：非重症、已改善且來源已控制者可完成療程；單純膀胱炎可用",["IDSA_AMR24"]],
-        ["Piperacillin-tazobactam","侵襲性感染次佳（IDSA 2026 新增資料）",["IDSA_AMR24"]],
+   bad:[["Ceftriaxone、cefotaxime、ceftazidime","En. cloacae、K. aerogenes、C. freundii、H. alvei（中風險）侵襲性感染避免（即使報 S）；非重症、已改善且來源已控制者可完成療程；單純膀胱炎可用。M. morganii、Providencia、S. marcescens 屬低風險，感受時可用 ceftriaxone（心內膜炎、CNS 等高菌量可考慮 cefepime）",["IDSA_AMR24"]],
+        ["Piperacillin-tazobactam","侵襲性感染不建議（IDSA 2026 Q2.5）",["IDSA_AMR24"]],["Ceftolozane-tazobactam","不建議（IDSA 2026 Q2.6：tazobactam 對 AmpC 保護弱）；與 DTR P. aeruginosa 混合感染時可考慮，需密切追蹤",["IDSA_AMR24"]],
         ["Ampicillin、amoxicillin-clavulanate、cefazolin、cephamycin","預期抗藥",["EUCAST_ERP","IDSA_AMR24"],["ampicillin","amoxclav","cefazolin","cefmetazole","flomoxef"]]],
    tgt:["ampc",null],site:{resp:"肺炎"}},
   {id:"cre",grp:"革蘭陰性",n:"CRE",full:"CRE（carbapenem-resistant Enterobacterales）",
-   key:"先驗 carbapenemase 型別：KPC 用 meropenem-vaborbactam、ceftazidime-avibactam 或 imipenem-relebactam；OXA-48 用 ceftazidime-avibactam；NDM 用 aztreonam-avibactam 或 ceftazidime-avibactam ＋ aztreonam。會診感染科。",
+   key:"先驗 carbapenemase 型別：KPC 用 meropenem-vaborbactam、ceftazidime-avibactam 或 imipenem-relebactam；OXA-48 用 ceftazidime-avibactam；NDM 用 aztreonam-avibactam 或 cefiderocol（台灣：cefiderocol 或 ceftazidime-avibactam ＋ aztreonam）。會診感染科。",
    orgs:"K. pneumoniae（台灣 CRE 以 CRKP 為主）、E. coli、Enterobacter。型別：KPC、OXA-48-like（serine）；NDM、VIM、IMP（MBL，金屬型）；另有不產 carbapenemase 型（porin 缺損 ＋ ESBL／AmpC）。",
    risk:"過去培養出 CRE、近期用過 carbapenem、ICU 或長期住院、長照機構、在 CRE 盛行國家就醫。",
    tw:()=>{ const kp=abgMk("Klebsiella pneumoniae"), ec=abgMk("Escherichia coli"); return [kp||ec?`${abgTag()}：${[kp,ec].filter(Boolean).join("、")}`+srcBtns(["ABG_SH"]):"", "台灣 TSAR 2020–2022：imipenem 不感受 E. coli 0.9%、K. pneumoniae 9.5%；carbapenemase 以 KPC、OXA-48 為主"+srcBtns(["TSAR_CR25","CDC_TSAR20"])]; },
-   clue:[["Ertapenem 最先變 R，是最敏感的指標",["IDSA_AMR24"]],["Meropenem／imipenem MIC ≤1 但 ertapenem R、carbapenemase 陰性：可用延長輸注 meropenem",["IDSA_AMR24"]],["請檢驗科驗 carbapenemase 型別（PCR 或免疫層析）；2026 版依型別選藥",["IDSA26_REV"]],["NDM：ceftazidime-avibactam 報 R；aztreonam 單用會被共存的 ESBL 水解",["IDSA_AMR24"]]],
-   bad:[["傳統 β-lactam（含 carbapenem、piperacillin-tazobactam、cefepime）","無效",["IDSA_AMR24"],["ertapenem","meropenem","piptazo","cefepime","ceftriaxone"]],
+   clue:[["Ertapenem 最先變 R，是最敏感的指標",["IDSA_AMR24"]],["Meropenem／imipenem MIC ≤1 但 ertapenem R、carbapenemase 陰性：可用延長輸注 meropenem",["IDSA_AMR24"]],["請檢驗科驗 carbapenemase 型別（PCR 或免疫層析）；2026 版依型別選藥",["IDSA_AMR24"]],["NDM：ceftazidime-avibactam 報 R；aztreonam 單用會被共存的 ESBL 水解",["IDSA_AMR24"]]],
+   bad:[["傳統 β-lactam（含 carbapenem、piperacillin-tazobactam、cefepime）","無效（例外：非 carbapenemase 型且 meropenem、imipenem MIC ≤1 時可用延長輸注 meropenem，Q3.3）",["IDSA_AMR24"],["ertapenem","piptazo","cefepime","ceftriaxone"]],
         ["Ceftazidime-avibactam 單用","對 NDM 等 MBL 無效",["IDSA_AMR24"]],
-        ["Meropenem-vaborbactam、imipenem-relebactam","對 OXA-48、MBL 不可靠，即使報 S",["IDSA26_REV"]],
+        ["Meropenem-vaborbactam、imipenem-relebactam","對 OXA-48、MBL 不可靠，即使報 S",["IDSA_AMR24"]],
         ["Tigecycline","不用於 UTI、菌血症",["IDSA_AMR24","ESCMID_MDR22"],["tige"]],
         ["Colistin","IDSA：除膀胱炎外不建議；ESCMID：只在僅對 polymyxin 等舊藥感受時合併使用",["IDSA_AMR24","ESCMID_MDR22"]],
         ["新藥感受時合併第二個藥","不建議（ESCMID 2022 Strong against；IDSA 亦不建議）",["ESCMID_MDR22","IDSA_AMR24"]]],
@@ -3878,21 +3881,21 @@ const RES = [
    orgs:"P. aeruginosa 對 piperacillin-tazobactam、ceftazidime、cefepime、aztreonam、meropenem、imipenem、ciprofloxacin、levofloxacin 全部不感受。",
    risk:"長期住院、ICU、呼吸器、反覆用 carbapenem、支氣管擴張症、免疫抑制。",
    tw:()=>{ const m=abgMk("Pseudomonas aeruginosa"), v=abgPct("Pseudomonas aeruginosa","MEM"); return [m?`${abgTag()}：${m}（meropenem %S ${abgFmt(v)}）；院內表沒有 DTR 比例`+srcBtns(["ABG_SH"]):""]; },
-   clue:[["Carbapenem R 但傳統 β-lactam S：用高劑量延長輸注的傳統藥",["IDSA_AMR24"]],["請實驗室同時測 4 個新藥；治療中約 20% 出現抗藥，復發要重測",["IDSA26_REV"]],["VIM、IMP、NDM 等 MBL 型：只有 cefiderocol 可靠",["IDSA26_REV"]],["CLSI 2023：P. aeruginosa 已無 gentamicin 判讀標準",["CLSI23"]]],
+   clue:[["Carbapenem R 但傳統 β-lactam S：用高劑量延長輸注的傳統藥",["IDSA_AMR24"]],["請實驗室同時測 4 個新藥；ceftazidime-avibactam、ceftolozane-tazobactam 治療中約 24% 出現不感受，復發要重測",["IDSA_AMR24"]],["VIM、IMP、NDM 等 MBL 型：只有 cefiderocol 可靠",["IDSA_AMR24"]],["CLSI 2023：P. aeruginosa 已無 gentamicin 判讀標準",["CLSI23"]]],
    bad:[["Ertapenem、ceftriaxone、TMP-SMX、tigecycline","預期抗藥",["EUCAST_ERP"],["ertapenem","ceftriaxone","tmpsmx","tige"]],
         ["Aminoglycoside 單用","只限泌尿道感染；泌尿道外只作合併",["IDSA_AMR24","CLSI23"]],
-        ["Aztreonam-avibactam","對 MBL 型 P. aeruginosa 不可靠",["IDSA26_REV"]]],
+        ["Aztreonam-avibactam","IDSA 2026 不建議用於 MBL 型 P. aeruginosa",["IDSA_AMR24"]]],
    tgt:["psa","DTR"],site:{sys:"腎盂腎炎／cUTI／泌尿道外",resp:"肺炎"}},
   {id:"crab",grp:"革蘭陰性",n:"CRAB",full:"CRAB（carbapenem-resistant Acinetobacter baumannii）",
    key:"先確認是侵襲性感染而不是移生。IDSA 2026 首選 sulbactam-durlobactam ＋ carbapenem（台灣查無許可證）；台灣可行的做法是高劑量 ampicillin-sulbactam ＋ 第二個有效藥。",
    orgs:"A. baumannii-calcoaceticus complex；台灣以 class D carbapenemase（OXA-23 等）為主。",
    risk:"ICU、呼吸器、長期住院、近期用過 carbapenem；常見於痰、傷口（多為移生）。",
    tw:()=>{ const m=abgMk("Acinetobacter baumannii"), c=abgPct("Acinetobacter baumannii","COL"), mn=abgPct("Acinetobacter baumannii","MNO"); return [m?`${abgTag()}：${m}；colistin %I ${abgFmt(c)}、minocycline %S ${abgFmt(mn)}`+srcBtns(["ABG_SH"]):"", "台灣以 class D carbapenemase 為主要機轉"+srcBtns(["CDC_TSAR20"])]; },
-   clue:[["痰、傷口培養出 CRAB 先判斷感染或移生；IDSA 2026 只針對侵襲性感染給建議",["IDSA_AMR24","IDSA26_REV"]],["Sulbactam 本身對 A. baumannii 有活性（不只是抑制劑）",["IDSA_AMR24"]],["Colistin：CLSI 只有 I／R（無 S）",["CLSI"]],["CLSI M100 2026：Acinetobacter 的 amikacin、gentamicin、tobramycin 判讀標準下修一個稀釋倍數，doxycycline、tetracycline 標準移除；院內表若仍依舊版判讀，aminoglycoside %S 可能偏高",["CLSI26","ABG_SH"]]],
+   clue:[["痰、傷口培養出 CRAB 先判斷感染或移生；IDSA 2026 只針對侵襲性感染給建議",["IDSA_AMR24"]],["Sulbactam 本身對 A. baumannii 有活性（不只是抑制劑）",["IDSA_AMR24"]],["Colistin：CLSI 只有 I／R（無 S）",["CLSI"]],["CLSI M100 2026：Acinetobacter 的 amikacin、gentamicin、tobramycin 判讀標準下修一個稀釋倍數，doxycycline、tetracycline 標準移除；院內表若仍依舊版判讀，aminoglycoside %S 可能偏高",["CLSI26","ABG_SH"]]],
    bad:[["Ertapenem、ceftriaxone、aztreonam、amoxicillin-clavulanate、fosfomycin","預期抗藥",["CLSI","EUCAST_ERP"],["ertapenem","ceftriaxone","aztreonam","amoxclav","fosfomycin"]],
         ["高劑量延長輸注 meropenem／imipenem","IDSA 不建議（ESCMID：meropenem MIC ≤8 時可考慮）",["IDSA_AMR24V","ESCMID_MDR22"]],
         ["Polymyxin ＋ meropenem、polymyxin ＋ rifampin","不建議（ESCMID 2022 Strong against）",["ESCMID_MDR22"]],
-        ["Sulbactam-durlobactam","NDM 型 CRAB 無效",["IDSA26_REV"]]],
+        ["Sulbactam-durlobactam","NDM 等 MBL 型或 MIC ≥16/4：改用不含 sulbactam 的合併方案",["IDSA_AMR24"]]],
    tgt:["ab","CR"],site:{sys:"侵襲性感染"}},
   {id:"steno",grp:"革蘭陰性",n:"S. maltophilia",full:"Stenotrophomonas maltophilia",
    key:"Carbapenem 天生無效。IDSA 2026 侵襲性感染首選 cefiderocol 單用；TMP-SMX、minocycline、levofloxacin、aztreonam-avibactam 為替代（多合併）。",
@@ -4001,7 +4004,7 @@ function resTx(r){
 // 速查用的短標籤（與 RES[].bad 同順序）：有條件才無效的藥要寫出條件；null＝不列入速查
 const MDRQ_LBL = {
   esbl:[null,"Cefepime（即使報 S）","Piperacillin-tazobactam（泌尿道外）","Cephamycin（cefmetazole、flomoxef；IDSA、ESCMID 不建議）","Tigecycline（UTI、菌血症）"],
-  ampc:["Ceftriaxone、cefotaxime、ceftazidime（侵襲性感染，即使報 S）","Piperacillin-tazobactam（侵襲性感染）",null],
+  ampc:["Ceftriaxone、cefotaxime、ceftazidime（中風險菌侵襲性感染，即使報 S）","Piperacillin-tazobactam（侵襲性感染）","Ceftolozane-tazobactam",null],
   cre:[null,"Ceftazidime-avibactam 單用（NDM 等 MBL）","Meropenem-vaborbactam、imipenem-relebactam（OXA-48、MBL）","Tigecycline（UTI、菌血症）","Colistin（膀胱炎以外）",false],
   dtr:[null,"Aminoglycoside 單用（泌尿道外）","Aztreonam-avibactam（MBL 型）"],
   crab:[null,"高劑量延長輸注 meropenem／imipenem","Polymyxin ＋ meropenem 或 ＋ rifampin","Sulbactam-durlobactam（NDM 型 CRAB）"],

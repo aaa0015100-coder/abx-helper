@@ -323,8 +323,14 @@ if(on("res")){
   }
   // CRE 依型別：KPC、OXA-48、NDM 都有首選；NDM 合併方案為 CZA ＋ aztreonam；新藥都有完整腎功能分段
   const cre=A.TGT.ent.CRE.sys.map(o=>o.tier).join("|"); n++;
-  for(const x of ["首選（KPC）","首選（OXA-48-like）","首選（NDM 等 MBL）","NDM：台灣可行（合併）"]) if(!cre.includes(x)) fails.push(["res-cre",{},"缺 "+x]);
-  const ndm=A.TGT.ent.CRE.sys.find(o=>o.tier==="NDM：台灣可行（合併）"); if(!ndm||ndm.regs[0]!=="cza"||ndm.add[0].regs[0]!=="azt") fails.push(["res-cre",{},"NDM 合併方案錯誤"]);
+  { const T=A.TGT, g=(arr,t)=>arr.find(o=>o.tier===t);   // v1.9 IDSA AMR 2026 全文
+    const ndm=g(T.ent.CRE.sys,"首選（NDM 等 MBL）"); if(!ndm||!ndm.regs.includes("aza")||!ndm.regs.includes("fdc")) fails.push(["res-cre",{},"NDM 首選應為 aztreonam-avibactam 與 cefiderocol"]);
+    const kp=g(T.ent.CRE.sys,"KPC：替代"); if(!kp||!kp.regs.includes("fdc")) fails.push(["res-cre",{},"KPC 替代應含 cefiderocol"]);
+    const cr=g(T.ab.CR.sys,"替代（各需合併至少一個其他藥）"); if(!cr||["fdc","mino","col"].some(k=>!cr.regs.includes(k))) fails.push(["res-crab",{},"CRAB 替代三藥缺"]);
+    if(!T.ent.ESBL.sys[0].regs.includes("ciproPO750")) fails.push(["res-esbl",{},"ESBL ciprofloxacin 應為 750 mg"]);
+    const nc=g(T.ent.CRE.sys,"非 carbapenemase 型（ertapenem 抗藥）"); if(!nc||!nc.cond) fails.push(["res-cre",{},"非 carbapenemase 型需附 MIC 條件"]); }
+  for(const x of ["首選（KPC）","首選（OXA-48-like）","首選（NDM 等 MBL）","NDM：替代（沒有 aztreonam-avibactam 時）","非 carbapenemase 型（ertapenem 抗藥）"]) if(!cre.includes(x)) fails.push(["res-cre",{},"缺 "+x]);
+  const ndm=A.TGT.ent.CRE.sys.find(o=>o.tier==="NDM：替代（沒有 aztreonam-avibactam 時）");   // v1.9 依 IDSA 2026 Q3.5 改名 if(!ndm||ndm.regs[0]!=="cza"||ndm.add[0].regs[0]!=="azt") fails.push(["res-cre",{},"NDM 合併方案錯誤"]);
   for(const k of ["fdc","ire","mev","aza","sud","ctzHAP"]){ const g=A.REG[k]; n++;
     if(!g||!g.b.length||!g.hd||!g.pd||!g.crrt) fails.push(["res-reg",{k},"劑量資料不完整"]);
     for(let i=1;i<g.b.length;i++) if(!(g.b[i-1][0]>g.b[i][0])) fails.push(["res-reg",{k},"腎功能分段未遞減"]);
